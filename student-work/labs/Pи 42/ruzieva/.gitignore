@@ -1,0 +1,12 @@
+# Only the deliverable folder is a public candidate. Do not copy parent work/.
+.env
+*private*
+server.key
+userlist.txt
+pgpass.conf
+credentials.json
+*.dump
+basebackup/
+pgdata/
+wal_archive/
+*.log.private

@@ -1,0 +1,809 @@
+{
+  "zip_sha256": "1998e3a7e2d5a10101082b3c1b8c42c513568ec901b07195d451676b4d02b0cb",
+  "files": 157,
+  "bytes": 4740159,
+  "extensions": {
+    "LICENSE": 2,
+    ".md": 121,
+    ".json": 6,
+    ".mermaid": 2,
+    ".sql": 12,
+    ".toml": 1,
+    ".txt": 2,
+    ".png": 2,
+    ".jpg": 1,
+    ".conf": 1,
+    ".dll": 1,
+    ".control": 1,
+    ".docx": 2,
+    ".xlsx": 1,
+    ".pdf": 2
+  },
+  "entries": [
+    {
+      "path": "dba-main/LICENSE",
+      "bytes": 1061,
+      "sha256": "bcafded70cd4a55e3d5adba71c55cc0182f4610645bf64ca07158494a49ae8ec"
+    },
+    {
+      "path": "dba-main/README.md",
+      "bytes": 39046,
+      "sha256": "8b1f3e58eeedc0cbd79d6be473a989845bb938dcfea954a9b924edef73712f22"
+    },
+    {
+      "path": "dba-main/.gitverse/CODE_OF_CONDUCT.md",
+      "bytes": 1859,
+      "sha256": "22da891df6b68024116246e14d442d6b11b30abf3f901e34a67da145c4b6653f"
+    },
+    {
+      "path": "dba-main/.gitverse/CONTRIBUTING.md",
+      "bytes": 2240,
+      "sha256": "8a55dd63e5546efcf4ef1a3d30bf2168d311cf2d6c3f76aa5450a099f32de09e"
+    },
+    {
+      "path": "dba-main/.gitverse/SECURITY.md",
+      "bytes": 1470,
+      "sha256": "13bb89b95cd2da014d44d726a332583ea15ca4d3329b29ee307e028579b84404"
+    },
+    {
+      "path": "dba-main/docs/exam.md",
+      "bytes": 72556,
+      "sha256": "1da86161260e00236b1447924dff32675bd27ef3f291449915ecdef2e3e24501"
+    },
+    {
+      "path": "dba-main/docs/reports.md",
+      "bytes": 14581,
+      "sha256": "5b940c5205cf573b16804898d12cc38b4713ceb454d6953762903053001bd644"
+    },
+    {
+      "path": "dba-main/lectures/README.md",
+      "bytes": 4351,
+      "sha256": "d658bf9fc20dfb8dbaa0b70420985e4af85f793cf544e67d3d093c254483c707"
+    },
+    {
+      "path": "dba-main/student-work/INSTRUCTIONS.md",
+      "bytes": 8670,
+      "sha256": "61f366244a0cd894d905e2249f42491679c61157051c9c3b367a700eeb371ffa"
+    },
+    {
+      "path": "dba-main/student-work/README.md",
+      "bytes": 3758,
+      "sha256": "33862f4edb59275439d509a3726cdfa41670feaea9309b1b877bb9c44fc3988f"
+    },
+    {
+      "path": "dba-main/student-work/REPORTS_MR.md",
+      "bytes": 13270,
+      "sha256": "bb1eb78afa1a92d362296ec806753227c7180bbd5f32c5ba7dcefe7d0d8df897"
+    },
+    {
+      "path": "dba-main/wiki/glossary.md",
+      "bytes": 16440,
+      "sha256": "935336740f6dbc30f4f26b36826b75a1d6f3b207119b66f1b78155e517e391c5"
+    },
+    {
+      "path": "dba-main/wiki/index.md",
+      "bytes": 8118,
+      "sha256": "dc57379ef1c9a1b2b96775e88647461c9843f078d6d21f81b4b7f8ade92d5ec3"
+    },
+    {
+      "path": "dba-main/wiki/log.md",
+      "bytes": 20750,
+      "sha256": "c28539d13917bd702c974488c82e4ff1ae362020d3529a37c81d0f65d1d086a9"
+    },
+    {
+      "path": "dba-main/wiki/README.md",
+      "bytes": 25280,
+      "sha256": "76491197bcdf634f34e93124334cf9b413ce15091fcf956773641ab4a1b1da17"
+    },
+    {
+      "path": "dba-main/wiki/schema.md",
+      "bytes": 17316,
+      "sha256": "1ce9e3220e4029e77f273b23b93ed03d0310f10df44deb640bfc8af851fd8b42"
+    },
+    {
+      "path": "dba-main/wiki/.obsidian/app.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "dba-main/wiki/.obsidian/appearance.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "dba-main/wiki/.obsidian/core-plugins.json",
+      "bytes": 666,
+      "sha256": "79985eff638a8a3f7fe2946dca1ed0872116d31028bb1498b0efb7ac4e11077b"
+    },
+    {
+      "path": "dba-main/wiki/.obsidian/graph.json",
+      "bytes": 534,
+      "sha256": "a82a990930a9b1791eae7a196c112cd7829af8ad97cc475163c393a652992470"
+    },
+    {
+      "path": "dba-main/wiki/.obsidian/workspace.json",
+      "bytes": 6426,
+      "sha256": "18bc3ecdf2d481782cf4997317a51d4c972fd8c2c5ab254c9ac911feaacbce14"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/access-matrix.md",
+      "bytes": 4903,
+      "sha256": "28ed19f59546a6d78b74181baaabb3dc1ff6bc3921900b557500987122831320"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/backup-policy.md",
+      "bytes": 5468,
+      "sha256": "ecbb44b2dbc4548d1d30c55382bb5d1c557a9082130aa3e48f00e08c4d33fd3b"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/db-health-report.md",
+      "bytes": 6156,
+      "sha256": "29a9dfb190af26ed4cd140d692a8457aac790a133935d7cb33ccd72e4201f7d0"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/deployment-runbook.md",
+      "bytes": 6947,
+      "sha256": "13620abc6f767f5b9db602fb58041643fd9796d6535fe432c9b1f908bc1dec75"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/explain-analysis.md",
+      "bytes": 8387,
+      "sha256": "d51b8c1aeb868a5138fad7ac5b3143c62784c32a5d7a348c130b71ed63d62421"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/failover-runbook.md",
+      "bytes": 7596,
+      "sha256": "74c5c24378ba5592333937acfa333de63201caadec472e9b40e6956802862fb3"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/index.md",
+      "bytes": 3325,
+      "sha256": "41d688a6dd66b3fc22cf9c5236b5b5ec45be44fe93b71ecb5fe13d043a3ab2c5"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/migration-plan.md",
+      "bytes": 5971,
+      "sha256": "6ad20e069126ab9705578abcb990a0dd306579c365b28bb5608a6e44747a5f01"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/pgbouncer-justification.md",
+      "bytes": 6238,
+      "sha256": "8bad098a97aa2f553f5de8d5bd1e48285036a5f1a16d3ab52245460cdf2b59c5"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/project-report.md",
+      "bytes": 9928,
+      "sha256": "9212372664ea779df3bf30c347354030ca6e7a7da4f5e2c86ebe64dd02a9cc1b"
+    },
+    {
+      "path": "dba-main/wiki/artifacts/security-checklist.md",
+      "bytes": 6842,
+      "sha256": "8e0f8175f1426389478a89f04e840ad4e0d3f1afef9e065ee5d35d3ad6388443"
+    },
+    {
+      "path": "dba-main/wiki/cheatsheets/git.md",
+      "bytes": 18092,
+      "sha256": "21925db68dc8287316f2e22359369f5762ebcdf87c1cec7376afd1052c3ed76f"
+    },
+    {
+      "path": "dba-main/wiki/cheatsheets/markdown.md",
+      "bytes": 6201,
+      "sha256": "1a57f6c33347243124cbf49f8fe27c8a115181ee4ef28d95f0dc0c37713a7884"
+    },
+    {
+      "path": "dba-main/wiki/cheatsheets/mermaid.md",
+      "bytes": 10457,
+      "sha256": "958f1c6554626c79f89f003aaa4ced82c41dd55be0ec9abf3777e54f56f0c6db"
+    },
+    {
+      "path": "dba-main/wiki/concepts/access-control-models.md",
+      "bytes": 16307,
+      "sha256": "f77bf249240aafe8d0d79c7f52acf0f80959af1f51414232a76c603e3bc285b9"
+    },
+    {
+      "path": "dba-main/wiki/concepts/audit.md",
+      "bytes": 3072,
+      "sha256": "96138494d042f960fbaba3e5bb63ea8fbf14d73b3bb6822722e22f1e6feed379"
+    },
+    {
+      "path": "dba-main/wiki/concepts/backup-recovery.md",
+      "bytes": 4426,
+      "sha256": "0e773eb1978f054d8a35f341df31259a6b469c6e174be7b101eb0d35efd2381f"
+    },
+    {
+      "path": "dba-main/wiki/concepts/bloat.md",
+      "bytes": 6527,
+      "sha256": "b28aa5fb0d0612e91c644b9509f6b48c0fd2bd1ef036cb35aca5389b3b33926b"
+    },
+    {
+      "path": "dba-main/wiki/concepts/connection-pooling.md",
+      "bytes": 5570,
+      "sha256": "392b91056d4b93aa927209029ef5434daaecc2ff10a4f4ba95c1116f704c4ad7"
+    },
+    {
+      "path": "dba-main/wiki/concepts/dbms-landscape.md",
+      "bytes": 7324,
+      "sha256": "aa1ecdc4c0960cb7b8d0b6047e2151cdc1b8c41b77234ca396085fa43ab2fa3b"
+    },
+    {
+      "path": "dba-main/wiki/concepts/erd.md",
+      "bytes": 4390,
+      "sha256": "fa4524eed35d0ed1f5ca83db04a23e7e8a4512bc88e5a50ebe29b0c981a0c383"
+    },
+    {
+      "path": "dba-main/wiki/concepts/high-availability.md",
+      "bytes": 6617,
+      "sha256": "043280769698182d57b26240f0371ed1fd20533bdfb7b94349c3af50408ddf7e"
+    },
+    {
+      "path": "dba-main/wiki/concepts/indexes.md",
+      "bytes": 4723,
+      "sha256": "870175e77a90bf5628b8612e01bc153e9566d4996ec498e41860792fd38a1c71"
+    },
+    {
+      "path": "dba-main/wiki/concepts/locks-concurrency.md",
+      "bytes": 7623,
+      "sha256": "67e5e8545d68f37e41167b6bc29ed73e01fda2bbb58e2956ee140d7a47fc2c6e"
+    },
+    {
+      "path": "dba-main/wiki/concepts/monitoring.md",
+      "bytes": 5636,
+      "sha256": "e866703460c6ad24a81c4c0aba16c65f82242705fc511ef89b862a4c63f02b65"
+    },
+    {
+      "path": "dba-main/wiki/concepts/n-plus-one.md",
+      "bytes": 5549,
+      "sha256": "6355fbae6803e23e2fea06341d4432221a7a3e11853857ab2824dc9164584359"
+    },
+    {
+      "path": "dba-main/wiki/concepts/normalization.md",
+      "bytes": 9462,
+      "sha256": "b7b0f350b50ff55e27448e101265f159cc2a6323af8e39c41ad515e986997c9d"
+    },
+    {
+      "path": "dba-main/wiki/concepts/pitr.md",
+      "bytes": 5241,
+      "sha256": "49aa7b413b8bd49b00a5390f7ae9a9674d14657ff0896c3189bc510f5600c251"
+    },
+    {
+      "path": "dba-main/wiki/concepts/postgresql-architecture.md",
+      "bytes": 4064,
+      "sha256": "d5675f615ce1d6e4019bdbecaa052da9aa572186535431142a916108993b8b6e"
+    },
+    {
+      "path": "dba-main/wiki/concepts/privileges.md",
+      "bytes": 4859,
+      "sha256": "bfe941079edbaa5465f93ae44c4ef0e285c977f7fd8a272987c5a29054bf2e26"
+    },
+    {
+      "path": "dba-main/wiki/concepts/replication.md",
+      "bytes": 4166,
+      "sha256": "c5e5dbfca02a0dffa9aad8d0f5321be7b707762d7b43409a4ac5d2ed0f6cccad"
+    },
+    {
+      "path": "dba-main/wiki/concepts/security.md",
+      "bytes": 6313,
+      "sha256": "78053aa59c3b8a25b0a94ff87b0e6ea98ebc5e177ec6bdfa4d2734fdc41ff5d0"
+    },
+    {
+      "path": "dba-main/wiki/concepts/transaction-isolation.md",
+      "bytes": 6093,
+      "sha256": "a9e93e7d121574bb3ed5153be1b3c362081170a5f54e74146ef1fa633f0d0675"
+    },
+    {
+      "path": "dba-main/wiki/concepts/wal-mvcc.md",
+      "bytes": 3711,
+      "sha256": "db51256a77a2ea6340bfd7810e491c1ac1cda06544e140feda8d544930d128d1"
+    },
+    {
+      "path": "dba-main/wiki/course/eshop-schema.md",
+      "bytes": 6052,
+      "sha256": "3d7703a7c1d6350877f09ce6cfed71470ac7e54266cf97fd6ee80b6cb073416a"
+    },
+    {
+      "path": "dba-main/wiki/course/labs-overview.md",
+      "bytes": 5486,
+      "sha256": "ee08d1f64a10e5b2875e6dd63bcfbbd072bf8a42925217c8641cbb6354bcbc3b"
+    },
+    {
+      "path": "dba-main/wiki/course/lectures-overview.md",
+      "bytes": 3687,
+      "sha256": "58173b82fe52abc70e199bbe32d9ecd90cbf5a292c64cb440a575be57e60e418"
+    },
+    {
+      "path": "dba-main/wiki/course/rpd.md",
+      "bytes": 14725,
+      "sha256": "b9d503fde631c14125004acab3b6af8f9059f3165359930b5f0a5e6fe08ee7dc"
+    },
+    {
+      "path": "dba-main/wiki/course/trainer.md",
+      "bytes": 19933,
+      "sha256": "4866bc07598d45a5c21a8aa464a3faa2dc6b7bdd2e4c4f35dc309b0e791ac2ad"
+    },
+    {
+      "path": "dba-main/wiki/procedures/failover-runbook.md",
+      "bytes": 5726,
+      "sha256": "40fb01f814b170aec79d60c3b89caae3a5aa6ff1a8da38181fe4c0449927ec01"
+    },
+    {
+      "path": "dba-main/wiki/procedures/migration-workflow.md",
+      "bytes": 4561,
+      "sha256": "80e352f0187875e0e7c14dd8018f91c39adfa269d0647b36f95e82ae72cc4685"
+    },
+    {
+      "path": "dba-main/wiki/procedures/rollback-strategies.md",
+      "bytes": 4611,
+      "sha256": "bb568cae15f32c00e727ae509f53dc17cbfd9a0ab5e2305f65db71ae88054627"
+    },
+    {
+      "path": "dba-main/wiki/procedures/zero-downtime.md",
+      "bytes": 5524,
+      "sha256": "873116d79a8533f9a8b1404cbe40017872aa1d45e434db30a5574c75250c1092"
+    },
+    {
+      "path": "dba-main/wiki/roles/dba-vs-sa.md",
+      "bytes": 4550,
+      "sha256": "e3fd5250057f4e6939ce193f48f207f7d5ad7f457452c110dcb68951773abd2c"
+    },
+    {
+      "path": "dba-main/wiki/roles/team-roles.md",
+      "bytes": 16305,
+      "sha256": "456e6d322b2e02cc9f1b127a055e753290bcc51bbef8cead458ea5ca8aef54b3"
+    },
+    {
+      "path": "dba-main/wiki/tools/dbeaver.md",
+      "bytes": 3249,
+      "sha256": "832da6fe5b10dfcb2bc7c95d505484088518087e7788f92c9dbbd0683c4fe865"
+    },
+    {
+      "path": "dba-main/wiki/tools/flyway.md",
+      "bytes": 5146,
+      "sha256": "3d9bdc4a56b4298ed00bcf6ef7b8554d7da4843897d26923b65e6394a99db5ee"
+    },
+    {
+      "path": "dba-main/wiki/tools/git-macos.md",
+      "bytes": 4206,
+      "sha256": "f60478fb79176f44b291dd02841b5103bb6c68c73d6ba0f9f3a1859459b1070c"
+    },
+    {
+      "path": "dba-main/wiki/tools/git-windows.md",
+      "bytes": 4414,
+      "sha256": "a2076d4ed9264ecbc2f3eef63c66afe6d251408dde73bf05f521f1ff6c7cc806"
+    },
+    {
+      "path": "dba-main/wiki/tools/obsidian.md",
+      "bytes": 17252,
+      "sha256": "8d94e43a8155cbeadfc26f6df0ecb638afbd5df0b8f790b4203c2fa534a56d84"
+    },
+    {
+      "path": "dba-main/wiki/tools/patroni.md",
+      "bytes": 5826,
+      "sha256": "a0cb1189d19cd1bfd4adb2fbec306808c33cf082cec0451d86b7481b1fe90331"
+    },
+    {
+      "path": "dba-main/wiki/tools/pg-basebackup.md",
+      "bytes": 3673,
+      "sha256": "559a3cfd994b44310d9891d5891a0a64bf8c106a59172126efc1056a61824e7f"
+    },
+    {
+      "path": "dba-main/wiki/tools/pg-dump.md",
+      "bytes": 4713,
+      "sha256": "3a88fb5a78d62ea41a3b97c9eb24c45d23036daeb35fad0fb28c17ec2b5db506"
+    },
+    {
+      "path": "dba-main/wiki/tools/pg-rewind.md",
+      "bytes": 3923,
+      "sha256": "9aa95a6d131497cf1818b9550c49e1bb865d448cc8e800613451332cce78c6c8"
+    },
+    {
+      "path": "dba-main/wiki/tools/pg-upgrade.md",
+      "bytes": 3427,
+      "sha256": "8a118f0e25b632689da7a874f3c858dd505be869b68efbe8f4f9a4ab91b7b2a0"
+    },
+    {
+      "path": "dba-main/wiki/tools/pgaudit.md",
+      "bytes": 5793,
+      "sha256": "a9f7d5cfd1795853f20b0dac65965f02eb6365d58d8d154c56c219ec13928fcf"
+    },
+    {
+      "path": "dba-main/wiki/tools/pgbadger.md",
+      "bytes": 3561,
+      "sha256": "a91c6238fc7aa1ef82c331f90c53b93403bc71dd265b80d73cc121399871cdd6"
+    },
+    {
+      "path": "dba-main/wiki/tools/pgbench.md",
+      "bytes": 6231,
+      "sha256": "c523d9130eeac7823f86e793d3dc611561e97abbd91ae9f3223c1e661599e2e2"
+    },
+    {
+      "path": "dba-main/wiki/tools/pgbouncer.md",
+      "bytes": 8988,
+      "sha256": "d7595b5eef68b5438928069e2976ae5af6e341d2524302dc3dd710349c78f4e6"
+    },
+    {
+      "path": "dba-main/wiki/tools/psql.md",
+      "bytes": 5207,
+      "sha256": "7badcba980857ac64934d1ab9708ca98f5643f32f08b936d88d2b61ac530f535"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_01_erd.mermaid",
+      "bytes": 2032,
+      "sha256": "127c196ae0bdbc94e37d0d0274964f7ffc8df8bfb3a5f841d061b4f5d163bab7"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_03_backup_policy.md",
+      "bytes": 2070,
+      "sha256": "a2179ac125606d9333a360e5051d72bd64cebe283f88a3d47a250ee4f4cae760"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_03_eshop_plain.sql",
+      "bytes": 190,
+      "sha256": "b8aacdcb78f477eaeee62e567a210972633530a8dc75193812b5343fc4291740"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_03_globals.sql",
+      "bytes": 243,
+      "sha256": "d6fd9b3d75b39b7aac85c3f41da77054b85758fa6c9ab2c94110d9cbd6935b5c"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_04_failover_runbook.md",
+      "bytes": 4902,
+      "sha256": "1af4da371411b1bf1c780fb0d38de4e7b66d7bb745a3d522c926235d64fa885c"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_05_db_health_report.md",
+      "bytes": 2566,
+      "sha256": "51644b432fc481448e3eb20355531df5c6edd1488ef80ac38c1bb385949021e9"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_06_report.md",
+      "bytes": 2092,
+      "sha256": "c51549b9ac757eb85539626e87c0aa13a5645c1242f3094ffba427d088fee13a"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_07_pgbouncer_justification.md",
+      "bytes": 1757,
+      "sha256": "a6757502f957c3519e123f30c713f4e480c938eec36fee61a26b1273e88ada62"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_08_ib_checklist.md",
+      "bytes": 3027,
+      "sha256": "76e8103d5c3bdfe13977932dd4595e73899a90d18d06d3ce08597c86e3eb330c"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_09_flyway.toml",
+      "bytes": 281,
+      "sha256": "44c2b69462c2453137d02374dd52768de649664040cc4daa6aeaabe0801d1624"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_09_migration_plan_V003.md",
+      "bytes": 2348,
+      "sha256": "6f17ebb2536ed220f84ff6e611d9aef7df83f4bce966ef63e1b3d8a118e7a284"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_09_R__orders_summary_view.sql",
+      "bytes": 524,
+      "sha256": "c3589cfa747813b440f53ec6ee6153e80c5908d1d036975ea9194b9b9a5c7820"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_09_V002__add_products_category.sql",
+      "bytes": 1009,
+      "sha256": "15657f6ac203c22c48b150846c41a1d96b60e91ba9a72d6f573df0129f9903ce"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_09_V003__create_promo_codes.sql",
+      "bytes": 1090,
+      "sha256": "aeb544adbe9fa96109072ac44c92923bfd9da63f1b12c4ce3f608478bc36ef0c"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_eshop_final_schema.sql",
+      "bytes": 241,
+      "sha256": "af57f68f63ff44a6abca4339fa37af0d28cdc15dee4e01e9b96c431348d129c7"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_eshop_project_report.md",
+      "bytes": 3833,
+      "sha256": "0fdc9a88d5a10694c732b96ee5df42e1d27f464a7fc03ccc62a45f1979f83d89"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_final_flyway_status.txt",
+      "bytes": 531,
+      "sha256": "bb88cd8ea20bce8d93147d66cb6307aeb75b78c0370ae09459cd03633884806e"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_V006__fix_manager_id.sql",
+      "bytes": 526,
+      "sha256": "ecde88eee8f666d2ec5f3f9f459c95c93aebbc24e87d235e196662b02d7499b8"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_V007__add_confirmed_at_safe.sql",
+      "bytes": 449,
+      "sha256": "29a65e81247686e089f75a21ff3c20ca35b2a62dbc47ba2f3456182a9729aca6"
+    },
+    {
+      "path": "dba-main/student-work/templates/lab_10_V008__rename_customer_name.sql",
+      "bytes": 715,
+      "sha256": "44cc74651b634ef85a798e6cbb69041c5cdc4c73f9f69af898813b2d369c2c72"
+    },
+    {
+      "path": "dba-main/student-work/templates/README.md",
+      "bytes": 2353,
+      "sha256": "f0647c278c176833ef97f8c470a633ec9991c6609a29a1e43bdb93ccf3c85ffa"
+    },
+    {
+      "path": "dba-main/student-work/reports/Pи 41/README.md",
+      "bytes": 1027,
+      "sha256": "93713252c7f4ae1ab810b275317311b04744dc0131c06a8d6f687403742385c9"
+    },
+    {
+      "path": "dba-main/student-work/reports/Pи 42/README.md",
+      "bytes": 1027,
+      "sha256": "8034e2ec630154b9bf25a1021c48ecdbf9d76f36f8953fbcaa3c5d7aad237169"
+    },
+    {
+      "path": "dba-main/student-work/reports/Pи 43/README.md",
+      "bytes": 1027,
+      "sha256": "037e46dbe750c4c4bc4031e2aa64fe7f1d1ad4a109d8fafd46d985181ce697b6"
+    },
+    {
+      "path": "dba-main/student-work/reports/Pи з-41/README.md",
+      "bytes": 1030,
+      "sha256": "3876f6e4110a7bee3e0bff3ec7e760947af2dad893632649922b1c7baa9af829"
+    },
+    {
+      "path": "dba-main/student-work/reports/Pи з-43/README.md",
+      "bytes": 1030,
+      "sha256": "a73d3376e03d1460d964b013052fe587998fc7125a700acdfca132f4fc59f4d6"
+    },
+    {
+      "path": "dba-main/student-work/reports/ПИ-42/README.md",
+      "bytes": 1026,
+      "sha256": "bb1adb619bb3c5fb12ec05501d5f6c3911604aa8ba785049fec51974b8f0ee66"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи 41/README.md",
+      "bytes": 677,
+      "sha256": "d4cf0a558ca5aaf328b209686b40888ca81bfc9935c4816878afe50957532652"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи 42/README.md",
+      "bytes": 677,
+      "sha256": "198dc68ee8b241ad7f4dd930ced3152df6298dcd9b1740b53462f381f0507a32"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи 43/README.md",
+      "bytes": 677,
+      "sha256": "37934c2359cade543e5b206299ccc42c924a0aa8cac643d92062fe327d585df9"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи з-41/README.md",
+      "bytes": 680,
+      "sha256": "c8be19f90f9821721cfae3bd7d07c7410885029eb65aa82fe9bb8eee71110839"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи з-42/README.md",
+      "bytes": 680,
+      "sha256": "186bcaf68a82b8d400d5d255cd87004c2ac8f5e6dfef5e96bc5c19f99b892aa2"
+    },
+    {
+      "path": "dba-main/student-work/labs/Pи з-43/README.md",
+      "bytes": 680,
+      "sha256": "1040b1bbd29167653c09039511acfb68ff90d3b0a12d38e6447e41591916e19b"
+    },
+    {
+      "path": "dba-main/lectures/lec_01/lec_01.md",
+      "bytes": 45588,
+      "sha256": "1daf3624745240ff3de31af2ca1496451ba0766df205c0a362acfed435fb6fe1"
+    },
+    {
+      "path": "dba-main/lectures/lec_02/lec_02.md",
+      "bytes": 37718,
+      "sha256": "16375b97d173338f5c709a4da262d222a4c5b1ab271c9299fb36f42b27c2ece6"
+    },
+    {
+      "path": "dba-main/lectures/lec_03/lec_03.md",
+      "bytes": 27736,
+      "sha256": "40902e1ff418df84ec4f62d69087c87d9224ba0f27a2c2ffe184ee40c7914493"
+    },
+    {
+      "path": "dba-main/lectures/lec_04/lec_04.md",
+      "bytes": 37777,
+      "sha256": "897afa93848c013ca8cb04714dc171db531af4dd288e3ed4b83522e9dbc39cf4"
+    },
+    {
+      "path": "dba-main/lectures/lec_05/lec_05.md",
+      "bytes": 24050,
+      "sha256": "41753dae4006d457e5ecc6614d7d7f6497580f39b813bce98786e0bfbd4121d5"
+    },
+    {
+      "path": "dba-main/lectures/lec_06/lec_06.md",
+      "bytes": 48775,
+      "sha256": "8169bde51d2c77da3097fbd05b180a02591344abc6966c3f7e5be06434431a3c"
+    },
+    {
+      "path": "dba-main/lectures/lec_07/lec_07.md",
+      "bytes": 43022,
+      "sha256": "2afa8001a29c9474c2b5c5e1c67b39119c09aa14577db18c98b4c7ef9366585e"
+    },
+    {
+      "path": "dba-main/lectures/lec_08/Badger1.png",
+      "bytes": 77257,
+      "sha256": "cda9ec5687a00d7eb2ba04ee2debce6c75fdceeac2b8613a20a751791faa6554"
+    },
+    {
+      "path": "dba-main/lectures/lec_08/image018-1.png",
+      "bytes": 793865,
+      "sha256": "a4edc24bb784876f29336712805a683b0b7d70ede28e7bd79c84970870f267c3"
+    },
+    {
+      "path": "dba-main/lectures/lec_08/lec_08.md",
+      "bytes": 88688,
+      "sha256": "5d3edfb518af379f703d0d92c47bc98a3b685619874f599b8d3a6965614b08d6"
+    },
+    {
+      "path": "dba-main/lectures/lec_08/pgBadgerFinal.jpg",
+      "bytes": 129932,
+      "sha256": "b25663f5bc761732d90721f4f44456c43e51ca819c6eafc746c25ab4c779be5c"
+    },
+    {
+      "path": "dba-main/lectures/lec_09/lec_09.md",
+      "bytes": 57070,
+      "sha256": "2cbf001a5e0999ea159018269a291c088b6368fd8ad4a3555e87284eb2c22041"
+    },
+    {
+      "path": "dba-main/lectures/lec_10/lec_10.md",
+      "bytes": 73395,
+      "sha256": "b38cad1920923eb1dbf22e6771ab2745f22d749aaee40a80f31b57efa3055962"
+    },
+    {
+      "path": "dba-main/lectures/lec_11/lec_11.md",
+      "bytes": 25550,
+      "sha256": "48104d401af85a53886a349398a34b382a983a596d082a734b9e0a03354c58de"
+    },
+    {
+      "path": "dba-main/lectures/lec_12/lec_12.md",
+      "bytes": 24555,
+      "sha256": "2074e8ca656a19980e574ce3d95ef988ebfb68ac73c56b3555ce120f641de3d6"
+    },
+    {
+      "path": "dba-main/lectures/lec_13/lec_13.md",
+      "bytes": 33969,
+      "sha256": "b75c89fd3c7e20a1454bb5f00cafa28b37b8ab05277920c7bab6fce456a28c91"
+    },
+    {
+      "path": "dba-main/labs/lab_01/chiknook.sql",
+      "bytes": 600199,
+      "sha256": "f9189a1622e7a6ee0992dc243eea26b03c7695afa8e7eb533d77e5ba421d99cb"
+    },
+    {
+      "path": "dba-main/labs/lab_01/chinook_erd.mermaid",
+      "bytes": 2312,
+      "sha256": "c2cffea6932def4eeb85ec3a6e55da6466ced37ab6c992485c190d696143b599"
+    },
+    {
+      "path": "dba-main/labs/lab_01/chinook_schema.sql",
+      "bytes": 6437,
+      "sha256": "7a685629059f8ed570f08304b9c0fd598bae58daa838d5fcc44740c9220cf7ff"
+    },
+    {
+      "path": "dba-main/labs/lab_01/lab_01.md",
+      "bytes": 17454,
+      "sha256": "d27d41afb1d87fbf98ded8ba13d435dec6bb437ec913f8bafe09a8a5c8a17247"
+    },
+    {
+      "path": "dba-main/labs/lab_02/lab_02.md",
+      "bytes": 14270,
+      "sha256": "eb3cdd2b4a3f1e0fc645d105fd5493e86b90ebf5b50d6bf326e5ad50ad5c2841"
+    },
+    {
+      "path": "dba-main/labs/lab_03/lab_03.md",
+      "bytes": 10345,
+      "sha256": "8b0f6406c7575af417d445e0a7aec66be45269409b9cbf7ca2f2e608265bb874"
+    },
+    {
+      "path": "dba-main/labs/lab_04/lab_04.md",
+      "bytes": 18005,
+      "sha256": "a33229b22ce7e11e0cdae260dd5fce3cae39f30ed973a411b4691f9d55e973cb"
+    },
+    {
+      "path": "dba-main/labs/lab_05/lab_05.md",
+      "bytes": 22422,
+      "sha256": "e42d61244b13617385851fefa68f460adb298e99472408114b09de24162dadb0"
+    },
+    {
+      "path": "dba-main/labs/lab_06/lab_06.md",
+      "bytes": 50295,
+      "sha256": "30b9257d611a2204ef951b442c7d538809965b70fc9c4b410b1a8c174c4b93b4"
+    },
+    {
+      "path": "dba-main/labs/lab_07/lab_07.md",
+      "bytes": 54438,
+      "sha256": "4a9525b604b9e3da039b3f093a46ad4b5b2619922274186d7f900d486549df44"
+    },
+    {
+      "path": "dba-main/labs/lab_08/lab_08.md",
+      "bytes": 19488,
+      "sha256": "2f00347c6d1cfcb5301947064fe0009b8a7c0ea80a00eb3c3c0c94cc849dceca"
+    },
+    {
+      "path": "dba-main/labs/lab_09/lab_09.md",
+      "bytes": 50956,
+      "sha256": "230ad55e010a66be198702b0e758119ad697ba3a6be62e5a30869c80a48baded"
+    },
+    {
+      "path": "dba-main/labs/lab_10/lab_10.md",
+      "bytes": 16844,
+      "sha256": "3a65a162d50d8dee28a8505d3417c69e9590616be9696a03d50acc7e7822d5a2"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/LICENSE",
+      "bytes": 171,
+      "sha256": "c745a77476e6196a048f4d1e0c7bd75d3d59fcf2264427315a8aeb2f41fdf9e8"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/PACKAGE-INFO.json",
+      "bytes": 1306,
+      "sha256": "acb3c6b47a6c9d8fe9e576ec6b1dab89a5edc1ae2cf1a816c90c6a57abe04090"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/PACKAGE-INFO.txt",
+      "bytes": 545,
+      "sha256": "9641cea2069f5fa37a9db0932faccc8f9324db74b88ac294534462453fae237c"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/SOURCE.md",
+      "bytes": 2070,
+      "sha256": "c1808af6fbc639ae1cef2fe6d7c9ff6817a53e74aa6f370447d40977e3bcc974"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/UPSTREAM-pgaudit.conf",
+      "bytes": 35,
+      "sha256": "1e75215d51c20d0c1468ab8a6d1885075f18713ca9f1f8de55c67e480daa4bfd"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/UPSTREAM-README.md",
+      "bytes": 18889,
+      "sha256": "4d2bcba25b07d0a2cef6d0ae014d336dc3c7a4af9780aac3e9d5641db4e8373e"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/lib/pgaudit.dll",
+      "bytes": 29184,
+      "sha256": "534e5db855fb13a09194fb6592e6e2710345593e29ceb6732774b50610021201"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/share/extension/pgaudit--18.0.sql",
+      "bytes": 695,
+      "sha256": "3a8625a1f51de20e43ef8c7bd85bf042d5e41fed1df81b4a89418411a13770f1"
+    },
+    {
+      "path": "dba-main/labs/lab_08/pgaudit-18.0-pg18-windows-x64/share/extension/pgaudit.control",
+      "bytes": 144,
+      "sha256": "379ce71d669703133f1ac020192de1d50130831f3d7c88ebc4be106463a4da49"
+    },
+    {
+      "path": "dba-main/docs/raw/Проф_стандарт_Администратор_баз_данных.docx",
+      "bytes": 123894,
+      "sha256": "6f838b7af6501b8412b2ebca243ddf5e475bc5cc6aaa5c61cdd6085fd0e34be5"
+    },
+    {
+      "path": "dba-main/docs/raw/Расписание РОЛЬФ ТЕХ.xlsx",
+      "bytes": 30371,
+      "sha256": "37243ec5c43596ed3a08cf9b86b09024854d5986580d9f1dcbc3e1363da358ae"
+    },
+    {
+      "path": "dba-main/docs/raw/РПД_Администрирование_БД_компетенции_и_план.docx",
+      "bytes": 15013,
+      "sha256": "8aaab3e2b745e6c2bc8b0e6e2c9aaabcee78ef439717089e84893e3f5bc1aa97"
+    },
+    {
+      "path": "dba-main/docs/raw/ФГОС-09.03.03-Прикладная-информатика.pdf",
+      "bytes": 680928,
+      "sha256": "3e9c3887a01d99b61e2eb81ef88e1551dc3aeb486f01cdd805cd8e3fa25ff1b2"
+    },
+    {
+      "path": "dba-main/docs/raw/ФГОС-09.04.03-Прикладная-информатика.pdf",
+      "bytes": 678136,
+      "sha256": "1644a584cf97fa34747db941bec60250f5ae239d3ef78d1d86863098e3a1b35b"
+    }
+  ]
+}
