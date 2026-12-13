@@ -1,0 +1,34 @@
+
+TIME 2026-12-07T18:32:01.768981+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-07T18:32:02.021963+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-07T18:32:02.331187+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-07T18:32:02.837321+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-07T18:32:03.246236+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+
+EXIT 0

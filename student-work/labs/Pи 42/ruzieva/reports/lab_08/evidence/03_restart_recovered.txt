@@ -1,0 +1,16 @@
+
+TIME 2026-12-07T18:32:00.834601+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+                                 version                                 
+-------------------------------------------------------------------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+(1 row)
+
+  shared_preload_libraries  
+----------------------------
+ pg_stat_statements,pgaudit
+(1 row)
+
+ALTER SYSTEM
+
+EXIT 0

@@ -1,0 +1,10 @@
+
+TIME 2026-12-07T18:32:14.272259+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w host=127.0.0.1 port=55432 dbname=eshop user=app_backend sslmode=require -c SELECT current_user,ssl,version,cipher FROM pg_stat_ssl WHERE pid=pg_backend_pid();
+ current_user | ssl | version |         cipher         
+--------------+-----+---------+------------------------
+ app_backend  | t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+
+EXIT 0

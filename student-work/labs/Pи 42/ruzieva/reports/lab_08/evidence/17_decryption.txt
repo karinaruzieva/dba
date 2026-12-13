@@ -1,0 +1,17 @@
+
+TIME 2026-12-07T18:33:15.834578+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ encrypted_rows | matching_before_mask 
+----------------+----------------------
+          20000 |                20000
+(1 row)
+
+ id |   name   | phone_decrypted 
+----+----------+-----------------
+  1 | Клиент 1 | +7-900-0000001
+  2 | Клиент 2 | +7-900-0000002
+  3 | Клиент 3 | +7-900-0000003
+(3 rows)
+
+
+EXIT 0

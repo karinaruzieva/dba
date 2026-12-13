@@ -1,0 +1,2 @@
+Existing installed pgaudit.dll matches archive SHA256 534e5db855fb13a09194fb6592e6e2710345593e29ceb6732774b50610021201
+PE x64; PostgreSQL 18.7. Teacher permission reported by user. No system files overwritten. Backup completed before preload. Static match alone is not compatibility/security proof.

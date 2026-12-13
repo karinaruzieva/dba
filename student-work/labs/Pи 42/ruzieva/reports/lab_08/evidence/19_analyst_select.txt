@@ -1,0 +1,13 @@
+
+TIME 2026-12-07T18:33:17.550968+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+  current_user   | id  |    name    | phone 
+-----------------+-----+------------+-------
+ analyst_ivanova |  29 | Клиент 29  | ***
+ analyst_ivanova |  71 | Клиент 71  | ***
+ analyst_ivanova | 101 | Клиент 101 | ***
+(3 rows)
+
+
+EXIT 0

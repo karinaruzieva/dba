@@ -1,0 +1,21 @@
+
+TIME 2026-12-07T18:32:17.415093+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+CREATE EXTENSION
+
+EXIT 0
+
+TIME 2026-12-07T18:32:50.168071+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+UPDATE 20000
+UPDATE 20000
+  id  |     phone      |                                                                          phone_encrypted                                                                           
+------+----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 2751 | +7-900-0002751 | \xc30d040703027f71845c8b826d4579d23f010a25abec604ba0e5408b1aab48adb2de62f54382258044793978e682d78b4c5d899af93786eb4bc57dd73d48b569bf7e75c58f7334f8f024c6a5806c5cec
+ 2752 | +7-900-0002752 | \xc30d04070302f02a6f98bad3ab9b68d23f01a131eefc1e15784edce4f4f26ca9882cdf7d1dc09d1600a1bee6e1558d0b8c2aeb4cc7d67a1d6629f54e2939ffcec05eb1419f70f14f0a5fbbb031e534dd
+ 2753 | +7-900-0002753 | \xc30d04070302777f5e29ac53327462d23f012bf3101930c284c96d3922cfb68d63d9f66eaee5a3c2824be243c3443b6317ecbb19d8fbf9566b865371510c6876ae8c50cb4ee538d95bb61d2e164c3646
+(3 rows)
+
+
+EXIT 0

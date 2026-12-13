@@ -1,0 +1,27 @@
+SELECT count(*) FROM orders; SELECT current_user,ssl FROM pg_stat_ssl WHERE pid=pg_backend_pid();
+ count 
+-------
+  9833
+(1 row)
+
+ current_user | ssl 
+--------------+-----
+ app_backend  | t
+(1 row)
+
+ROLLBACK;
+WARNING:  25P01: there is no transaction in progress
+LOCATION:  UserAbortTransactionBlock, xact.c:4296
+ROLLBACK
+\q
+
+TIME 2026-12-07T18:32:16.569983+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+   usename   | ssl | version |         cipher         
+-------------+-----+---------+------------------------
+ app_backend | t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+ app_backend | t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(2 rows)
+
+
+EXIT 0

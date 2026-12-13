@@ -1,0 +1,13 @@
+
+TIME 2026-12-07T18:32:01.325049+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+CREATE EXTENSION
+      extname       | extversion 
+--------------------+------------
+ plpgsql            | 1.0
+ pgaudit            | 18.0
+ pg_stat_statements | 1.12
+(3 rows)
+
+
+EXIT 0

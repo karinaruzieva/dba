@@ -1,0 +1,12 @@
+
+TIME 2026-12-07T18:32:07.985021+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ count 
+-------
+ 20000
+(1 row)
+
+CREATE TABLE
+DROP TABLE
+
+EXIT 0

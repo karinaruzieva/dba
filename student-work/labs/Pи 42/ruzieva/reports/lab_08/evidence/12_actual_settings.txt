@@ -1,0 +1,32 @@
+
+TIME 2026-12-07T18:32:13.901782+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+           name           |          setting           |  context   | pending_restart 
+--------------------------+----------------------------+------------+-----------------
+ shared_preload_libraries | pg_stat_statements,pgaudit | postmaster | f
+ ssl                      | on                         | sighup     | f
+ ssl_cert_file            | server.crt                 | sighup     | f
+ ssl_key_file             | server.key                 | sighup     | f
+(4 rows)
+
+                                                 sourcefile                                                 |           name           |           setting           | applied |            error             
+------------------------------------------------------------------------------------------------------------+--------------------------+-----------------------------+---------+------------------------------
+ C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata/postgresql.conf      | shared_preload_libraries | pg_stat_statements          | f       | 
+ C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata/postgresql.auto.conf | shared_preload_libraries | pg_stat_statements, pgaudit | f       | setting could not be applied
+ C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata/postgresql.auto.conf | ssl                      | on                          | t       | 
+(3 rows)
+
+ line_number |   type    |   database    |   user_name   |  auth_method  | error 
+-------------+-----------+---------------+---------------+---------------+-------
+           1 | hostssl   | {eshop}       | {app_backend} | scram-sha-256 | 
+           2 | hostnossl | {eshop}       | {app_backend} | reject        | 
+         115 | local     | {all}         | {all}         | scram-sha-256 | 
+         117 | host      | {all}         | {all}         | scram-sha-256 | 
+         119 | host      | {all}         | {all}         | scram-sha-256 | 
+         122 | local     | {replication} | {all}         | scram-sha-256 | 
+         123 | host      | {replication} | {all}         | scram-sha-256 | 
+         124 | host      | {replication} | {all}         | scram-sha-256 | 
+(8 rows)
+
+
+EXIT 0
