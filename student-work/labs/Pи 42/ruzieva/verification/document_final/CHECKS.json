@@ -1,0 +1,26 @@
+{
+  "scope": "documents only; no database or Kolotushkin changes",
+  "original_zip_sha256": "558404a4c63097595f249e15cdfc67a0ed4ffa79962c12d816c2b9c28ff9fef7",
+  "current_vs_input_archive_differences": {},
+  "paths_exist": {
+    "PostgreSQL bin": "D:\\dba-work\\Ruzieva_DBA_20261207\\tools\\PostgreSQL18\\bin",
+    "PgBouncer": "D:\\dba-work\\Ruzieva_DBA_20261207\\tools\\PgBouncer\\pgbouncer.exe",
+    "Flyway": "D:\\dba-work\\Ruzieva_DBA_20261207\\tools\\Flyway\\flyway-10.22.0",
+    "Physical PGDATA": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\review_20261209\\pgdata"
+  },
+  "helpers_paths_match": true,
+  "new_server_start": false,
+  "F02": "OPEN",
+  "F03": "OPEN",
+  "F08": "FIXED",
+  "F09": "FIXED",
+  "source_identical": 157,
+  "protected_technical_files_unchanged": 437,
+  "reports": 10,
+  "json_parsed": 57,
+  "toml_parsed": 2,
+  "broken_links": [],
+  "unclosed_fences": [],
+  "table_width_flags": [],
+  "real_secret_matches": []
+}
