@@ -1,0 +1,174 @@
+[
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\basebackup",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\basebackup",
+    "directory": true,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 77811135,
+    "files": 1646,
+    "sha256_of_sorted_manifest": "59834dc5baba384cd8816829c9fccad79e65cc3e45925447d9c8775f3995cd49",
+    "current_verification": "pg_verifybackup passed",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\basebackup"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_100extra.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_100extra.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 22178,
+    "sha256": "c642ad4d2600f545498a95a7ef464f87d4f70d57a99d4b7641786053f6abc77d",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_100extra.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_20261207.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_20261207.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 21796,
+    "sha256": "b493d854e089f0e05bf820d63f4153435a7327ede6512d8bba7bff641ed7a378",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_20261207.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_20261207_2156.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_20261207_2156.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 12653462,
+    "sha256": "1c7fde65f90c64a8f7cc185ab42fe269523a164e61430ca4398f816ce26765f5",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_20261207_2156.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_data.sql",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_data.sql",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 3289,
+    "sha256": "4b59f6bfcbb677056d74040cd395eb575918cf34c6a31a54fdca04001ee0fea3",
+    "current_verification": "exists, size and SHA-256; historical SQL restore logs preserved",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_data.sql"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_dir",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_dir",
+    "directory": true,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 21540,
+    "files": 7,
+    "sha256_of_sorted_manifest": "33c9ccafab9ff6fb29509de7cfad378dc3d6012d66c8cd5ab2a1dab0a5fd3254",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_dir"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_final.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_final.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 12653462,
+    "sha256": "3338cfba5d83f8783b6252c65cbfe46d7ceba3c5b0ec3619fcce89901f2575cd",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_final.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_plain.sql",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_plain.sql",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 16052,
+    "sha256": "6619e963c9b4918149077c2a1a76d3285b7ccee6e4823152a7284739126dcfd0",
+    "current_verification": "exists, size and SHA-256; historical SQL restore logs preserved",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_plain.sql"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_schema.sql",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\eshop_schema.sql",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 13433,
+    "sha256": "701abaae79df14806945d2939b28fe71d8ce7e00e38f8ea85c639ee61ad61e84",
+    "current_verification": "exists, size and SHA-256; historical SQL restore logs preserved",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_schema.sql"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\lab04_independent_full.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\lab04_independent_full.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 22261,
+    "sha256": "e217d9992855aa382bd10f1758f01af07f8a9846a82eccd4df4adedf3b564feb",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\lab04_independent_full.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\orders_only.sql",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\orders_only.sql",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 4148,
+    "sha256": "3fa974de80e96e35218e3897970c40a6c4e7e164d5591f915f7fbaae8f948a14",
+    "current_verification": "exists, size and SHA-256; historical SQL restore logs preserved",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\orders_only.sql"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_baseline.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_baseline.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 12346530,
+    "sha256": "0c7a30e1d085bceeb28a186f54952b006ab63fbfbcd38a037535d4758ef2689f",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_baseline.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_lab08.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_lab08.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 10538117,
+    "sha256": "f6229a3bf484c6d72ab1bb400e1e990e649b4a6c34f4c9409259485799a562ad",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_lab08.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_v003.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_v003.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 12348601,
+    "sha256": "8e696a1ef3c5aaf1c23106f6cdc512b6ad5c8cf37f68b9fa826858f05f6d6443",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_v003.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_v004.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\backups\\pre_v004.dump",
+    "directory": false,
+    "purpose": "historical course backup; original bytes preserved",
+    "bytes": 12374125,
+    "sha256": "4bc3b0f1e30ed8166def61ef3f81149e4a10188c20c88cce2e9bcfe8c2ce72f0",
+    "current_verification": "full pg_restore read without DB connection",
+    "path_before_final_D_move": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_v004.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\review_20261209\\eshop_final_FIXED_20261209.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\review_20261209\\eshop_final_FIXED_20261209.dump",
+    "directory": false,
+    "bytes": 12653761,
+    "sha256": "754b4a16328c65fa9eb8c1c2a0bbcc8b3dd14c7cb7f76e65f40f471a06c065b0",
+    "purpose": "authoritative final eshop with F01 ACL, full isolated restore verified",
+    "current_verification": "full read; final dump additionally fully restored",
+    "path_before_final_D_move": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\eshop_final_FIXED_20261209.dump"
+  },
+  {
+    "path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\review_20261209\\pre_target_V003_FIXED.dump",
+    "physical_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\storage\\review_20261209\\pre_target_V003_FIXED.dump",
+    "directory": false,
+    "bytes": 12352600,
+    "sha256": "5c6f50a49021240718fa322bfcc9be00136a4f230c68346fc1d78bf5c5a1bd1b",
+    "purpose": "future V003 target after V002; V003 unapplied",
+    "current_verification": "full read, TOC, complete isolated restore and eight-table checksum comparison",
+    "path_before_final_D_move": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\pre_target_V003_FIXED.dump"
+  }
+]

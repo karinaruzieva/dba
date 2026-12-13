@@ -1,0 +1,8 @@
+C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\pgdata\server.key BUILTIN\Администраторы:(R)
+                                                                                                 NT AUTHORITY\СИСТЕМА:(R)
+                                                                                                 LAPTOP-45FB2IRO\Honor:(R)
+                                                                                                 LAPTOP-45FB2IRO\CodexSandboxOffline:(R)
+
+Успешно обработано 1 файлов; не удалось обработать 0 файлов
+
+The local Honor user, SYSTEM, Administrators and the running sandbox account have read access; inheritance remains disabled. No key material is included.

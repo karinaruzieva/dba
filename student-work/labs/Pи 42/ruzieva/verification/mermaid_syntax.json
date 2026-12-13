@@ -1,0 +1,30 @@
+{
+  "mermaid": "11.12.2",
+  "method": "official mermaid.parse; no layout claim",
+  "results": [
+    {
+      "file": "reports/lab_01/erd.mermaid",
+      "diagramType": "er",
+      "config": {},
+      "status": "syntax valid"
+    },
+    {
+      "file": "reports/lab_02/erd.mermaid",
+      "diagramType": "er",
+      "config": {},
+      "status": "syntax valid"
+    },
+    {
+      "file": "reports/lab_02/roles.mermaid",
+      "diagramType": "flowchart-v2",
+      "config": {},
+      "status": "syntax valid"
+    },
+    {
+      "file": "reports/lab_10/erd.mermaid",
+      "diagramType": "er",
+      "config": {},
+      "status": "syntax valid"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "expanded_wal_segments": 64,
+  "sha256_all_equal": true,
+  "new_archived_wal": "000000010000000000000059",
+  "new_wal_bytes": 16777216,
+  "historical_failed_count_preserved": 39
+}

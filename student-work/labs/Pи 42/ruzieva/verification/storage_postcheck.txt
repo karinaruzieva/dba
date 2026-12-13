@@ -1,0 +1,116 @@
+
+TIME 2026-12-07T19:46:30.576838+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+        clock_timestamp        |                                 version                                 
+-------------------------------+-------------------------------------------------------------------------
+ 2026-12-07 22:46:30.547075+03 | PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+(1 ������)
+
+                        archive_command                         
+----------------------------------------------------------------
+ copy /Y "%p" "D:/dba-work/Ruzieva_DBA_20261207/wal_archive/%f"
+(1 ������)
+
+ archived_count | failed_count |    last_archived_wal     |     last_failed_wal      |       last_failed_time        
+----------------+--------------+--------------------------+--------------------------+-------------------------------
+             82 |           27 | 000000010000000000000051 | 000000010000000000000052 | 2026-12-07 22:46:07.762833+03
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:46:32.423963+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ pg_switch_wal 
+---------------
+ 0/57DF1928
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:49:35.990998+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+        clock_timestamp        |                                 version                                 
+-------------------------------+-------------------------------------------------------------------------
+ 2026-12-07 22:49:35.975587+03 | PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+(1 ������)
+
+                        archive_command                         
+----------------------------------------------------------------
+ copy /Y "%p" "D:/dba-work/Ruzieva_DBA_20261207/wal_archive/%f"
+(1 ������)
+
+ archived_count | failed_count |    last_archived_wal     |     last_failed_wal      |       last_failed_time        
+----------------+--------------+--------------------------+--------------------------+-------------------------------
+             82 |           39 | 000000010000000000000051 | 000000010000000000000052 | 2026-12-07 22:48:41.183713+03
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:49:36.945667+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ pg_switch_wal 
+---------------
+ 0/59000000
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:49:42.501341+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ archived_count | failed_count |    last_archived_wal     |     last_failed_wal      |       last_failed_time        
+----------------+--------------+--------------------------+--------------------------+-------------------------------
+             89 |           39 | 000000010000000000000058 | 000000010000000000000052 | 2026-12-07 22:48:41.183713+03
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:50:14.723425+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+        clock_timestamp        |                                 version                                 
+-------------------------------+-------------------------------------------------------------------------
+ 2026-12-07 22:50:14.714427+03 | PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+(1 ������)
+
+                        archive_command                         
+----------------------------------------------------------------
+ copy /Y "%p" "D:/dba-work/Ruzieva_DBA_20261207/wal_archive/%f"
+(1 ������)
+
+ archived_count | failed_count |    last_archived_wal     |     last_failed_wal      |       last_failed_time        
+----------------+--------------+--------------------------+--------------------------+-------------------------------
+             89 |           39 | 000000010000000000000058 | 000000010000000000000052 | 2026-12-07 22:48:41.183713+03
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:50:17.269131+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CHECKPOINT
+
+EXIT 0
+
+TIME 2026-12-07T19:50:20.159470+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ pg_switch_wal 
+---------------
+ 0/59000110
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-07T19:50:21.055281+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ archived_count | failed_count |    last_archived_wal     |     last_failed_wal      |       last_failed_time        
+----------------+--------------+--------------------------+--------------------------+-------------------------------
+             90 |           39 | 000000010000000000000059 | 000000010000000000000052 | 2026-12-07 22:48:41.183713+03
+(1 ������)
+
+
+EXIT 0

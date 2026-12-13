@@ -1,0 +1,261 @@
+Local environment loaded: user=postgres, port=55432. Secrets not printed.
+                                 version                                 | current_database | current_user | inet_server_port 
+-------------------------------------------------------------------------+------------------+--------------+------------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | eshop            | postgres     |            55432
+(1 row)
+
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+     20000 |     1000 | 200000 |      600000
+(1 row)
+
+      extname       | extversion 
+--------------------+------------
+ pg_stat_statements | 1.12
+ pgaudit            | 18.0
+ pgcrypto           | 1.4
+ plpgsql            | 1.0
+(4 rows)
+
+  column_name   | data_type | is_nullable | column_default 
+----------------+-----------+-------------+----------------
+ loyalty_points | integer   | YES         | 0
+ full_name      | text      | NO          | 
+(2 rows)
+
+ column_name  |        data_type         | is_nullable | column_default 
+--------------+--------------------------+-------------+----------------
+ confirmed_at | timestamp with time zone | NO          | 
+ manager_id   | integer                  | NO          | 
+(2 rows)
+
+        indexrelid         | indisvalid 
+---------------------------+------------
+ order_items_pkey          | t
+ idx_order_items_order     | t
+ idx_order_items_product   | t
+ orders_pkey               | t
+ idx_orders_created_at     | t
+ idx_orders_customer_id    | t
+ idx_orders_active         | t
+ idx_orders_status_created | t
+ idx_orders_total_amount   | t
+(9 rows)
+
+ tablename |        policyname        |      roles       |  cmd   |                             qual                             |                         with_check                          
+-----------+--------------------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ customers | customers_by_region      | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ customers | manager_customers_insert | {eshop_manager}  | INSERT |                                                              | true
+ customers | manager_customers_select | {eshop_manager}  | SELECT | true                                                         | 
+ customers | manager_customers_update | {eshop_manager}  | UPDATE | true                                                         | true
+ orders    | app_active_orders        | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ orders    | app_insert_orders        | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ orders    | app_update_orders        | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ orders    | manager_orders_insert    | {eshop_manager}  | INSERT |                                                              | true
+ orders    | manager_orders_select    | {eshop_manager}  | SELECT | true                                                         | 
+ orders    | manager_orders_update    | {eshop_manager}  | UPDATE | true                                                         | true
+(10 rows)
+
+               pg_get_viewdef                
+---------------------------------------------
+  SELECT c.full_name AS customer_name,      +
+     c.region,                              +
+     o.status,                              +
+     count(*) AS order_count,               +
+     sum(o.total_amount) AS total_revenue   +
+    FROM customers c                        +
+      JOIN orders o ON o.customer_id = c.id +
+   GROUP BY c.full_name, c.region, o.status;
+(1 row)
+
+ version |   type   |                script                 | success 
+---------+----------+---------------------------------------+---------
+ 1       | BASELINE | initial_eshop_schema                  | t
+ 002     | SQL      | V002__add_products_category.sql       | t
+ 003     | SQL      | V003__create_promo_codes.sql          | t
+         | SQL      | R__orders_summary_view.sql            | t
+ 004     | SQL      | V004__add_customer_loyalty_points.sql | t
+ 006     | SQL      | V006__fix_manager_id.sql              | t
+ 007     | SQL      | V007__add_confirmed_at_safe.sql       | t
+ 008     | SQL      | V008__rename_customer_name.sql        | t
+         | SQL      | R__orders_summary_view.sql            | t
+(9 rows)
+
+            name            |          setting           | pending_restart 
+----------------------------+----------------------------+-----------------
+ archive_mode               | on                         | f
+ log_min_duration_statement | 500                        | f
+ shared_preload_libraries   | pg_stat_statements,pgaudit | f
+ ssl                        | on                         | f
+(4 rows)
+
+    last_archived_wal     | failed_count 
+--------------------------+--------------
+ 000000010000000000000065 |           39
+(1 row)
+
+A more recent version of Flyway is available. Find out more about Flyway 13.13.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55432/eshop (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Successfully validated 9 migrations (execution time 00:00.087s)
+A more recent version of Flyway is available. Find out more about Flyway 13.13.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55432/eshop (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Schema version: 008
+
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+| Category   | Version | Description                 | Type     | Installed On        | State      | Undoable |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+|            | 1       | initial_eshop_schema        | BASELINE | 2026-12-07 21:39:15 | Baseline   | No       |
+| Versioned  | 002     | add products category       | SQL      | 2026-12-07 21:41:47 | Success    | No       |
+| Versioned  | 003     | create promo codes          | SQL      | 2026-12-07 21:41:48 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-07 21:41:48 | Superseded |          |
+| Versioned  | 004     | add customer loyalty points | SQL      | 2026-12-07 21:43:45 | Success    | No       |
+| Versioned  | 006     | fix manager id              | SQL      | 2026-12-07 21:44:34 | Success    | No       |
+| Versioned  | 007     | add confirmed at safe       | SQL      | 2026-12-07 21:45:02 | Success    | No       |
+| Versioned  | 008     | rename customer name        | SQL      | 2026-12-07 21:45:15 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-07 21:45:15 | Success    |          |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+
+Local environment loaded: user=app_backend, port=55432. Secrets not printed.
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ ssl 
+-----
+ t
+(1 row)
+
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ ssl 
+-----
+ t
+(1 row)
+
+Local environment loaded: user=pgbouncer_admin, port=6432. Secrets not printed.
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us |  pool_mode  | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-------------+--------------------
+ eshop     | app_backend |         3 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       1 |       1 |         0 |        0 |       0 |          0 | transaction | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement   | 
+(2 rows)
+
+             key             |                                                             value                                                              |                                                            default                                                             | changeable 
+-----------------------------+--------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------
+ admin_users                 | pgbouncer_admin                                                                                                                |                                                                                                                                | yes
+ application_name_add_host   | 0                                                                                                                              | 0                                                                                                                              | yes
+ auth_dbname                 |                                                                                                                                |                                                                                                                                | yes
+ auth_file                   | C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgbouncer/userlist.txt                          |                                                                                                                                | yes
+ auth_hba_file               |                                                                                                                                |                                                                                                                                | yes
+ auth_ident_file             |                                                                                                                                |                                                                                                                                | yes
+ auth_ldap_options           |                                                                                                                                |                                                                                                                                | yes
+ auth_query                  | SELECT rolname, CASE WHEN rolvaliduntil < now() THEN NULL ELSE rolpassword END FROM pg_authid WHERE rolname=$1 AND rolcanlogin | SELECT rolname, CASE WHEN rolvaliduntil < now() THEN NULL ELSE rolpassword END FROM pg_authid WHERE rolname=$1 AND rolcanlogin | yes
+ auth_type                   | scram-sha-256                                                                                                                  | md5                                                                                                                            | yes
+ auth_user                   |                                                                                                                                |                                                                                                                                | yes
+ autodb_idle_timeout         | 3600                                                                                                                           | 3600                                                                                                                           | yes
+ cancel_wait_timeout         | 10                                                                                                                             | 10                                                                                                                             | yes
+ client_idle_timeout         | 0                                                                                                                              | 0                                                                                                                              | yes
+ client_login_timeout        | 60                                                                                                                             | 60                                                                                                                             | yes
+ client_tls13_ciphers        |                                                                                                                                |                                                                                                                                | yes
+ client_tls_ca_file          |                                                                                                                                |                                                                                                                                | yes
+ client_tls_cert_file        |                                                                                                                                |                                                                                                                                | yes
+ client_tls_ciphers          | default                                                                                                                        | default                                                                                                                        | yes
+ client_tls_dheparams        | auto                                                                                                                           | auto                                                                                                                           | yes
+ client_tls_ecdhcurve        | auto                                                                                                                           | auto                                                                                                                           | yes
+ client_tls_key_file         |                                                                                                                                |                                                                                                                                | yes
+ client_tls_protocols        | secure                                                                                                                         | secure                                                                                                                         | yes
+ client_tls_sslmode          | disable                                                                                                                        | disable                                                                                                                        | yes
+ conffile                    | C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\pgbouncer\pgbouncer.ini                         |                                                                                                                                | yes
+ default_pool_size           | 10                                                                                                                             | 20                                                                                                                             | yes
+ disable_pqexec              | 0                                                                                                                              | 0                                                                                                                              | no
+ dns_max_ttl                 | 15                                                                                                                             | 15                                                                                                                             | yes
+ dns_nxdomain_ttl            | 15                                                                                                                             | 15                                                                                                                             | yes
+ dns_zone_check_period       | 0                                                                                                                              | 0                                                                                                                              | yes
+ idle_transaction_timeout    | 0                                                                                                                              | 0                                                                                                                              | yes
+ ignore_startup_parameters   | extra_float_digits                                                                                                             |                                                                                                                                | yes
+ job_name                    | pgbouncer                                                                                                                      | pgbouncer                                                                                                                      | no
+ listen_addr                 | 127.0.0.1                                                                                                                      |                                                                                                                                | no
+ listen_backlog              | 128                                                                                                                            | 128                                                                                                                            | no
+ listen_port                 | 6432                                                                                                                           | 6432                                                                                                                           | no
+ log_connections             | 1                                                                                                                              | 1                                                                                                                              | yes
+ log_disconnections          | 1                                                                                                                              | 1                                                                                                                              | yes
+ log_pooler_errors           | 1                                                                                                                              | 1                                                                                                                              | yes
+ log_stats                   | 1                                                                                                                              | 1                                                                                                                              | yes
+ logfile                     | C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgbouncer/pgbouncer.log                         |                                                                                                                                | yes
+ login_notify_message        |                                                                                                                                |                                                                                                                                | yes
+ max_client_conn             | 200                                                                                                                            | 100                                                                                                                            | yes
+ max_db_client_connections   | 0                                                                                                                              | 0                                                                                                                              | yes
+ max_db_connections          | 0                                                                                                                              | 0                                                                                                                              | yes
+ max_packet_size             | 2147483647                                                                                                                     | 2147483647                                                                                                                     | yes
+ max_prepared_statements     | 200                                                                                                                            | 200                                                                                                                            | yes
+ max_user_client_connections | 0                                                                                                                              | 0                                                                                                                              | yes
+ max_user_connections        | 0                                                                                                                              | 0                                                                                                                              | yes
+ min_pool_size               | 2                                                                                                                              | 0                                                                                                                              | yes
+ peer_id                     | 0                                                                                                                              | 0                                                                                                                              | yes
+ pidfile                     | C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgbouncer/pgbouncer.pid                         |                                                                                                                                | no
+ pkt_buf                     | 4096                                                                                                                           | 4096                                                                                                                           | no
+ pool_idle_timeout           | 0                                                                                                                              | 0                                                                                                                              | yes
+ pool_mode                   | transaction                                                                                                                    | session                                                                                                                        | yes
+ query_timeout               | 0                                                                                                                              | 0                                                                                                                              | yes
+ query_wait_notify           | 5                                                                                                                              | 5                                                                                                                              | yes
+ query_wait_timeout          | 120                                                                                                                            | 120                                                                                                                            | yes
+ reserve_pool_size           | 5                                                                                                                              | 0                                                                                                                              | yes
+ reserve_pool_timeout        | 5                                                                                                                              | 5                                                                                                                              | yes
+ resolv_conf                 |                                                                                                                                |                                                                                                                                | no
+ sbuf_loopcnt                | 5                                                                                                                              | 5                                                                                                                              | yes
+ scram_iterations            | 4096                                                                                                                           | 4096                                                                                                                           | yes
+ server_check_delay          | 30                                                                                                                             | 30                                                                                                                             | yes
+ server_check_query          | <empty>                                                                                                                        | <empty>                                                                                                                        | yes
+ server_connect_timeout      | 15                                                                                                                             | 15                                                                                                                             | yes
+ server_fast_close           | 0                                                                                                                              | 0                                                                                                                              | yes
+ server_idle_timeout         | 600                                                                                                                            | 600                                                                                                                            | yes
+ server_lifetime             | 3600                                                                                                                           | 3600                                                                                                                           | yes
+ server_login_retry          | 15                                                                                                                             | 15                                                                                                                             | yes
+ server_reset_query          | DISCARD ALL                                                                                                                    | DISCARD ALL                                                                                                                    | yes
+ server_reset_query_always   | 0                                                                                                                              | 0                                                                                                                              | yes
+ server_round_robin          | 0                                                                                                                              | 0                                                                                                                              | yes
+ server_tls13_ciphers        |                                                                                                                                |                                                                                                                                | yes
+ server_tls_ca_file          |                                                                                                                                |                                                                                                                                | yes
+ server_tls_cert_file        |                                                                                                                                |                                                                                                                                | yes
+ server_tls_ciphers          | default                                                                                                                        | default                                                                                                                        | yes
+ server_tls_key_file         |                                                                                                                                |                                                                                                                                | yes
+ server_tls_protocols        | secure                                                                                                                         | secure                                                                                                                         | yes
+ server_tls_sslmode          | require                                                                                                                        | prefer                                                                                                                         | yes
+ service_name                | pgbouncer                                                                                                                      |                                                                                                                                | no
+ so_reuseport                | 0                                                                                                                              | 0                                                                                                                              | no
+ stats_period                | 60                                                                                                                             | 60                                                                                                                             | yes
+ stats_users                 |                                                                                                                                |                                                                                                                                | yes
+ syslog                      | 0                                                                                                                              | 0                                                                                                                              | yes
+ syslog_facility             | daemon                                                                                                                         | daemon                                                                                                                         | yes
+ syslog_ident                | pgbouncer                                                                                                                      | pgbouncer                                                                                                                      | yes
+ tcp_defer_accept            | 0                                                                                                                              | 0                                                                                                                              | yes
+ tcp_keepalive               | 1                                                                                                                              | 1                                                                                                                              | yes
+ tcp_keepcnt                 | 0                                                                                                                              | 0                                                                                                                              | yes
+ tcp_keepidle                | 0                                                                                                                              | 0                                                                                                                              | yes
+ tcp_keepintvl               | 0                                                                                                                              | 0                                                                                                                              | yes
+ tcp_socket_buffer           | 0                                                                                                                              | 0                                                                                                                              | yes
+ tcp_user_timeout            | 0                                                                                                                              | 0                                                                                                                              | yes
+ track_extra_parameters      |                                                                                                                                |                                                                                                                                | no
+ transaction_timeout         | 0                                                                                                                              | 0                                                                                                                              | yes
+ unix_socket_dir             |                                                                                                                                |                                                                                                                                | no
+ verbose                     | 0                                                                                                                              |                                                                                                                                | yes
+(97 rows)
+
+Read-only verification completed; the sslmode=disable rejection above is expected.
+
+psql: error: connection to server at "127.0.0.1", port 55432 failed: FATAL:  pg_hba.conf rejects connection for host "127.0.0.1", user "app_backend", database "eshop", no encryption
+
+EXIT 0

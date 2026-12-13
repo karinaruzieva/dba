@@ -1,0 +1,10 @@
+
+TIME 2026-12-08T11:06:07.481881+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ archived_count | failed_count |    last_archived_wal     |       last_failed_time        
+----------------+--------------+--------------------------+-------------------------------
+            102 |           39 | 000000010000000000000065 | 2026-12-07 22:48:41.183713+03
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-07T21:49:00.064Z",
+  "connection": {
+    "database": "chinook",
+    "host": "localhost",
+    "port": 55432,
+    "user": "postgres",
+    "method": "PostgreSQL PgPass",
+    "server": "18.7",
+    "driver": "42.7.14",
+    "gui_test_success": true
+  },
+  "lab01": {
+    "GUI_dump": true,
+    "GUI_drop": true,
+    "GUI_create": true,
+    "GUI_psql_restore": true,
+    "GUI_live_all_11_counts_and_hashes": true,
+    "GUI_erd_export": true,
+    "GUI_SELECT_version": true
+  },
+  "lab02": {
+    "GUI_initial_ERD": "eshop_restore_test",
+    "GUI_final_ERD": "eshop",
+    "PNG_exports": true
+  },
+  "lab07": {
+    "GUI_connection_success": true,
+    "profile": "PostgreSQL@localhost (5)",
+    "host": "localhost",
+    "client_port": 6432,
+    "database": "eshop",
+    "user": "app_backend",
+    "visible_orders": 9833,
+    "backend_port": 55432,
+    "backend_tls": true,
+    "tls_version": "TLSv1.3"
+  },
+  "completed": "2026-12-08T10:58:09.289Z"
+}

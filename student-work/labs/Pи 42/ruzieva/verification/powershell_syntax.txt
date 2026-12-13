@@ -1,0 +1,2 @@
+PowerShell syntax checked: 6 files; errors=0
+

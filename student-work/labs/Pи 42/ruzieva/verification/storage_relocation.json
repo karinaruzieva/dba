@@ -1,0 +1,16 @@
+[
+    {
+        "SourceAlias":  "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups",
+        "PhysicalPath":  "D:\\dba-work\\Ruzieva_DBA_20261207\\backups",
+        "Files":  1666,
+        "Bytes":  150850129,
+        "SHA256Verified":  true
+    },
+    {
+        "SourceAlias":  "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\wal_archive",
+        "PhysicalPath":  "D:\\dba-work\\Ruzieva_DBA_20261207\\wal_archive",
+        "Files":  82,
+        "Bytes":  511578582,
+        "SHA256Verified":  true
+    }
+]
