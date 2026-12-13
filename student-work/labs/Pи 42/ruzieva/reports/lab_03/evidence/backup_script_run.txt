@@ -1,0 +1,2 @@
+Created C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207_2156.dump
+Retention=14; exact_find_semantics=True

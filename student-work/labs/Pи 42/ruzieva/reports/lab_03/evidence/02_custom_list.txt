@@ -1,0 +1,85 @@
+
+TIME 2026-12-07T18:13:11.528070+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe --list C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207.dump
+;
+; Archive created at 2026-12-07 21:13:05
+;     dbname: eshop
+;     TOC Entries: 70
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7
+;     Dumped by pg_dump version: 18.7
+;
+;
+; Selected TOC Entries:
+;
+4989; 0 0 ACL - SCHEMA public pg_database_owner
+228; 1259 16781 TABLE public audit_log postgres
+4990; 0 0 ACL public TABLE audit_log postgres
+227; 1259 16780 SEQUENCE public audit_log_id_seq postgres
+4991; 0 0 SEQUENCE OWNED BY public audit_log_id_seq postgres
+4992; 0 0 ACL public SEQUENCE audit_log_id_seq postgres
+220; 1259 16694 TABLE public customers postgres
+4993; 0 0 ACL public TABLE customers postgres
+219; 1259 16693 SEQUENCE public customers_id_seq postgres
+4994; 0 0 SEQUENCE OWNED BY public customers_id_seq postgres
+4995; 0 0 ACL public SEQUENCE customers_id_seq postgres
+226; 1259 16749 TABLE public order_items postgres
+4996; 0 0 ACL public TABLE order_items postgres
+225; 1259 16748 SEQUENCE public order_items_id_seq postgres
+4997; 0 0 SEQUENCE OWNED BY public order_items_id_seq postgres
+4998; 0 0 ACL public SEQUENCE order_items_id_seq postgres
+224; 1259 16727 TABLE public orders postgres
+4999; 0 0 ACL public TABLE orders postgres
+223; 1259 16726 SEQUENCE public orders_id_seq postgres
+5000; 0 0 SEQUENCE OWNED BY public orders_id_seq postgres
+5001; 0 0 ACL public SEQUENCE orders_id_seq postgres
+230; 1259 16805 TABLE public price_history postgres
+5002; 0 0 ACL public TABLE price_history postgres
+229; 1259 16804 SEQUENCE public price_history_id_seq postgres
+5003; 0 0 SEQUENCE OWNED BY public price_history_id_seq postgres
+222; 1259 16710 TABLE public products postgres
+5004; 0 0 ACL public TABLE products postgres
+221; 1259 16709 SEQUENCE public products_id_seq postgres
+5005; 0 0 SEQUENCE OWNED BY public products_id_seq postgres
+5006; 0 0 ACL public SEQUENCE products_id_seq postgres
+4791; 2604 16784 DEFAULT public audit_log id postgres
+4781; 2604 16697 DEFAULT public customers id postgres
+4790; 2604 16752 DEFAULT public order_items id postgres
+4786; 2604 16730 DEFAULT public orders id postgres
+4793; 2604 16808 DEFAULT public price_history id postgres
+4783; 2604 16713 DEFAULT public products id postgres
+4979; 0 16781 TABLE DATA public audit_log postgres
+4971; 0 16694 TABLE DATA public customers postgres
+4977; 0 16749 TABLE DATA public order_items postgres
+4975; 0 16727 TABLE DATA public orders postgres
+4981; 0 16805 TABLE DATA public price_history postgres
+4973; 0 16710 TABLE DATA public products postgres
+5007; 0 0 SEQUENCE SET public audit_log_id_seq postgres
+5008; 0 0 SEQUENCE SET public customers_id_seq postgres
+5009; 0 0 SEQUENCE SET public order_items_id_seq postgres
+5010; 0 0 SEQUENCE SET public orders_id_seq postgres
+5011; 0 0 SEQUENCE SET public price_history_id_seq postgres
+5012; 0 0 SEQUENCE SET public products_id_seq postgres
+4811; 2606 16790 CONSTRAINT public audit_log audit_log_pkey postgres
+4801; 2606 16708 CONSTRAINT public customers customers_email_key postgres
+4803; 2606 16706 CONSTRAINT public customers customers_pkey postgres
+4809; 2606 16761 CONSTRAINT public order_items order_items_pkey postgres
+4807; 2606 16742 CONSTRAINT public orders orders_pkey postgres
+4813; 2606 16812 CONSTRAINT public price_history price_history_pkey postgres
+4805; 2606 16725 CONSTRAINT public products products_pkey postgres
+4815; 2606 16762 FK CONSTRAINT public order_items order_items_order_id_fkey postgres
+4816; 2606 16767 FK CONSTRAINT public order_items order_items_product_id_fkey postgres
+4814; 2606 16743 FK CONSTRAINT public orders orders_customer_id_fkey postgres
+4967; 3256 16792 POLICY public orders app_active_orders postgres
+4968; 3256 16793 POLICY public orders app_insert_orders postgres
+4969; 3256 16794 POLICY public orders app_update_orders postgres
+4964; 0 16694 ROW SECURITY public customers postgres
+4966; 3256 16779 POLICY public customers customers_by_region postgres
+4965; 0 16727 ROW SECURITY public orders postgres
+2077; 826 16773 DEFAULT ACL public DEFAULT PRIVILEGES FOR TABLES postgres
+
+EXIT 0

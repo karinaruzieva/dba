@@ -1,0 +1,20 @@
+
+TIME 2026-12-07T18:17:32.298782+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_switch_wal 
+---------------
+ 0/6000000
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:17:35.813784+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+            last_archived_wal             |      last_archived_time       | failed_count 
+------------------------------------------+-------------------------------+--------------
+ 000000010000000000000004.00000028.backup | 2026-12-07 21:17:25.630487+03 |            0
+(1 row)
+
+
+EXIT 0

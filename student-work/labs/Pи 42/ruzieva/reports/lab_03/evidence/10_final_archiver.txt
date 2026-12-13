@@ -1,0 +1,23 @@
+
+TIME 2026-12-07T18:43:00.787816+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+ line_number | type  |   database    |  user_name  |  auth_method  
+-------------+-------+---------------+-------------+---------------
+           1 | host  | {replication} | {repl_user} | scram-sha-256
+         123 | local | {replication} | {all}       | scram-sha-256
+         124 | host  | {replication} | {all}       | scram-sha-256
+         125 | host  | {replication} | {all}       | scram-sha-256
+(4 rows)
+
+ archived_count |    last_archived_wal     |      last_archived_time       | failed_count | last_failed_wal | last_failed_time |          stats_reset          
+----------------+--------------------------+-------------------------------+--------------+-----------------+------------------+-------------------------------
+             43 | 00000001000000000000002A | 2026-12-07 21:42:41.807976+03 |            0 |                 |                  | 2026-12-07 21:09:21.116265+03
+(1 row)
+
+
+EXIT 0

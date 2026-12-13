@@ -1,0 +1,16 @@
+
+TIME 2026-12-07T18:13:14.043714+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-07T18:13:14.292210+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,20 @@
+
+TIME 2026-12-07T18:56:08.826240+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_switch_wal 
+---------------
+ 0/4400B090
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:56:11.207643+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ archived_count |    last_archived_wal     |      last_archived_time      | failed_count | last_failed_wal | last_failed_time |          stats_reset          
+----------------+--------------------------+------------------------------+--------------+-----------------+------------------+-------------------------------
+             69 | 000000010000000000000044 | 2026-12-07 21:56:08.89921+03 |            0 |                 |                  | 2026-12-07 21:09:21.116265+03
+(1 row)
+
+
+EXIT 0
