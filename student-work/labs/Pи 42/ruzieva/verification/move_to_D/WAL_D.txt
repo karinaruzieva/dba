@@ -1,0 +1,16 @@
+
+TIME 2026-12-09T18:36:48.774606+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+CHECKPOINT
+
+EXIT 0
+
+TIME 2026-12-09T18:36:49.306383+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pg_switch_wal 
+---------------
+ 0/8A000078
+(1 row)
+
+
+EXIT 0

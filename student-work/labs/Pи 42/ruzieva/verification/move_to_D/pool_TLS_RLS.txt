@@ -1,0 +1,15 @@
+
+TIME 2026-12-09T18:36:48.244990+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w host=127.0.0.1 port=6432 dbname=eshop user=app_backend -c SELECT current_user,count(*) FROM orders; SELECT ssl,version FROM pg_stat_ssl WHERE pid=pg_backend_pid();
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ ssl | version 
+-----+---------
+ t   | TLSv1.3
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,13 @@
+
+TIME 2026-12-09T22:36:55.376367+00:00
+COMMAND C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\dba-work\Ruzieva_DBA_20261207\outputs\Ruzieva_DBA\Start-Lab.ps1
+127.0.0.1:55432 - accepting connections
+Local environment loaded: user=pgbouncer_admin, port=6432. Secrets not printed.
+     version      
+------------------
+ PgBouncer 1.26.1
+(1 row)
+
+Lab start requested. Run Verify.ps1 to verify the exact instance and pool.
+
+EXIT 0

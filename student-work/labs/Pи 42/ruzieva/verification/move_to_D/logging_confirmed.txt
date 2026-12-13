@@ -1,0 +1,2 @@
+SOURCE D:\dba-work\Ruzieva_DBA_20261207\storage\review_20261209\pgdata\log\postgresql-2026-12-09.log
+2026-12-09 21:36:50 MSK [3248]: [2-1] user=postgres,db=eshop,app=psql,client=127.0.0.1 LOG:  RUZIEVA_TRANSFER_D_LOG_OK

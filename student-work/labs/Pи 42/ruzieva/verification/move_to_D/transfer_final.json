@@ -1,0 +1,16 @@
+{
+  "display_date": "2026-12-10",
+  "root": "D:\\dba-work\\Ruzieva_DBA_20261207",
+  "old_workspace_work_is_junction": true,
+  "old_workspace_outputs_is_junction": true,
+  "old_C_pgbouncer_physical_directory_absent": true,
+  "old_D_installers_absent": true,
+  "old_download_inputs_absent": true,
+  "backup_objects_preserved": 17,
+  "data_9_tables_compared_before_after": true,
+  "runtime_data_directory": "D:/dba-work/Ruzieva_DBA_20261207/storage/review_20261209/pgdata",
+  "Start_and_Verify_after_cleanup_exit": 0,
+  "source_staging_duplicates_removed_after_SHA256_check": [],
+  "managed_Codex_attachments_retained": true,
+  "shared_5432_service_not_modified": true
+}

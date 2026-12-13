@@ -1,0 +1,87 @@
+
+TIME 2026-12-09T18:36:47.988395+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+SELECT clock_timestamp(),version(),current_database(),current_user,inet_server_port(); SHOW data_directory; SHOW archive_command; SHOW ssl; SHOW max_wal_size; SHOW shared_preload_libraries; SELECT oid,spcname,pg_tablespace_location(oid) FROM pg_tablespace ORDER BY oid; SELECT * FROM pg_stat_archiver; SELECT version,script,success FROM flyway_schema_history ORDER BY installed_rank; SELECT pg_get_viewdef('orders_summary'::regclass,true); SELECT * FROM pg_policies ORDER BY tablename,policyname;
+        clock_timestamp        |                                 version                                 | current_database | current_user | inet_server_port 
+-------------------------------+-------------------------------------------------------------------------+------------------+--------------+------------------
+ 2026-12-09 21:36:47.952775+03 | PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | eshop            | postgres     |            55432
+(1 row)
+
+                         data_directory                          
+-----------------------------------------------------------------
+ D:/dba-work/Ruzieva_DBA_20261207/storage/review_20261209/pgdata
+(1 row)
+
+                            archive_command                             
+------------------------------------------------------------------------
+ copy /Y "%p" "D:/dba-work/Ruzieva_DBA_20261207/storage/wal_archive/%f"
+(1 row)
+
+ ssl 
+-----
+ on
+(1 row)
+
+ max_wal_size 
+--------------
+ 1GB
+(1 row)
+
+  shared_preload_libraries   
+-----------------------------
+ pg_stat_statements, pgaudit
+(1 row)
+
+  oid  |         spcname         |                       pg_tablespace_location                        
+-------+-------------------------+---------------------------------------------------------------------
+  1663 | pg_default              | 
+  1664 | pg_global               | 
+ 19517 | ruzieva_review_20261209 | D:\dba-work\Ruzieva_DBA_20261207\storage\review_20261209\tablespace
+(3 rows)
+
+ archived_count |    last_archived_wal     |      last_archived_time       | failed_count |     last_failed_wal      |       last_failed_time        |          stats_reset          
+----------------+--------------------------+-------------------------------+--------------+--------------------------+-------------------------------+-------------------------------
+            137 | 000000010000000000000088 | 2026-12-09 21:16:25.877352+03 |           39 | 000000010000000000000052 | 2026-12-07 22:48:41.183713+03 | 2026-12-07 21:09:21.116265+03
+(1 row)
+
+ version |                script                 | success 
+---------+---------------------------------------+---------
+ 1       | initial_eshop_schema                  | t
+ 002     | V002__add_products_category.sql       | t
+ 003     | V003__create_promo_codes.sql          | t
+         | R__orders_summary_view.sql            | t
+ 004     | V004__add_customer_loyalty_points.sql | t
+ 006     | V006__fix_manager_id.sql              | t
+ 007     | V007__add_confirmed_at_safe.sql       | t
+ 008     | V008__rename_customer_name.sql        | t
+         | R__orders_summary_view.sql            | t
+(9 rows)
+
+               pg_get_viewdef                
+---------------------------------------------
+  SELECT c.full_name AS customer_name,      +
+     c.region,                              +
+     o.status,                              +
+     count(*) AS order_count,               +
+     sum(o.total_amount) AS total_revenue   +
+    FROM customers c                        +
+      JOIN orders o ON o.customer_id = c.id +
+   GROUP BY c.full_name, c.region, o.status;
+(1 row)
+
+ schemaname | tablename |        policyname        | permissive |      roles       |  cmd   |                             qual                             |                         with_check                          
+------------+-----------+--------------------------+------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ public     | customers | customers_by_region      | PERMISSIVE | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ public     | customers | manager_customers_insert | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | customers | manager_customers_select | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | customers | manager_customers_update | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+ public     | orders    | app_active_orders        | PERMISSIVE | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ public     | orders    | app_insert_orders        | PERMISSIVE | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders        | PERMISSIVE | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | manager_orders_insert    | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | orders    | manager_orders_select    | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | orders    | manager_orders_update    | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+(10 rows)
+
+
+EXIT 0

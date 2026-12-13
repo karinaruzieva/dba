@@ -1,0 +1,15 @@
+
+TIME 2026-12-09T18:36:48.537241+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+    relname    | s | i | u | d | sequence_usage 
+---------------+---+---+---+---+----------------
+ audit_log     | t | t | t | f | t
+ customers     | t | t | t | f | t
+ order_items   | t | t | t | f | t
+ orders        | t | t | t | f | t
+ price_history | t | t | t | f | t
+ products      | t | t | t | f | t
+(6 rows)
+
+
+EXIT 0
