@@ -1,0 +1,16 @@
+                                                             QUERY PLAN                                                             
+------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on orders  (cost=46.08..3951.16 rows=3827 width=39) (actual time=0.959..9.431 rows=3922.00 loops=1)
+   Recheck Cond: (status = 'pending'::text)
+   Heap Blocks: exact=1644
+   Buffers: shared hit=1644 read=6
+   ->  Bitmap Index Scan on idx_orders_status  (cost=0.00..45.12 rows=3827 width=0) (actual time=0.605..0.606 rows=3922.00 loops=1)
+         Index Cond: (status = 'pending'::text)
+         Index Searches: 1
+         Buffers: shared read=6
+ Planning:
+   Buffers: shared hit=121 read=1
+ Planning Time: 9.633 ms
+ Execution Time: 9.894 ms
+(12 rows)
+

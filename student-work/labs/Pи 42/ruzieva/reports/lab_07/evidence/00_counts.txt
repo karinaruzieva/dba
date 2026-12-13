@@ -1,0 +1,15 @@
+
+TIME 2026-12-07T18:20:25.976321+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_database | current_user |        clock_timestamp        
+------------------+--------------+-------------------------------
+ eshop            | postgres     | 2026-12-07 21:20:25.680005+03
+(1 row)
+
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+     20000 |     1000 | 200000 |      600000
+(1 row)
+
+
+EXIT 0

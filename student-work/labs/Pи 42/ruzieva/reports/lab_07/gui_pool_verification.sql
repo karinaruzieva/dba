@@ -1,0 +1,1 @@
+SELECT current_database() AS database, current_user AS role, (SELECT count(*) FROM public.orders) AS visible_orders, inet_server_port() AS backend_port, ssl AS backend_tls, version AS tls_version, cipher FROM pg_stat_ssl WHERE pid = pg_backend_pid();

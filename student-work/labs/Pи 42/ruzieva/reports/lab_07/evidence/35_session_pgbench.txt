@@ -1,0 +1,58 @@
+Started UTC 2026-12-07T18:28:41.866709+00:00
+ROLE app_backend; RLS enabled; port 6432; clients=50 threads=4 duration=30s
+pgbench (18.7)
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+transaction type: C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_07\select.sql
+scaling factor: 1
+query mode: simple
+number of clients: 50
+number of threads: 4
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 112100
+number of failed transactions: 0 (0.000%)
+latency average = 13.169 ms
+initial connection time = 744.486 ms
+tps = 3796.837042 (without initial connection time)
+
+EXIT 0
+Elapsed 36.45599619997665

@@ -1,0 +1,16 @@
+                                                         QUERY PLAN                                                          
+-----------------------------------------------------------------------------------------------------------------------------
+ Gather  (cost=1000.00..6141.37 rows=3827 width=39) (actual time=9.021..155.771 rows=3922.00 loops=1)
+   Workers Planned: 2
+   Workers Launched: 2
+   Buffers: shared hit=3717
+   ->  Parallel Seq Scan on orders  (cost=0.00..4758.67 rows=1595 width=39) (actual time=2.600..31.070 rows=1307.33 loops=3)
+         Filter: (status = 'pending'::text)
+         Rows Removed by Filter: 65359
+         Buffers: shared hit=3717
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 11.907 ms
+ Execution Time: 157.847 ms
+(12 rows)
+

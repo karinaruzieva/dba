@@ -1,0 +1,11 @@
+SELECT current_user,count(*) FROM orders;
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ROLLBACK;
+WARNING:  25P01: there is no transaction in progress
+LOCATION:  UserAbortTransactionBlock, xact.c:4296
+ROLLBACK
+\q

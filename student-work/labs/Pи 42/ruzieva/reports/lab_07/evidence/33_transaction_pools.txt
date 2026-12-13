@@ -1,0 +1,27 @@
+
+2026-12-07T18:26:17.191817+00:00
+SHOW POOLS;
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us |  pool_mode  | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-------------+--------------------
+ eshop     | app_backend |        10 |         40 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |      12002 | transaction | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement   | 
+(2 rows)
+
+
+2026-12-07T18:26:29.145585+00:00
+SHOW POOLS;
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us |  pool_mode  | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-------------+--------------------
+ eshop     | app_backend |        14 |         36 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |      12618 | transaction | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement   | 
+(2 rows)
+
+
+2026-12-07T18:26:38.828231+00:00
+SHOW POOLS;
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us |  pool_mode  | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-------------+--------------------
+ eshop     | app_backend |         0 |          0 |                    0 |                     0 |         0 |                0 |                 0 |      10 |       0 |         0 |        0 |       0 |          0 | transaction | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement   | 
+(2 rows)
+

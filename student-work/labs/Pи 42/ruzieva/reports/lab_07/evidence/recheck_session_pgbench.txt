@@ -1,0 +1,61 @@
+Started UTC 2026-12-07T18:49:04.313653+00:00
+Port 6432; role app_backend; same RLS and select.sql; 50 clients, 4 threads, 30 seconds; server TLS required
+pgbench (18.7)
+transaction type: C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_07\select.sql
+scaling factor: 1
+query mode: simple
+number of clients: 50
+number of threads: 4
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 20309
+number of failed transactions: 0 (0.000%)
+latency average = 73.614 ms
+initial connection time = 422.766 ms
+tps = 679.222341 (without initial connection time)
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+NOTICE:  No server connection available in postgres backend, client being queued
+
+EXIT 0
+Elapsed 30.622381099965423

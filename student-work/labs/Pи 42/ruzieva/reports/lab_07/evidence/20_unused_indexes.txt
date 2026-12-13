@@ -1,0 +1,9 @@
+
+TIME 2026-12-07T18:20:47.326774+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ table_name | index_name | index_size | idx_scan 
+------------+------------+------------+----------
+(0 rows)
+
+
+EXIT 0

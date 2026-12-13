@@ -1,0 +1,17 @@
+
+TIME 2026-12-07T18:22:51.867072+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+ relname |                                 reloptions                                  
+---------+-----------------------------------------------------------------------------
+ orders  | {autovacuum_vacuum_scale_factor=0.01,autovacuum_analyze_scale_factor=0.005}
+(1 row)
+
+UPDATE 4000
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+EXIT 0

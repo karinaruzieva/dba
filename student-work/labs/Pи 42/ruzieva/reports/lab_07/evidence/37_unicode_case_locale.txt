@@ -1,0 +1,15 @@
+
+TIME 2026-12-07T19:16:32.323231+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ datname | datcollate | datctype 
+---------+------------+----------
+ eshop   | C          | C
+(1 row)
+
+   name   |  folded  | expected_match 
+----------+----------+----------------
+ Товар 42 | Товар 42 | f
+(1 row)
+
+
+EXIT 0

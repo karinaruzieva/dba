@@ -1,0 +1,11 @@
+
+TIME 2026-12-07T18:20:49.120256+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+UPDATE 1000
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+EXIT 0

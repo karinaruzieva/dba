@@ -1,0 +1,18 @@
+                                                                 QUERY PLAN                                                                  
+---------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=1707.23..1707.24 rows=1 width=16) (actual time=6.811..6.814 rows=1.00 loops=1)
+   Buffers: shared hit=572
+   ->  Bitmap Heap Scan on order_items  (cost=9.05..1704.24 rows=597 width=4) (actual time=0.734..6.552 rows=596.00 loops=1)
+         Recheck Cond: (product_id = 42)
+         Heap Blocks: exact=565
+         Buffers: shared hit=572
+         ->  Bitmap Index Scan on idx_order_items_product  (cost=0.00..8.90 rows=597 width=0) (actual time=0.366..0.366 rows=596.00 loops=1)
+               Index Cond: (product_id = 42)
+               Index Searches: 1
+               Buffers: shared hit=7
+ Planning:
+   Buffers: shared hit=99 read=1
+ Planning Time: 14.350 ms
+ Execution Time: 7.246 ms
+(14 rows)
+

@@ -1,0 +1,10 @@
+
+TIME 2026-12-07T18:20:48.254746+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ n_live_tup | n_dead_tup | threshold_default | threshold_tuned | autovacuum_count |        last_autovacuum        
+------------+------------+-------------------+-----------------+------------------+-------------------------------
+     200000 |          0 |             40050 |            2050 |                1 | 2026-12-07 21:19:10.146028+03
+(1 row)
+
+
+EXIT 0

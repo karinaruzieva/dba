@@ -1,0 +1,30 @@
+
+TIME 2026-12-07T18:27:09.832424+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-07 21:27:09.799127+03 |           31
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:27:15.430825+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-07 21:27:15.410049+03 |           10
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:27:21.021455+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-07 21:27:21.011508+03 |           10
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,39 @@
+
+TIME 2026-12-07T18:23:16.666929+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+VACUUM
+INFO:  vacuuming "eshop.public.orders"
+INFO:  launched 2 parallel vacuum workers for index cleanup (planned: 2)
+INFO:  finished vacuuming "eshop.public.orders": index scans: 0
+pages: 0 removed, 3717 remain, 1 scanned (0.03% of total), 0 eagerly scanned
+tuples: 0 removed, 200000 remain, 0 are dead but not yet removable
+removable cutoff: 1354, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 110 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.23 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_17170"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_17170": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1354, which was 0 XIDs old when operation ended
+new relfrozenxid: 1354, which is 15 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.944 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 32 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.orders"
+INFO:  "orders": scanned 3717 of 3717 pages, containing 200000 live rows and 0 dead rows; 30000 rows in sample, 200000 estimated total rows
+INFO:  finished analyzing table "eshop.public.orders"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 4065 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 4795 bytes, 0 buffers full
+system usage: CPU: user: 0.10 s, system: 0.03 s, elapsed: 0.14 s
+
+EXIT 0

@@ -1,0 +1,16 @@
+
+TIME 2026-12-07T19:17:49.316021+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+   name   |  folded  | matches_requested 
+----------+----------+-------------------
+ Товар 42 | Товар 42 | f
+(1 row)
+
+    collname     
+-----------------
+ pg_unicode_fast
+ und-x-icu
+(2 rows)
+
+
+EXIT 0

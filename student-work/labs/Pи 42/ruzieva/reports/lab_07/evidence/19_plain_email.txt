@@ -1,0 +1,12 @@
+                                                            QUERY PLAN                                                             
+-----------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using customers_email_key on customers  (cost=0.29..8.30 rows=1 width=88) (actual time=0.044..0.045 rows=0.00 loops=1)
+   Index Cond: (email = 'C42@Example.com'::text)
+   Index Searches: 1
+   Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=124
+ Planning Time: 15.379 ms
+ Execution Time: 0.362 ms
+(8 rows)
+

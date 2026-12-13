@@ -1,0 +1,33 @@
+
+TIME 2026-12-07T18:23:27.471154+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+psql: error: connection to server at "127.0.0.1", port 55432 failed: FATAL:  password authentication failed for user "app_backend"
+
+EXIT 2
+
+TIME 2026-12-07T18:26:05.310272+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ schemaname | tablename |    policyname     | permissive |    roles    |  cmd   |                            qual                             |                         with_check                          
+------------+-----------+-------------------+------------+-------------+--------+-------------------------------------------------------------+-------------------------------------------------------------
+ public     | orders    | app_active_orders | PERMISSIVE | {eshop_app} | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text])) | 
+ public     | orders    | app_insert_orders | PERMISSIVE | {eshop_app} | INSERT |                                                             | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders | PERMISSIVE | {eshop_app} | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text])) | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+(3 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:26:05.803928+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ postgres_all_orders 
+---------------------
+              200000
+(1 row)
+
+
+EXIT 0

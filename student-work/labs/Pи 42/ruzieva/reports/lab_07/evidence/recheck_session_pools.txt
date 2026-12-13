@@ -1,0 +1,224 @@
+SHOW POOLS;
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         0 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+\watch 1
+                                                                                                            07.12.2026 21:49:04 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         0 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:05 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         3 |         47 |                    0 |                     0 |         3 |                0 |                 0 |       0 |       0 |         0 |        1 |       0 |     457950 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:06 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         5 |         45 |                    0 |                     0 |         5 |                0 |                 0 |       0 |       0 |         0 |        1 |       1 |     701822 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:07 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         6 |         44 |                    0 |                     0 |         6 |                0 |                 0 |       0 |       0 |         0 |        1 |       2 |     799619 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:08 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         6 |         44 |                    0 |                     0 |         6 |                0 |                 0 |       0 |       0 |         0 |        1 |       3 |     937313 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:09 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         6 |         44 |                    0 |                     0 |         6 |                0 |                 0 |       0 |       0 |         0 |        1 |       4 |     947781 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:10 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         7 |         43 |                    0 |                     0 |         7 |                0 |                 0 |       0 |       0 |         0 |        1 |       5 |     964805 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:12 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         7 |         43 |                    0 |                     0 |         7 |                0 |                 0 |       0 |       0 |         0 |        1 |       7 |     521584 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:13 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         7 |         43 |                    0 |                     0 |         7 |                0 |                 0 |       0 |       0 |         0 |        1 |       8 |     527174 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:14 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         8 |         42 |                    0 |                     0 |         8 |                0 |                 0 |       0 |       0 |         0 |        1 |       9 |     544473 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:15 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         8 |         42 |                    0 |                     0 |         8 |                0 |                 0 |       0 |       0 |         0 |        1 |      10 |     563423 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:16 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         8 |         42 |                    0 |                     0 |         8 |                0 |                 0 |       0 |       0 |         0 |        1 |      11 |     586213 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:17 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         9 |         41 |                    0 |                     0 |         9 |                0 |                 0 |       0 |       0 |         0 |        1 |      12 |     683356 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:18 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         9 |         41 |                    0 |                     0 |         9 |                0 |                 0 |       0 |       0 |         0 |        1 |      13 |     684958 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:20 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        10 |         40 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        1 |      15 |     565795 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:21 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        10 |         40 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        1 |      16 |     580006 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:22 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        10 |         40 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        1 |      17 |     914855 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:23 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        10 |         40 |                    0 |                     0 |        10 |                0 |                 0 |       0 |       0 |         0 |        1 |      18 |     930786 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:24 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        11 |         39 |                    0 |                     0 |        11 |                0 |                 0 |       0 |       0 |         0 |        1 |      19 |     961920 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:25 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        11 |         39 |                    0 |                     0 |        11 |                0 |                 0 |       0 |       0 |         0 |        1 |      20 |     964555 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:27 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        11 |         39 |                    0 |                     0 |        11 |                0 |                 0 |       0 |       0 |         0 |        1 |      22 |      55923 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:28 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        11 |         39 |                    0 |                     0 |        11 |                0 |                 0 |       0 |       0 |         0 |        1 |      23 |     230146 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:29 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        11 |         39 |                    0 |                     0 |        11 |                0 |                 0 |       0 |       0 |         0 |        1 |      24 |     246294 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:30 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        12 |         38 |                    0 |                     0 |        12 |                0 |                 0 |       0 |       0 |         0 |        1 |      25 |     260812 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:31 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        12 |         38 |                    0 |                     0 |        12 |                0 |                 0 |       0 |       0 |         0 |        1 |      26 |     740043 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:32 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |        13 |         37 |                    0 |                     0 |        13 |                0 |                 0 |       0 |       0 |         0 |        1 |      27 |     754595 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+
+                                                                                                            07.12.2026 21:49:34 (every 1s)
+
+ database  |    user     | cl_active | cl_waiting | cl_active_cancel_req | cl_waiting_cancel_req | sv_active | sv_active_cancel | sv_being_canceled | sv_idle | sv_used | sv_tested | sv_login | maxwait | maxwait_us | pool_mode | load_balance_hosts 
+-----------+-------------+-----------+------------+----------------------+-----------------------+-----------+------------------+-------------------+---------+---------+-----------+----------+---------+------------+-----------+--------------------
+ eshop     | app_backend |         9 |         33 |                    0 |                     0 |         9 |                0 |                 0 |       0 |       0 |         4 |        1 |      29 |     628981 | session   | 
+ pgbouncer | pgbouncer   |         1 |          0 |                    0 |                     0 |         0 |                0 |                 0 |       0 |       0 |         0 |        0 |       0 |          0 | statement | 
+(2 rows)
+

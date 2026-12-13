@@ -1,0 +1,2061 @@
+
+TIME 2026-12-07T18:23:22.359936+00:00
+COMMAND D:\PostgreSQL\18\bin\vacuumdb.exe -w -d eshop --analyze --verbose
+vacuumdb: vacuuming database "eshop"
+INFO:  vacuuming "eshop.public.order_items"
+INFO:  launched 2 parallel vacuum workers for index cleanup (planned: 2)
+INFO:  finished vacuuming "eshop.public.order_items": index scans: 0
+pages: 0 removed, 5000 remain, 1 scanned (0.02% of total), 0 eagerly scanned
+tuples: 0 removed, 600000 remain, 0 are dead but not yet removable
+removable cutoff: 1355, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.059 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 56 hits, 2 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.26 s
+INFO:  analyzing "public.order_items"
+INFO:  "order_items": scanned 5000 of 5000 pages, containing 600000 live rows and 0 dead rows; 30000 rows in sample, 600000 estimated total rows
+INFO:  finished analyzing table "eshop.public.order_items"
+avg read rate: 0.000 MB/s, avg write rate: 0.082 MB/s
+buffer usage: 5197 hits, 0 reads, 4 dirtied
+WAL usage: 13 records, 3 full page images, 22480 bytes, 0 buffers full
+system usage: CPU: user: 0.17 s, system: 0.14 s, elapsed: 0.37 s
+INFO:  vacuuming "eshop.public.orders"
+INFO:  launched 2 parallel vacuum workers for index cleanup (planned: 2)
+INFO:  finished vacuuming "eshop.public.orders": index scans: 0
+pages: 0 removed, 3717 remain, 1 scanned (0.03% of total), 0 eagerly scanned
+tuples: 0 removed, 200000 remain, 0 are dead but not yet removable
+removable cutoff: 1356, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 87 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.20 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_17170"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_17170": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1356, which was 0 XIDs old when operation ended
+new relfrozenxid: 1356, which is 2 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 33 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.orders"
+INFO:  "orders": scanned 3717 of 3717 pages, containing 200000 live rows and 0 dead rows; 30000 rows in sample, 200000 estimated total rows
+INFO:  finished analyzing table "eshop.public.orders"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 3861 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 4955 bytes, 0 buffers full
+system usage: CPU: user: 0.17 s, system: 0.04 s, elapsed: 0.22 s
+INFO:  vacuuming "eshop.public.customers"
+INFO:  launched 1 parallel vacuum worker for index cleanup (planned: 1)
+INFO:  finished vacuuming "eshop.public.customers": index scans: 0
+pages: 0 removed, 217 remain, 1 scanned (0.46% of total), 0 eagerly scanned
+tuples: 0 removed, 20000 remain, 0 are dead but not yet removable
+removable cutoff: 1357, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.050 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 61 hits, 1 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.01 s, elapsed: 0.15 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_17148"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_17148": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1357, which was 0 XIDs old when operation ended
+new relfrozenxid: 1357, which is 87 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.532 MB/s, avg write rate: 5.065 MB/s
+buffer usage: 27 hits, 1 reads, 2 dirtied
+WAL usage: 2 records, 2 full page images, 12132 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.customers"
+INFO:  "customers": scanned 217 of 217 pages, containing 20000 live rows and 0 dead rows; 20000 rows in sample, 20000 estimated total rows
+INFO:  finished analyzing table "eshop.public.customers"
+avg read rate: 0.000 MB/s, avg write rate: 0.215 MB/s
+buffer usage: 286 hits, 0 reads, 3 dirtied
+WAL usage: 10 records, 3 full page images, 14269 bytes, 0 buffers full
+system usage: CPU: user: 0.09 s, system: 0.01 s, elapsed: 0.10 s
+INFO:  vacuuming "eshop.pg_catalog.pg_proc"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_proc": index scans: 1
+pages: 0 removed, 103 remain, 65 scanned (63.11% of total), 0 eagerly scanned
+tuples: 5 removed, 3661 remain, 0 are dead but not yet removable
+removable cutoff: 1358, which was 0 XIDs old when operation ended
+new relfrozenxid: 1358, which is 613 XIDs ahead of previous value
+frozen: 2 pages from table (1.94% of total) had 3 tuples frozen
+visibility map: 7 pages set all-visible, 7 pages set all-frozen (0 were all-visible)
+index scan needed: 6 pages from table (5.83% of total) had 9 dead item identifiers removed
+index "pg_proc_oid_index": pages: 12 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_proc_proname_args_nsp_index": pages: 33 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 5.761 MB/s, avg write rate: 1.879 MB/s
+buffer usage: 165 hits, 46 reads, 15 dirtied
+WAL usage: 24 records, 15 full page images, 107193 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1255"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1255": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 3 remain, 0 are dead but not yet removable
+removable cutoff: 1358, which was 0 XIDs old when operation ended
+new relfrozenxid: 1358, which is 613 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.765 MB/s, avg write rate: 0.128 MB/s
+buffer usage: 29 hits, 6 reads, 1 dirtied
+WAL usage: 1 records, 1 full page images, 7119 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  analyzing "pg_catalog.pg_proc"
+INFO:  "pg_proc": scanned 103 of 103 pages, containing 3417 live rows and 0 dead rows; 3417 rows in sample, 3417 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_proc"
+avg read rate: 3.450 MB/s, avg write rate: 1.623 MB/s
+buffer usage: 1250 hits, 34 reads, 16 dirtied
+WAL usage: 95 records, 14 full page images, 115261 bytes, 0 buffers full
+system usage: CPU: user: 0.04 s, system: 0.00 s, elapsed: 0.07 s
+INFO:  vacuuming "eshop.pg_catalog.pg_attribute"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_attribute": index scans: 1
+pages: 0 removed, 73 remain, 26 scanned (35.62% of total), 0 eagerly scanned
+tuples: 154 removed, 3386 remain, 0 are dead but not yet removable
+removable cutoff: 1359, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 1 pages from table (1.37% of total) had 2 tuples frozen
+visibility map: 10 pages set all-visible, 4 pages set all-frozen (0 were all-visible)
+index scan needed: 7 pages from table (9.59% of total) had 205 dead item identifiers removed
+index "pg_attribute_relid_attnam_index": pages: 18 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_attribute_relid_attnum_index": pages: 12 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 1.873 MB/s, avg write rate: 2.409 MB/s
+buffer usage: 102 hits, 14 reads, 18 dirtied
+WAL usage: 31 records, 18 full page images, 90391 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.05 s
+INFO:  analyzing "pg_catalog.pg_attribute"
+INFO:  "pg_attribute": scanned 73 of 73 pages, containing 3395 live rows and 0 dead rows; 3395 rows in sample, 3395 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_attribute"
+avg read rate: 4.464 MB/s, avg write rate: 0.797 MB/s
+buffer usage: 296 hits, 28 reads, 5 dirtied
+WAL usage: 46 records, 5 full page images, 27489 bytes, 0 buffers full
+system usage: CPU: user: 0.03 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_catalog.pg_description"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_description": index scans: 0
+pages: 0 removed, 46 remain, 1 scanned (2.17% of total), 0 eagerly scanned
+tuples: 0 removed, 5385 remain, 0 are dead but not yet removable
+removable cutoff: 1360, which was 0 XIDs old when operation ended
+new relfrozenxid: 1360, which is 615 XIDs ahead of previous value
+frozen: 1 pages from table (2.17% of total) had 1 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.840 MB/s, avg write rate: 1.008 MB/s
+buffer usage: 32 hits, 5 reads, 6 dirtied
+WAL usage: 7 records, 6 full page images, 47761 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2609"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2609": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1360, which was 0 XIDs old when operation ended
+new relfrozenxid: 1360, which is 615 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.252 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_description"
+INFO:  "pg_description": scanned 46 of 46 pages, containing 5386 live rows and 0 dead rows; 5386 rows in sample, 5386 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_description"
+avg read rate: 20.680 MB/s, avg write rate: 2.757 MB/s
+buffer usage: 73 hits, 45 reads, 6 dirtied
+WAL usage: 17 records, 6 full page images, 43602 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_catalog.pg_collation"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_collation": index scans: 0
+pages: 0 removed, 42 remain, 1 scanned (2.38% of total), 0 eagerly scanned
+tuples: 0 removed, 2346 remain, 0 are dead but not yet removable
+removable cutoff: 1361, which was 0 XIDs old when operation ended
+new relfrozenxid: 1361, which is 616 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.034 MB/s, avg write rate: 0.172 MB/s
+buffer usage: 15 hits, 6 reads, 1 dirtied
+WAL usage: 1 records, 1 full page images, 8311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3456"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3456": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1361, which was 0 XIDs old when operation ended
+new relfrozenxid: 1361, which is 616 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.946 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_collation"
+INFO:  "pg_collation": scanned 42 of 42 pages, containing 2346 live rows and 0 dead rows; 2346 rows in sample, 2346 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_collation"
+avg read rate: 24.038 MB/s, avg write rate: 2.404 MB/s
+buffer usage: 128 hits, 40 reads, 4 dirtied
+WAL usage: 23 records, 4 full page images, 26391 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_catalog.pg_statistic"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_statistic": index scans: 1
+pages: 0 removed, 41 remain, 41 scanned (100.00% of total), 0 eagerly scanned
+tuples: 97 removed, 486 remain, 0 are dead but not yet removable
+removable cutoff: 1362, which was 0 XIDs old when operation ended
+new relfrozenxid: 1280, which is 1 XIDs ahead of previous value
+frozen: 1 pages from table (2.44% of total) had 22 tuples frozen
+visibility map: 27 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 10 pages from table (24.39% of total) had 44 dead item identifiers removed
+index "pg_statistic_relid_att_inh_index": pages: 5 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.000 MB/s, avg write rate: 5.447 MB/s
+buffer usage: 119 hits, 0 reads, 3 dirtied
+WAL usage: 67 records, 3 full page images, 29379 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2619"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2619": index scans: 1
+pages: 0 removed, 10 remain, 10 scanned (100.00% of total), 0 eagerly scanned
+tuples: 28 removed, 16 remain, 0 are dead but not yet removable
+removable cutoff: 1362, which was 0 XIDs old when operation ended
+new relfrozenxid: 1289, which is 544 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 10 pages set all-visible, 6 pages set all-frozen (0 were all-visible)
+index scan needed: 8 pages from table (80.00% of total) had 36 dead item identifiers removed
+index "pg_toast_2619_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 1.003 MB/s, avg write rate: 2.006 MB/s
+buffer usage: 49 hits, 3 reads, 6 dirtied
+WAL usage: 34 records, 6 full page images, 46490 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.02 s
+INFO:  vacuuming "eshop.pg_catalog.pg_type"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_type": index scans: 1
+pages: 0 removed, 16 remain, 16 scanned (100.00% of total), 0 eagerly scanned
+tuples: 10 removed, 637 remain, 0 are dead but not yet removable
+removable cutoff: 1362, which was 0 XIDs old when operation ended
+new relfrozenxid: 1362, which is 617 XIDs ahead of previous value
+frozen: 2 pages from table (12.50% of total) had 16 tuples frozen
+visibility map: 2 pages set all-visible, 2 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (6.25% of total) had 12 dead item identifiers removed
+index "pg_type_oid_index": pages: 4 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_type_typname_nsp_index": pages: 6 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 1.149 MB/s, avg write rate: 1.034 MB/s
+buffer usage: 60 hits, 10 reads, 9 dirtied
+WAL usage: 16 records, 9 full page images, 59224 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1247"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1247": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1362, which was 0 XIDs old when operation ended
+new relfrozenxid: 1362, which is 617 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.548 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_type"
+INFO:  "pg_type": scanned 16 of 16 pages, containing 637 live rows and 0 dead rows; 637 rows in sample, 637 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_type"
+avg read rate: 0.000 MB/s, avg write rate: 0.488 MB/s
+buffer usage: 384 hits, 0 reads, 1 dirtied
+WAL usage: 67 records, 1 full page images, 13392 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_catalog.pg_operator"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_operator": index scans: 0
+pages: 0 removed, 14 remain, 14 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 799 remain, 0 are dead but not yet removable
+removable cutoff: 1363, which was 0 XIDs old when operation ended
+new relfrozenxid: 1363, which is 618 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.698 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 44 hits, 4 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  analyzing "pg_catalog.pg_operator"
+INFO:  "pg_operator": scanned 14 of 14 pages, containing 799 live rows and 0 dead rows; 799 rows in sample, 799 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_operator"
+avg read rate: 0.000 MB/s, avg write rate: 1.116 MB/s
+buffer usage: 182 hits, 0 reads, 1 dirtied
+WAL usage: 35 records, 1 full page images, 15656 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_depend"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_depend": index scans: 1
+pages: 0 removed, 15 remain, 15 scanned (100.00% of total), 0 eagerly scanned
+tuples: 56 removed, 1897 remain, 0 are dead but not yet removable
+removable cutoff: 1364, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 2 pages from table (13.33% of total) had 129 tuples frozen
+visibility map: 5 pages set all-visible, 2 pages set all-frozen (0 were all-visible)
+index scan needed: 2 pages from table (13.33% of total) had 62 dead item identifiers removed
+index "pg_depend_depender_index": pages: 12 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_depend_reference_index": pages: 8 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 2.672 MB/s, avg write rate: 1.870 MB/s
+buffer usage: 96 hits, 20 reads, 14 dirtied
+WAL usage: 22 records, 14 full page images, 100196 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.05 s
+INFO:  analyzing "pg_catalog.pg_depend"
+INFO:  "pg_depend": scanned 15 of 15 pages, containing 1897 live rows and 0 dead rows; 1897 rows in sample, 1897 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_depend"
+avg read rate: 0.000 MB/s, avg write rate: 2.344 MB/s
+buffer usage: 118 hits, 0 reads, 3 dirtied
+WAL usage: 17 records, 3 full page images, 21335 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_catalog.pg_rewrite"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_rewrite": index scans: 1
+pages: 0 removed, 15 remain, 15 scanned (100.00% of total), 0 eagerly scanned
+tuples: 5 removed, 149 remain, 0 are dead but not yet removable
+removable cutoff: 1365, which was 0 XIDs old when operation ended
+new relfrozenxid: 1365, which is 620 XIDs ahead of previous value
+frozen: 1 pages from table (6.67% of total) had 2 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (6.67% of total) had 5 dead item identifiers removed
+index "pg_rewrite_oid_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_rewrite_rel_rulename_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 2.619 MB/s, avg write rate: 1.310 MB/s
+buffer usage: 62 hits, 14 reads, 7 dirtied
+WAL usage: 12 records, 7 full page images, 45821 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2618"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2618": index scans: 1
+pages: 0 removed, 65 remain, 2 scanned (3.08% of total), 0 eagerly scanned
+tuples: 2 removed, 279 remain, 0 are dead but not yet removable
+removable cutoff: 1365, which was 0 XIDs old when operation ended
+new relfrozenxid: 1327, which is 582 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 2 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 2 pages from table (3.08% of total) had 6 dead item identifiers removed
+index "pg_toast_2618_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.515 MB/s, avg write rate: 1.803 MB/s
+buffer usage: 44 hits, 2 reads, 7 dirtied
+WAL usage: 12 records, 7 full page images, 48927 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  analyzing "pg_catalog.pg_rewrite"
+INFO:  "pg_rewrite": scanned 15 of 15 pages, containing 149 live rows and 0 dead rows; 149 rows in sample, 149 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_rewrite"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 97 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 1742 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_class"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_class": index scans: 1
+pages: 0 removed, 14 remain, 14 scanned (100.00% of total), 0 eagerly scanned
+tuples: 28 removed, 453 remain, 0 are dead but not yet removable
+removable cutoff: 1366, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 2 pages from table (14.29% of total) had 8 tuples frozen
+visibility map: 9 pages set all-visible, 5 pages set all-frozen (0 were all-visible)
+index scan needed: 7 pages from table (50.00% of total) had 38 dead item identifiers removed
+index "pg_class_oid_index": pages: 4 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_class_relname_nsp_index": pages: 6 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_class_tblspc_relfilenode_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.000 MB/s, avg write rate: 1.922 MB/s
+buffer usage: 81 hits, 0 reads, 12 dirtied
+WAL usage: 32 records, 12 full page images, 78328 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.04 s
+INFO:  analyzing "pg_catalog.pg_class"
+INFO:  "pg_class": scanned 14 of 14 pages, containing 453 live rows and 0 dead rows; 453 rows in sample, 453 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_class"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 468 hits, 0 reads, 0 dirtied
+WAL usage: 83 records, 0 full page images, 14901 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.public.products"
+INFO:  finished vacuuming "eshop.public.products": index scans: 0
+pages: 0 removed, 10 remain, 10 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 1000 remain, 0 are dead but not yet removable
+removable cutoff: 1367, which was 0 XIDs old when operation ended
+new relfrozenxid: 1272, which is 2 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 10 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.093 MB/s, avg write rate: 3.278 MB/s
+buffer usage: 67 hits, 1 reads, 3 dirtied
+WAL usage: 13 records, 13 full page images, 101734 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_17190"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_17190": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1367, which was 0 XIDs old when operation ended
+new relfrozenxid: 1367, which is 97 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.597 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.products"
+INFO:  "products": scanned 10 of 10 pages, containing 1000 live rows and 0 dead rows; 1000 rows in sample, 1000 estimated total rows
+INFO:  finished analyzing table "eshop.public.products"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 75 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 1316 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.information_schema.sql_features"
+INFO:  finished vacuuming "eshop.information_schema.sql_features": index scans: 0
+pages: 0 removed, 8 remain, 8 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 755 remain, 0 are dead but not yet removable
+removable cutoff: 1368, which was 0 XIDs old when operation ended
+new relfrozenxid: 1368, which is 623 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.919 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 22 hits, 12 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_14942"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_14942": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1368, which was 0 XIDs old when operation ended
+new relfrozenxid: 1368, which is 623 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.745 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "information_schema.sql_features"
+INFO:  "sql_features": scanned 8 of 8 pages, containing 755 live rows and 0 dead rows; 755 rows in sample, 755 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_features"
+avg read rate: 0.000 MB/s, avg write rate: 1.302 MB/s
+buffer usage: 207 hits, 0 reads, 1 dirtied
+WAL usage: 26 records, 1 full page images, 13240 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_amop"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_amop": index scans: 0
+pages: 0 removed, 7 remain, 7 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 945 remain, 0 are dead but not yet removable
+removable cutoff: 1369, which was 0 XIDs old when operation ended
+new relfrozenxid: 1369, which is 624 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.077 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 41 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.03 s
+INFO:  analyzing "pg_catalog.pg_amop"
+INFO:  "pg_amop": scanned 7 of 7 pages, containing 945 live rows and 0 dead rows; 945 rows in sample, 945 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_amop"
+avg read rate: 0.000 MB/s, avg write rate: 3.906 MB/s
+buffer usage: 121 hits, 0 reads, 2 dirtied
+WAL usage: 23 records, 2 full page images, 16935 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_constraint"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_constraint": index scans: 0
+pages: 0 removed, 6 remain, 6 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 228 remain, 0 are dead but not yet removable
+removable cutoff: 1370, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 2 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.397 MB/s, avg write rate: 1.191 MB/s
+buffer usage: 69 hits, 2 reads, 6 dirtied
+WAL usage: 6 records, 6 full page images, 45207 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.03 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2606"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2606": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1370, which was 0 XIDs old when operation ended
+new relfrozenxid: 1370, which is 625 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.877 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_constraint"
+INFO:  "pg_constraint": scanned 6 of 6 pages, containing 228 live rows and 0 dead rows; 228 rows in sample, 228 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_constraint"
+avg read rate: 0.000 MB/s, avg write rate: 11.719 MB/s
+buffer usage: 437 hits, 0 reads, 6 dirtied
+WAL usage: 81 records, 6 full page images, 52656 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_amproc"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_amproc": index scans: 0
+pages: 0 removed, 5 remain, 5 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 714 remain, 0 are dead but not yet removable
+removable cutoff: 1371, which was 0 XIDs old when operation ended
+new relfrozenxid: 1371, which is 626 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.251 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 35 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  analyzing "pg_catalog.pg_amproc"
+INFO:  "pg_amproc": scanned 5 of 5 pages, containing 714 live rows and 0 dead rows; 714 rows in sample, 714 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_amproc"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 63 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 592 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_index"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_index": index scans: 1
+pages: 0 removed, 6 remain, 6 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 183 remain, 0 are dead but not yet removable
+removable cutoff: 1372, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 6 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (16.67% of total) had 4 dead item identifiers removed
+index "pg_index_indrelid_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_index_indexrelid_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.000 MB/s, avg write rate: 4.532 MB/s
+buffer usage: 47 hits, 0 reads, 12 dirtied
+WAL usage: 15 records, 12 full page images, 75825 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.02 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2610"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2610": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1372, which was 0 XIDs old when operation ended
+new relfrozenxid: 1372, which is 627 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.939 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 42 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_index"
+INFO:  "pg_index": scanned 6 of 6 pages, containing 183 live rows and 0 dead rows; 183 rows in sample, 183 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_index"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 261 hits, 0 reads, 0 dirtied
+WAL usage: 43 records, 0 full page images, 8584 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_ts_config_map"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_ts_config_map": index scans: 0
+pages: 0 removed, 4 remain, 4 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 570 remain, 0 are dead but not yet removable
+removable cutoff: 1373, which was 0 XIDs old when operation ended
+new relfrozenxid: 1373, which is 628 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.513 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 17 hits, 9 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.02 s
+INFO:  analyzing "pg_catalog.pg_ts_config_map"
+INFO:  "pg_ts_config_map": scanned 4 of 4 pages, containing 570 live rows and 0 dead rows; 570 rows in sample, 570 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_config_map"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 45 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 304 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_opclass"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_opclass": index scans: 0
+pages: 0 removed, 3 remain, 3 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 177 remain, 0 are dead but not yet removable
+removable cutoff: 1374, which was 0 XIDs old when operation ended
+new relfrozenxid: 1374, which is 629 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.007 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 20 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  analyzing "pg_catalog.pg_opclass"
+INFO:  "pg_opclass": scanned 3 of 3 pages, containing 177 live rows and 0 dead rows; 177 rows in sample, 177 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_opclass"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 90 hits, 0 reads, 0 dirtied
+WAL usage: 15 records, 0 full page images, 2478 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_aggregate"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_aggregate": index scans: 0
+pages: 0 removed, 3 remain, 3 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 161 remain, 0 are dead but not yet removable
+removable cutoff: 1375, which was 0 XIDs old when operation ended
+new relfrozenxid: 1375, which is 630 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.367 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 6 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2600"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2600": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1375, which was 0 XIDs old when operation ended
+new relfrozenxid: 1375, which is 630 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.176 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_aggregate"
+INFO:  "pg_aggregate": scanned 3 of 3 pages, containing 161 live rows and 0 dead rows; 161 rows in sample, 161 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_aggregate"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 206 hits, 0 reads, 0 dirtied
+WAL usage: 42 records, 0 full page images, 5657 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_init_privs"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_init_privs": index scans: 1
+pages: 0 removed, 3 remain, 3 scanned (100.00% of total), 0 eagerly scanned
+tuples: 9 removed, 232 remain, 0 are dead but not yet removable
+removable cutoff: 1376, which was 0 XIDs old when operation ended
+new relfrozenxid: 1376, which is 631 XIDs ahead of previous value
+frozen: 1 pages from table (33.33% of total) had 3 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (33.33% of total) had 7 dead item identifiers removed
+index "pg_init_privs_o_c_o_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 1.131 MB/s, avg write rate: 1.131 MB/s
+buffer usage: 44 hits, 6 reads, 6 dirtied
+WAL usage: 10 records, 6 full page images, 47128 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3394"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3394": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1376, which was 0 XIDs old when operation ended
+new relfrozenxid: 1376, which is 631 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.542 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_init_privs"
+INFO:  "pg_init_privs": scanned 3 of 3 pages, containing 232 live rows and 0 dead rows; 232 rows in sample, 232 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_init_privs"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 57 hits, 0 reads, 0 dirtied
+WAL usage: 5 records, 0 full page images, 1720 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_cast"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_cast": index scans: 0
+pages: 0 removed, 2 remain, 2 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 235 remain, 0 are dead but not yet removable
+removable cutoff: 1377, which was 0 XIDs old when operation ended
+new relfrozenxid: 1377, which is 632 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.986 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 29 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  analyzing "pg_catalog.pg_cast"
+INFO:  "pg_cast": scanned 2 of 2 pages, containing 235 live rows and 0 dead rows; 235 rows in sample, 235 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_cast"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 68 hits, 0 reads, 0 dirtied
+WAL usage: 10 records, 0 full page images, 1818 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_opfamily"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_opfamily": index scans: 0
+pages: 0 removed, 2 remain, 2 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 146 remain, 0 are dead but not yet removable
+removable cutoff: 1378, which was 0 XIDs old when operation ended
+new relfrozenxid: 1378, which is 633 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.943 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 17 hits, 6 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.05 s
+INFO:  analyzing "pg_catalog.pg_opfamily"
+INFO:  "pg_opfamily": scanned 2 of 2 pages, containing 146 live rows and 0 dead rows; 146 rows in sample, 146 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_opfamily"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 53 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 512 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_shdepend"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_shdepend": index scans: 1
+pages: 0 removed, 2 remain, 2 scanned (100.00% of total), 0 eagerly scanned
+tuples: 20 removed, 128 remain, 0 are dead but not yet removable
+removable cutoff: 1379, which was 0 XIDs old when operation ended
+new relfrozenxid: 1169, which is 424 XIDs ahead of previous value
+frozen: 1 pages from table (50.00% of total) had 8 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (50.00% of total) had 20 dead item identifiers removed
+index "pg_shdepend_depender_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_shdepend_reference_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.115 MB/s, avg write rate: 0.344 MB/s
+buffer usage: 72 hits, 1 reads, 3 dirtied
+WAL usage: 10 records, 5 full page images, 28747 bytes, 0 buffers full
+system usage: CPU: user: 0.03 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  analyzing "pg_catalog.pg_shdepend"
+INFO:  "pg_shdepend": scanned 2 of 2 pages, containing 128 live rows and 0 dead rows; 128 rows in sample, 128 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shdepend"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 79 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 1222 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_conversion"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_conversion": index scans: 0
+pages: 0 removed, 2 remain, 2 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 128 remain, 0 are dead but not yet removable
+removable cutoff: 1380, which was 0 XIDs old when operation ended
+new relfrozenxid: 1380, which is 635 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.865 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 15 hits, 9 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.08 s
+INFO:  analyzing "pg_catalog.pg_conversion"
+INFO:  "pg_conversion": scanned 2 of 2 pages, containing 128 live rows and 0 dead rows; 128 rows in sample, 128 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_conversion"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 85 hits, 0 reads, 0 dirtied
+WAL usage: 15 records, 0 full page images, 1635 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.information_schema.sql_sizing"
+INFO:  finished vacuuming "eshop.information_schema.sql_sizing": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 23 remain, 0 are dead but not yet removable
+removable cutoff: 1381, which was 0 XIDs old when operation ended
+new relfrozenxid: 1381, which is 636 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.570 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 13 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_14957"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_14957": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1381, which was 0 XIDs old when operation ended
+new relfrozenxid: 1381, which is 636 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.450 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "information_schema.sql_sizing"
+INFO:  "sql_sizing": scanned 1 of 1 pages, containing 23 live rows and 0 dead rows; 23 rows in sample, 23 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_sizing"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 55 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 312 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_authid"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_authid": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 25 remain, 0 are dead but not yet removable
+removable cutoff: 1382, which was 0 XIDs old when operation ended
+new relfrozenxid: 896, which is 151 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.800 MB/s, avg write rate: 2.999 MB/s
+buffer usage: 16 hits, 3 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 36927 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  analyzing "pg_catalog.pg_authid"
+INFO:  "pg_authid": scanned 1 of 1 pages, containing 25 live rows and 0 dead rows; 25 rows in sample, 25 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_authid"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 122 hits, 0 reads, 0 dirtied
+WAL usage: 24 records, 0 full page images, 3973 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_attrdef"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_attrdef": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 14 remain, 0 are dead but not yet removable
+removable cutoff: 1383, which was 0 XIDs old when operation ended
+new relfrozenxid: 1185, which is 440 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 2.607 MB/s
+buffer usage: 30 hits, 0 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 37391 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2604"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2604": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1383, which was 0 XIDs old when operation ended
+new relfrozenxid: 1383, which is 638 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.808 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_attrdef"
+INFO:  "pg_attrdef": scanned 1 of 1 pages, containing 14 live rows and 0 dead rows; 14 rows in sample, 14 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_attrdef"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 46 hits, 0 reads, 0 dirtied
+WAL usage: 6 records, 0 full page images, 474 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.information_schema.sql_implementation_info"
+INFO:  finished vacuuming "eshop.information_schema.sql_implementation_info": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 12 remain, 0 are dead but not yet removable
+removable cutoff: 1384, which was 0 XIDs old when operation ended
+new relfrozenxid: 1384, which is 639 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.476 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 13 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.08 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_14947"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_14947": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1384, which was 0 XIDs old when operation ended
+new relfrozenxid: 1384, which is 639 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.714 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "information_schema.sql_implementation_info"
+INFO:  "sql_implementation_info": scanned 1 of 1 pages, containing 12 live rows and 0 dead rows; 12 rows in sample, 12 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_implementation_info"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 45 hits, 0 reads, 0 dirtied
+WAL usage: 5 records, 0 full page images, 380 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_am"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_am": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 7 remain, 0 are dead but not yet removable
+removable cutoff: 1385, which was 0 XIDs old when operation ended
+new relfrozenxid: 1385, which is 640 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.601 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 37 hits, 6 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.07 s
+INFO:  analyzing "pg_catalog.pg_am"
+INFO:  "pg_am": scanned 1 of 1 pages, containing 7 live rows and 0 dead rows; 7 rows in sample, 7 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_am"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 45 hits, 0 reads, 0 dirtied
+WAL usage: 6 records, 0 full page images, 444 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_language"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_language": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 4 remain, 0 are dead but not yet removable
+removable cutoff: 1386, which was 0 XIDs old when operation ended
+new relfrozenxid: 1386, which is 641 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.676 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 7 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.08 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2612"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2612": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1386, which was 0 XIDs old when operation ended
+new relfrozenxid: 1386, which is 641 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.573 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_language"
+INFO:  "pg_language": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_language"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 80 hits, 0 reads, 0 dirtied
+WAL usage: 10 records, 0 full page images, 768 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_trigger"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_trigger": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 12 remain, 0 are dead but not yet removable
+removable cutoff: 1387, which was 0 XIDs old when operation ended
+new relfrozenxid: 1238, which is 493 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.448 MB/s, avg write rate: 2.240 MB/s
+buffer usage: 41 hits, 1 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 35287 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.03 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2620"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2620": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1387, which was 0 XIDs old when operation ended
+new relfrozenxid: 1387, which is 642 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.442 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_trigger"
+INFO:  "pg_trigger": scanned 1 of 1 pages, containing 12 live rows and 0 dead rows; 12 rows in sample, 12 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_trigger"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 239 hits, 0 reads, 0 dirtied
+WAL usage: 44 records, 0 full page images, 4678 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_namespace"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_namespace": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 4 removed, 4 remain, 0 are dead but not yet removable
+removable cutoff: 1388, which was 0 XIDs old when operation ended
+new relfrozenxid: 1388, which is 643 XIDs ahead of previous value
+frozen: 1 pages from table (100.00% of total) had 1 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.720 MB/s, avg write rate: 1.200 MB/s
+buffer usage: 17 hits, 3 reads, 5 dirtied
+WAL usage: 6 records, 5 full page images, 34031 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.03 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2615"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2615": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1388, which was 0 XIDs old when operation ended
+new relfrozenxid: 1388, which is 643 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.417 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_namespace"
+INFO:  "pg_namespace": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_namespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 44 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 646 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_database"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_database": index scans: 1
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 7 removed, 7 remain, 0 are dead but not yet removable
+removable cutoff: 1389, which was 0 XIDs old when operation ended
+new relfrozenxid: 1389, which is 641 XIDs ahead of previous value
+frozen: 1 pages from table (100.00% of total) had 7 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan needed: 1 pages from table (100.00% of total) had 3 dead item identifiers removed
+index "pg_database_datname_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pg_database_oid_index": pages: 2 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+avg read rate: 0.662 MB/s, avg write rate: 2.648 MB/s
+buffer usage: 27 hits, 1 reads, 4 dirtied
+WAL usage: 9 records, 7 full page images, 35081 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1262"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1262": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1389, which was 0 XIDs old when operation ended
+new relfrozenxid: 1389, which is 638 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.610 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 26 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_database"
+INFO:  "pg_database": scanned 1 of 1 pages, containing 7 live rows and 0 dead rows; 7 rows in sample, 7 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_database"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 205 hits, 0 reads, 0 dirtied
+WAL usage: 51 records, 0 full page images, 5525 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_tablespace"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_tablespace": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 2 remain, 0 are dead but not yet removable
+removable cutoff: 1390, which was 0 XIDs old when operation ended
+new relfrozenxid: 1390, which is 645 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.905 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 29 hits, 3 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1213"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1213": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1390, which was 0 XIDs old when operation ended
+new relfrozenxid: 1390, which is 645 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.043 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_tablespace"
+INFO:  "pg_tablespace": scanned 1 of 1 pages, containing 2 live rows and 0 dead rows; 2 rows in sample, 2 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_tablespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 52 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_auth_members"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_auth_members": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 6 remain, 0 are dead but not yet removable
+removable cutoff: 1391, which was 0 XIDs old when operation ended
+new relfrozenxid: 908, which is 163 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.175 MB/s, avg write rate: 1.813 MB/s
+buffer usage: 36 hits, 6 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 33631 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.02 s
+INFO:  analyzing "pg_catalog.pg_auth_members"
+INFO:  "pg_auth_members": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_auth_members"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 92 hits, 0 reads, 0 dirtied
+WAL usage: 18 records, 0 full page images, 2021 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_shdescription"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_shdescription": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 3 remain, 0 are dead but not yet removable
+removable cutoff: 1392, which was 0 XIDs old when operation ended
+new relfrozenxid: 750, which is 5 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.840 MB/s, avg write rate: 6.051 MB/s
+buffer usage: 30 hits, 4 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 33547 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2396"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2396": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1392, which was 0 XIDs old when operation ended
+new relfrozenxid: 1392, which is 647 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.437 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_shdescription"
+INFO:  "pg_shdescription": scanned 1 of 1 pages, containing 3 live rows and 0 dead rows; 3 rows in sample, 3 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shdescription"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 35 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 304 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_ts_config"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_ts_config": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 30 remain, 0 are dead but not yet removable
+removable cutoff: 1393, which was 0 XIDs old when operation ended
+new relfrozenxid: 1393, which is 648 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.659 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 17 hits, 4 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.04 s
+INFO:  analyzing "pg_catalog.pg_ts_config"
+INFO:  "pg_ts_config": scanned 1 of 1 pages, containing 30 live rows and 0 dead rows; 30 rows in sample, 30 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_config"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 56 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 779 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_ts_dict"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_ts_dict": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 30 remain, 0 are dead but not yet removable
+removable cutoff: 1394, which was 0 XIDs old when operation ended
+new relfrozenxid: 1394, which is 649 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.182 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 7 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.04 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3600"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3600": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1394, which was 0 XIDs old when operation ended
+new relfrozenxid: 1394, which is 649 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.766 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_ts_dict"
+INFO:  "pg_ts_dict": scanned 1 of 1 pages, containing 30 live rows and 0 dead rows; 30 rows in sample, 30 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_dict"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 63 hits, 0 reads, 0 dirtied
+WAL usage: 10 records, 0 full page images, 861 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_ts_parser"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_ts_parser": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 1 remain, 0 are dead but not yet removable
+removable cutoff: 1395, which was 0 XIDs old when operation ended
+new relfrozenxid: 1395, which is 650 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.635 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 7 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.08 s
+INFO:  analyzing "pg_catalog.pg_ts_parser"
+INFO:  "pg_ts_parser": scanned 1 of 1 pages, containing 1 live rows and 0 dead rows; 1 rows in sample, 1 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_parser"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 73 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 694 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_ts_template"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_ts_template": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 5 remain, 0 are dead but not yet removable
+removable cutoff: 1396, which was 0 XIDs old when operation ended
+new relfrozenxid: 1396, which is 651 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.681 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 7 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.08 s
+INFO:  analyzing "pg_catalog.pg_ts_template"
+INFO:  "pg_ts_template": scanned 1 of 1 pages, containing 5 live rows and 0 dead rows; 5 rows in sample, 5 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_template"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 64 hits, 0 reads, 0 dirtied
+WAL usage: 12 records, 0 full page images, 1279 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_extension"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_extension": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 8 removed, 2 remain, 0 are dead but not yet removable
+removable cutoff: 1397, which was 0 XIDs old when operation ended
+new relfrozenxid: 1397, which is 652 XIDs ahead of previous value
+frozen: 1 pages from table (100.00% of total) had 1 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.518 MB/s, avg write rate: 0.431 MB/s
+buffer usage: 15 hits, 6 reads, 5 dirtied
+WAL usage: 7 records, 5 full page images, 34615 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.09 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3079"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3079": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1397, which was 0 XIDs old when operation ended
+new relfrozenxid: 1397, which is 652 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.529 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_extension"
+INFO:  "pg_extension": scanned 1 of 1 pages, containing 2 live rows and 0 dead rows; 2 rows in sample, 2 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_extension"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 99 hits, 0 reads, 0 dirtied
+WAL usage: 21 records, 0 full page images, 2756 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_policy"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_policy": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 4 remain, 0 are dead but not yet removable
+removable cutoff: 1398, which was 0 XIDs old when operation ended
+new relfrozenxid: 1241, which is 496 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 1 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 2.541 MB/s
+buffer usage: 29 hits, 0 reads, 5 dirtied
+WAL usage: 5 records, 5 full page images, 37775 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3256"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3256": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1398, which was 0 XIDs old when operation ended
+new relfrozenxid: 1398, which is 653 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.269 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_policy"
+INFO:  "pg_policy": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_policy"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 74 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 724 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_default_acl"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_default_acl": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 1 removed, 1 remain, 0 are dead but not yet removable
+removable cutoff: 1399, which was 0 XIDs old when operation ended
+new relfrozenxid: 1399, which is 654 XIDs ahead of previous value
+frozen: 1 pages from table (100.00% of total) had 1 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.369 MB/s, avg write rate: 1.844 MB/s
+buffer usage: 29 hits, 1 reads, 5 dirtied
+WAL usage: 6 records, 5 full page images, 33475 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.02 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_826"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_826": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1399, which was 0 XIDs old when operation ended
+new relfrozenxid: 1399, which is 654 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 1.429 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_default_acl"
+INFO:  "pg_default_acl": scanned 1 of 1 pages, containing 1 live rows and 0 dead rows; 1 rows in sample, 1 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_default_acl"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 53 hits, 0 reads, 0 dirtied
+WAL usage: 5 records, 0 full page images, 380 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_range"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_range": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 6 remain, 0 are dead but not yet removable
+removable cutoff: 1400, which was 0 XIDs old when operation ended
+new relfrozenxid: 1400, which is 655 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.517 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 7 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.10 s
+INFO:  analyzing "pg_catalog.pg_range"
+INFO:  "pg_range": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_range"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 66 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 606 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_sequence"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_sequence": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 6 removed, 6 remain, 0 are dead but not yet removable
+removable cutoff: 1401, which was 0 XIDs old when operation ended
+new relfrozenxid: 1401, which is 656 XIDs ahead of previous value
+frozen: 1 pages from table (100.00% of total) had 6 tuples frozen
+visibility map: 1 pages set all-visible, 1 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 4.294 MB/s
+buffer usage: 17 hits, 0 reads, 5 dirtied
+WAL usage: 6 records, 5 full page images, 33899 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_sequence"
+INFO:  "pg_sequence": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_sequence"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 70 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 608 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.information_schema.sql_parts"
+INFO:  finished vacuuming "eshop.information_schema.sql_parts": index scans: 0
+pages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 11 remain, 0 are dead but not yet removable
+removable cutoff: 1402, which was 0 XIDs old when operation ended
+new relfrozenxid: 1402, which is 657 XIDs ahead of previous value
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.252 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 14 hits, 5 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.15 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_14952"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_14952": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1402, which was 0 XIDs old when operation ended
+new relfrozenxid: 1402, which is 657 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.454 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  analyzing "information_schema.sql_parts"
+INFO:  "sql_parts": scanned 1 of 1 pages, containing 11 live rows and 0 dead rows; 11 rows in sample, 11 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_parts"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 45 hits, 0 reads, 0 dirtied
+WAL usage: 6 records, 0 full page images, 478 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_transform"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_transform": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.338 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_transform"
+INFO:  "pg_transform": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_transform"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 28 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.public.price_history"
+INFO:  finished vacuuming "eshop.public.price_history": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 198 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.497 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 28 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 327 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.price_history"
+INFO:  "price_history": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.public.price_history"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 22 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_publication"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_publication": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.033 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_publication"
+INFO:  "pg_publication": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 43 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_publication_namespace"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_publication_namespace": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.438 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_publication_namespace"
+INFO:  "pg_publication_namespace": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication_namespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 22 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_foreign_data_wrapper"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_foreign_data_wrapper": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.696 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2328"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2328": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.105 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 26 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_foreign_data_wrapper"
+INFO:  "pg_foreign_data_wrapper": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_data_wrapper"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 34 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_foreign_server"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_foreign_server": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 5.252 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1417"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1417": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.639 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_foreign_server"
+INFO:  "pg_foreign_server": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_server"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 37 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_publication_rel"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_publication_rel": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.825 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 23 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_6106"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_6106": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.303 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_publication_rel"
+INFO:  "pg_publication_rel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication_rel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 31 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_replication_origin"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_replication_origin": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 11.600 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_replication_origin"
+INFO:  "pg_replication_origin": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_replication_origin"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_subscription_rel"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_subscription_rel": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.837 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_subscription_rel"
+INFO:  "pg_subscription_rel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_subscription_rel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 73 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_foreign_table"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_foreign_table": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.817 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3118"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3118": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.875 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_foreign_table"
+INFO:  "pg_foreign_table": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_table"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_event_trigger"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_event_trigger": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.055 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3466"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3466": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 5.437 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_event_trigger"
+INFO:  "pg_event_trigger": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_event_trigger"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 34 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_statistic_ext"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_statistic_ext": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.563 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3381"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3381": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.974 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_statistic_ext"
+INFO:  "pg_statistic_ext": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_statistic_ext"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 43 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_largeobject_metadata"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_largeobject_metadata": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 5.164 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 22 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_largeobject_metadata"
+INFO:  "pg_largeobject_metadata": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_largeobject_metadata"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_enum"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_enum": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.443 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 31 hits, 3 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_enum"
+INFO:  "pg_enum": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_enum"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 29 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_seclabel"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_seclabel": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 32 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3596"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3596": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 4.209 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_seclabel"
+INFO:  "pg_seclabel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_seclabel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_inherits"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_inherits": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.778 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 37 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_inherits"
+INFO:  "pg_inherits": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_inherits"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_subscription"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_subscription": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 10 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 295 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_6100"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_6100": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 6.467 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_subscription"
+INFO:  "pg_subscription": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_subscription"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 65 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_shseclabel"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_shseclabel": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 9 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3592"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3592": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 7.200 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_shseclabel"
+INFO:  "pg_shseclabel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shseclabel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 20 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_db_role_setting"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_db_role_setting": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_2964"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_2964": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 7.207 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_db_role_setting"
+INFO:  "pg_db_role_setting": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_db_role_setting"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.public.audit_log"
+INFO:  finished vacuuming "eshop.public.audit_log": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 218 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.895 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 28 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 343 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_17140"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_17140": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 218 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.058 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.audit_log"
+INFO:  "audit_log": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.public.audit_log"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_parameter_acl"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_parameter_acl": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 9.760 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_6243"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_6243": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 5.351 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_parameter_acl"
+INFO:  "pg_parameter_acl": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_parameter_acl"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 22 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_user_mapping"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_user_mapping": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.815 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 2 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 295 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_1418"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_1418": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.006 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_user_mapping"
+INFO:  "pg_user_mapping": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_user_mapping"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_partitioned_table"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_partitioned_table": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.175 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 12 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3350"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3350": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.343 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_partitioned_table"
+INFO:  "pg_partitioned_table": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_partitioned_table"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 34 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_largeobject"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_largeobject": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 3.073 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 295 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_largeobject"
+INFO:  "pg_largeobject": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_largeobject"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 19 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_catalog.pg_statistic_ext_data"
+INFO:  finished vacuuming "eshop.pg_catalog.pg_statistic_ext_data": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.286 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 11 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 295 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "eshop.pg_toast.pg_toast_3429"
+INFO:  finished vacuuming "eshop.pg_toast.pg_toast_3429": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total), 0 eagerly scanned
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1403, which was 0 XIDs old when operation ended
+new relfrozenxid: 1403, which is 658 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+visibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+avg read rate: 2.262 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 25 hits, 1 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "pg_catalog.pg_statistic_ext_data"
+INFO:  "pg_statistic_ext_data": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_statistic_ext_data"
+avg read rate: 2.604 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 527 hits, 1 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+
+EXIT 0

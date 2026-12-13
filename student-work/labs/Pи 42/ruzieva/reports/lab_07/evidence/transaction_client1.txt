@@ -1,0 +1,22 @@
+SELECT pg_backend_pid(); SET work_mem='64MB';
+ pg_backend_pid 
+----------------
+          18464
+(1 row)
+
+SET
+PREPARE q(int) AS SELECT id,status FROM orders WHERE id=$1;
+PREPARE
+SELECT pg_backend_pid(); EXECUTE q(1);
+ pg_backend_pid 
+----------------
+          20228
+(1 row)
+
+ERROR:  26000: prepared statement "q" does not exist
+LOCATION:  FetchPreparedStatement, prepare.c:454
+ROLLBACK;
+WARNING:  25P01: there is no transaction in progress
+LOCATION:  UserAbortTransactionBlock, xact.c:4296
+ROLLBACK
+\q

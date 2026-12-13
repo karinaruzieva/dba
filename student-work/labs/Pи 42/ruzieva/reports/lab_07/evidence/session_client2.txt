@@ -1,0 +1,26 @@
+SELECT pg_backend_pid(); SHOW work_mem; RESET ALL;
+ pg_backend_pid 
+----------------
+          20760
+(1 row)
+
+ work_mem 
+----------
+ 4MB
+(1 row)
+
+RESET
+BEGIN; SELECT pg_backend_pid();
+BEGIN
+ pg_backend_pid 
+----------------
+          20760
+(1 row)
+
+COMMIT;
+COMMIT
+ROLLBACK;
+WARNING:  25P01: there is no transaction in progress
+LOCATION:  UserAbortTransactionBlock, xact.c:4296
+ROLLBACK
+\q
