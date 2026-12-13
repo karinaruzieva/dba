@@ -1,0 +1,21 @@
+
+TIME 2026-12-07T18:42:58.555317+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ count 
+-------
+ 20000
+(1 row)
+
+ count  
+--------
+ 200000
+(1 row)
+
+BEGIN
+UPDATE 1
+INSERT 0 1
+ROLLBACK
+RESET
+
+EXIT 0

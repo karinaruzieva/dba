@@ -1,0 +1,10 @@
+[{"schemaname":"public","tablename":"customers","policyname":"customers_by_region","permissive":"PERMISSIVE","roles":["eshop_readonly"],"cmd":"SELECT","qual":"(region = current_setting('app.current_region'::text, true))","with_check":null}, 
+ {"schemaname":"public","tablename":"customers","policyname":"manager_customers_insert","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"INSERT","qual":null,"with_check":"true"}, 
+ {"schemaname":"public","tablename":"customers","policyname":"manager_customers_select","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"SELECT","qual":"true","with_check":null}, 
+ {"schemaname":"public","tablename":"customers","policyname":"manager_customers_update","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"UPDATE","qual":"true","with_check":"true"}, 
+ {"schemaname":"public","tablename":"orders","policyname":"app_active_orders","permissive":"PERMISSIVE","roles":["eshop_app"],"cmd":"SELECT","qual":"(status = ANY (ARRAY['pending'::text, 'processing'::text]))","with_check":null}, 
+ {"schemaname":"public","tablename":"orders","policyname":"app_insert_orders","permissive":"PERMISSIVE","roles":["eshop_app"],"cmd":"INSERT","qual":null,"with_check":"(status = ANY (ARRAY['pending'::text, 'processing'::text]))"}, 
+ {"schemaname":"public","tablename":"orders","policyname":"app_update_orders","permissive":"PERMISSIVE","roles":["eshop_app"],"cmd":"UPDATE","qual":"(status = ANY (ARRAY['pending'::text, 'processing'::text]))","with_check":"(status = ANY (ARRAY['pending'::text, 'processing'::text]))"}, 
+ {"schemaname":"public","tablename":"orders","policyname":"manager_orders_insert","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"INSERT","qual":null,"with_check":"true"}, 
+ {"schemaname":"public","tablename":"orders","policyname":"manager_orders_select","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"SELECT","qual":"true","with_check":null}, 
+ {"schemaname":"public","tablename":"orders","policyname":"manager_orders_update","permissive":"PERMISSIVE","roles":["eshop_manager"],"cmd":"UPDATE","qual":"true","with_check":"true"}]

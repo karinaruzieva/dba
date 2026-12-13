@@ -1,0 +1,618 @@
+{
+  "columns": [
+    {
+      "table_name": "audit_log",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('audit_log_id_seq'::regclass)"
+    },
+    {
+      "table_name": "audit_log",
+      "attnum": 2,
+      "column_name": "action",
+      "sql_type": "text",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "audit_log",
+      "attnum": 3,
+      "column_name": "created_at",
+      "sql_type": "timestamp with time zone",
+      "not_null": false,
+      "default_value": "now()"
+    },
+    {
+      "table_name": "customers",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('customers_id_seq'::regclass)"
+    },
+    {
+      "table_name": "customers",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "text",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customers",
+      "attnum": 3,
+      "column_name": "email",
+      "sql_type": "text",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customers",
+      "attnum": 4,
+      "column_name": "phone",
+      "sql_type": "text",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customers",
+      "attnum": 5,
+      "column_name": "region",
+      "sql_type": "text",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customers",
+      "attnum": 6,
+      "column_name": "created_at",
+      "sql_type": "timestamp with time zone",
+      "not_null": false,
+      "default_value": "now()"
+    },
+    {
+      "table_name": "order_items",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('order_items_id_seq'::regclass)"
+    },
+    {
+      "table_name": "order_items",
+      "attnum": 2,
+      "column_name": "order_id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "order_items",
+      "attnum": 3,
+      "column_name": "product_id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "order_items",
+      "attnum": 4,
+      "column_name": "quantity",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "order_items",
+      "attnum": 5,
+      "column_name": "unit_price",
+      "sql_type": "numeric(10,2)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "orders",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('orders_id_seq'::regclass)"
+    },
+    {
+      "table_name": "orders",
+      "attnum": 2,
+      "column_name": "customer_id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "orders",
+      "attnum": 3,
+      "column_name": "status",
+      "sql_type": "text",
+      "not_null": true,
+      "default_value": "'pending'::text"
+    },
+    {
+      "table_name": "orders",
+      "attnum": 4,
+      "column_name": "total_amount",
+      "sql_type": "numeric(12,2)",
+      "not_null": true,
+      "default_value": "0"
+    },
+    {
+      "table_name": "orders",
+      "attnum": 5,
+      "column_name": "created_at",
+      "sql_type": "timestamp with time zone",
+      "not_null": false,
+      "default_value": "now()"
+    },
+    {
+      "table_name": "price_history",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('price_history_id_seq'::regclass)"
+    },
+    {
+      "table_name": "price_history",
+      "attnum": 2,
+      "column_name": "product_id",
+      "sql_type": "bigint",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "price_history",
+      "attnum": 3,
+      "column_name": "old_price",
+      "sql_type": "numeric(10,2)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "price_history",
+      "attnum": 4,
+      "column_name": "changed_at",
+      "sql_type": "timestamp with time zone",
+      "not_null": false,
+      "default_value": "now()"
+    },
+    {
+      "table_name": "products",
+      "attnum": 1,
+      "column_name": "id",
+      "sql_type": "bigint",
+      "not_null": true,
+      "default_value": "nextval('products_id_seq'::regclass)"
+    },
+    {
+      "table_name": "products",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "text",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "products",
+      "attnum": 3,
+      "column_name": "description",
+      "sql_type": "text",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "products",
+      "attnum": 4,
+      "column_name": "price",
+      "sql_type": "numeric(10,2)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "products",
+      "attnum": 5,
+      "column_name": "stock_qty",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": "0"
+    },
+    {
+      "table_name": "products",
+      "attnum": 6,
+      "column_name": "created_at",
+      "sql_type": "timestamp with time zone",
+      "not_null": false,
+      "default_value": "now()"
+    }
+  ],
+  "constraints": [
+    {
+      "table_name": "audit_log",
+      "conname": "audit_log_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "audit_log",
+      "conname": "audit_log_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_email_key",
+      "contype": "u",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "UNIQUE (email)"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_email_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL email"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_name_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL name"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "customers",
+      "conname": "customers_region_not_null",
+      "contype": "n",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL region"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_order_id_fkey",
+      "contype": "f",
+      "conkey": [
+        2
+      ],
+      "parent": "orders",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_order_id_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL order_id"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_product_id_fkey",
+      "contype": "f",
+      "conkey": [
+        3
+      ],
+      "parent": "products",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (product_id) REFERENCES products(id)"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_product_id_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL product_id"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_quantity_check",
+      "contype": "c",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "CHECK ((quantity > 0))"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_quantity_not_null",
+      "contype": "n",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL quantity"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_unit_price_check",
+      "contype": "c",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "CHECK ((unit_price > (0)::numeric))"
+    },
+    {
+      "table_name": "order_items",
+      "conname": "order_items_unit_price_not_null",
+      "contype": "n",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL unit_price"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_customer_id_fkey",
+      "contype": "f",
+      "conkey": [
+        2
+      ],
+      "parent": "customers",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (customer_id) REFERENCES customers(id)"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_customer_id_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL customer_id"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_status_check",
+      "contype": "c",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text, 'shipped'::text, 'delivered'::text, 'cancelled'::text])))"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_status_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL status"
+    },
+    {
+      "table_name": "orders",
+      "conname": "orders_total_amount_not_null",
+      "contype": "n",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL total_amount"
+    },
+    {
+      "table_name": "price_history",
+      "conname": "price_history_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "price_history",
+      "conname": "price_history_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_name_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL name"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_price_check",
+      "contype": "c",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "CHECK ((price > (0)::numeric))"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_price_not_null",
+      "contype": "n",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL price"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_stock_qty_check",
+      "contype": "c",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "CHECK ((stock_qty >= 0))"
+    },
+    {
+      "table_name": "products",
+      "conname": "products_stock_qty_not_null",
+      "contype": "n",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL stock_qty"
+    }
+  ]
+}

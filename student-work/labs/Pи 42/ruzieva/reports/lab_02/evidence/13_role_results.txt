@@ -1,0 +1,102 @@
+
+TIME 2026-12-07T18:12:26.730140+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+SET
+ msk 
+-----
+   2
+(1 row)
+
+SET
+ spb 
+-----
+   1
+(1 row)
+
+RESET
+ postgres_all 
+--------------
+            3
+(1 row)
+
+ERROR:  role "analyst_petrov" does not exist
+
+EXIT 3
+
+TIME 2026-12-07T18:13:03.870187+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+SET
+ msk 
+-----
+   2
+(1 row)
+
+SET
+ spb 
+-----
+   1
+(1 row)
+
+RESET
+ postgres_all 
+--------------
+            3
+(1 row)
+
+SET
+ id | product_id | old_price | changed_at 
+----+------------+-----------+------------
+(0 rows)
+
+RESET
+SET
+ id |   status   
+----+------------
+  2 | pending
+  3 | processing
+(2 rows)
+
+RESET
+ schemaname | tablename |     policyname      | permissive |      roles       |  cmd   |                             qual                             |                         with_check                          
+------------+-----------+---------------------+------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ public     | customers | customers_by_region | PERMISSIVE | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ public     | orders    | app_active_orders   | PERMISSIVE | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ public     | orders    | app_insert_orders   | PERMISSIVE | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders   | PERMISSIVE | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+(4 rows)
+
+    grantee     |  table_name   |                       privileges                        
+----------------+---------------+---------------------------------------------------------
+ eshop_app      | customers     | SELECT
+ eshop_app      | order_items   | INSERT,SELECT,UPDATE
+ eshop_app      | orders        | INSERT,SELECT,UPDATE
+ eshop_app      | products      | SELECT
+ eshop_manager  | audit_log     | INSERT,SELECT,UPDATE
+ eshop_manager  | customers     | INSERT,SELECT,UPDATE
+ eshop_manager  | order_items   | INSERT,SELECT,UPDATE
+ eshop_manager  | orders        | INSERT,SELECT,UPDATE
+ eshop_manager  | products      | INSERT,SELECT,UPDATE
+ eshop_readonly | audit_log     | SELECT
+ eshop_readonly | customers     | SELECT
+ eshop_readonly | order_items   | SELECT
+ eshop_readonly | orders        | SELECT
+ eshop_readonly | price_history | SELECT
+ eshop_readonly | products      | SELECT
+ eshop_report   | audit_log     | SELECT
+ eshop_report   | customers     | SELECT
+ eshop_report   | order_items   | SELECT
+ eshop_report   | orders        | SELECT
+ eshop_report   | price_history | SELECT
+ eshop_report   | products      | SELECT
+ postgres       | audit_log     | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+ postgres       | customers     | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+ postgres       | order_items   | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+ postgres       | orders        | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+ postgres       | price_history | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+ postgres       | products      | DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+(27 rows)
+
+
+EXIT 0

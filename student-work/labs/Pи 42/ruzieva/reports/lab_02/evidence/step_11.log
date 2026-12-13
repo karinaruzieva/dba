@@ -1,0 +1,34 @@
+
+TIME 2026-12-07T18:12:26.249755+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -a -d eshop -f C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_02\step_11.sql
+-- Создать таблицу ПОСЛЕ ALTER DEFAULT PRIVILEGES из части 2.1
+
+CREATE TABLE audit_log (
+
+    id         BIGSERIAL PRIMARY KEY,
+
+    action     TEXT,
+
+    created_at TIMESTAMPTZ DEFAULT now()
+
+);
+
+CREATE TABLE
+
+
+-- Проверить под аналитиком: права должны быть
+
+SET ROLE analyst_ivanova;
+
+SET
+SELECT * FROM audit_log;    -- работает: ALTER DEFAULT PRIVILEGES сработал
+
+ id | action | created_at 
+----+--------+------------
+(0 rows)
+
+RESET ROLE;
+
+RESET
+
+EXIT 0

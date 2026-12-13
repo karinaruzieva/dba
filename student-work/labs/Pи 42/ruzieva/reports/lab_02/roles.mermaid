@@ -1,0 +1,16 @@
+flowchart TB
+    pg["postgres: superuser"]
+    readonly["eshop_readonly: NOLOGIN, SELECT"]
+    app["eshop_app: NOLOGIN, SELECT customers/products; SELECT/INSERT/UPDATE orders/items"]
+    report["eshop_report: NOLOGIN, SELECT including default privileges"]
+    manager["eshop_manager: NOLOGIN, S/I/U all 6 lab-2 tables incl. price_history; sequence USAGE; no DELETE (2026-12-09)"]
+    iv["analyst_ivanova: LOGIN"]
+    ab["app_backend: LOGIN"]
+    petrov["analyst_petrov: LOGIN"]
+    pg -. "administers" .-> readonly
+    pg -. "administers" .-> app
+    pg -. "administers" .-> report
+    pg -. "administers" .-> manager
+    readonly --> iv
+    app --> ab
+    report --> petrov

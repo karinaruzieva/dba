@@ -1,0 +1,77 @@
+
+TIME 2026-12-07T18:13:03.335731+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -a -d eshop -f C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_02\step_12.sql
+\getenv analyst_petrov_password DBA_ANALYST_PETROV_PASSWORD
+
+CREATE ROLE eshop_report NOLOGIN;
+
+CREATE ROLE
+GRANT CONNECT ON DATABASE eshop TO eshop_report;
+
+GRANT
+GRANT USAGE   ON SCHEMA public  TO eshop_report;
+
+GRANT
+GRANT SELECT  ON ALL TABLES IN SCHEMA public TO eshop_report;
+
+GRANT
+-- ^ GRANT ON ALL TABLES выдаёт права только на таблицы, существующие СЕЙЧАС.
+
+-- ALTER DEFAULT PRIVILEGES для eshop_report НЕ выдан.
+
+
+
+CREATE ROLE analyst_petrov LOGIN PASSWORD :'analyst_petrov_password';
+
+CREATE ROLE
+GRANT eshop_report TO analyst_petrov;
+
+GRANT ROLE
+
+
+-- Создать новую таблицу
+
+CREATE TABLE price_history (
+
+    id         BIGSERIAL PRIMARY KEY,
+
+    product_id BIGINT,
+
+    old_price  NUMERIC(10,2),
+
+    changed_at TIMESTAMPTZ DEFAULT now()
+
+);
+
+CREATE TABLE
+
+
+-- Проверить: eshop_report не получил права на price_history
+
+SET ROLE analyst_petrov;
+
+SET
+SELECT * FROM price_history;   -- ОШИБКА: permission denied
+
+RESET ROLE;
+
+RESET
+
+
+-- Вариант 1: выдать права явно на уже существующую таблицу
+
+GRANT SELECT ON price_history TO eshop_report;
+
+GRANT
+
+
+-- Вариант 2: выдать ALTER DEFAULT PRIVILEGES для будущих таблиц
+
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+
+    GRANT SELECT ON TABLES TO eshop_report;
+
+ALTER DEFAULT PRIVILEGES
+psql:C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/outputs/Ruzieva_DBA/reports/lab_02/step_12.sql:22: ERROR:  permission denied for table price_history
+
+EXIT 0
