@@ -1,0 +1,23 @@
+
+TIME 2026-12-07T18:19:47.806774+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+DELETE 3
+                                                         QUERY PLAN                                                          
+-----------------------------------------------------------------------------------------------------------------------------
+ Delete on orders  (cost=0.42..8.44 rows=0 width=0) (actual time=0.295..0.296 rows=0.00 loops=1)
+   Buffers: shared hit=9
+   ->  Index Scan using orders_pkey on orders  (cost=0.42..8.44 rows=1 width=6) (actual time=0.086..0.089 rows=1.00 loops=1)
+         Index Cond: (id = 1)
+         Index Searches: 1
+         Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=48
+ Planning Time: 11.966 ms
+ Trigger for constraint order_items_order_id_fkey: time=0.723 calls=1
+ Execution Time: 1.302 ms
+(11 rows)
+
+ROLLBACK
+
+EXIT 0

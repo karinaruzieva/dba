@@ -1,0 +1,27 @@
+
+TIME 2026-12-07T18:19:37.780414+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+                                                             QUERY PLAN                                                              
+-------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate  (cost=5980.11..6180.11 rows=20000 width=34) (actual time=269.846..277.224 rows=20000.00 loops=1)
+   Group Key: c.id
+   Batches: 1  Memory Usage: 1817kB
+   Buffers: shared hit=2005
+   ->  Hash Right Join  (cost=667.00..4980.11 rows=200000 width=34) (actual time=13.824..167.998 rows=200002.00 loops=1)
+         Hash Cond: (o.customer_id = c.id)
+         Buffers: shared hit=2005
+         ->  Seq Scan on orders o  (cost=0.00..3788.00 rows=200000 width=16) (actual time=0.052..28.330 rows=200000.00 loops=1)
+               Buffers: shared hit=1788
+         ->  Hash  (cost=417.00..417.00 rows=20000 width=26) (actual time=13.565..13.574 rows=20000.00 loops=1)
+               Buckets: 32768  Batches: 1  Memory Usage: 1506kB
+               Buffers: shared hit=217
+               ->  Seq Scan on customers c  (cost=0.00..417.00 rows=20000 width=26) (actual time=0.046..5.851 rows=20000.00 loops=1)
+                     Buffers: shared hit=217
+ Planning:
+   Buffers: shared hit=151
+ Planning Time: 8.725 ms
+ Execution Time: 280.328 ms
+(18 rows)
+
+
+EXIT 0

@@ -1,0 +1,1 @@
+SELECT c.name,coalesce(o.order_count,0) order_count,o.revenue FROM customers c LEFT JOIN (SELECT customer_id,count(*) order_count,sum(total_amount) revenue FROM orders GROUP BY customer_id)o ON o.customer_id=c.id ORDER BY revenue DESC NULLS LAST;

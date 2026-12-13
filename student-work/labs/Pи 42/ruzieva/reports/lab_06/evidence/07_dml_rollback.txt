@@ -1,0 +1,39 @@
+
+TIME 2026-12-07T18:19:38.779665+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+   status   | count 
+------------+-------
+ cancelled  | 40209
+ delivered  | 40227
+ pending    | 39978
+ processing | 39803
+ shipped    | 39783
+(5 rows)
+
+BEGIN
+                                                     QUERY PLAN                                                      
+---------------------------------------------------------------------------------------------------------------------
+ Update on orders  (cost=0.00..5288.00 rows=0 width=0) (actual time=277.548..277.549 rows=0.00 loops=1)
+   Buffers: shared hit=69629 dirtied=77 written=77
+   ->  Seq Scan on orders  (cost=0.00..5288.00 rows=8042 width=38) (actual time=0.102..129.102 rows=8237.00 loops=1)
+         Filter: (created_at < (now() - '700 days'::interval))
+         Rows Removed by Filter: 191763
+         Buffers: shared hit=1788
+ Planning:
+   Buffers: shared hit=6
+ Planning Time: 0.340 ms
+ Execution Time: 277.933 ms
+(10 rows)
+
+ROLLBACK
+   status   | count 
+------------+-------
+ cancelled  | 40209
+ delivered  | 40227
+ pending    | 39978
+ processing | 39803
+ shipped    | 39783
+(5 rows)
+
+
+EXIT 0

@@ -1,0 +1,28 @@
+                                                                   QUERY PLAN                                                                   
+------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=7935.91..7985.91 rows=20000 width=58) (actual time=263.745..266.982 rows=20000.00 loops=1)
+   Sort Key: o.revenue DESC NULLS LAST
+   Sort Method: quicksort  Memory: 2016kB
+   Buffers: shared hit=2085
+   ->  Hash Left Join  (cost=6037.63..6507.14 rows=20000 width=58) (actual time=229.690..246.580 rows=20000.00 loops=1)
+         Hash Cond: (c.id = o.customer_id)
+         Buffers: shared hit=2082
+         ->  Seq Scan on customers c  (cost=0.00..417.00 rows=20000 width=26) (actual time=0.047..2.970 rows=20000.00 loops=1)
+               Buffers: shared hit=217
+         ->  Hash  (cost=5797.41..5797.41 rows=19218 width=48) (actual time=229.423..229.427 rows=19998.00 loops=1)
+               Buckets: 32768  Batches: 1  Memory Usage: 1504kB
+               Buffers: shared hit=1865
+               ->  Subquery Scan on o  (cost=5365.00..5797.41 rows=19218 width=48) (actual time=206.745..222.829 rows=19998.00 loops=1)
+                     Buffers: shared hit=1865
+                     ->  HashAggregate  (cost=5365.00..5605.23 rows=19218 width=48) (actual time=206.742..219.926 rows=19998.00 loops=1)
+                           Group Key: orders.customer_id
+                           Batches: 1  Memory Usage: 7953kB
+                           Buffers: shared hit=1865
+                           ->  Seq Scan on orders  (cost=0.00..3865.00 rows=200000 width=14) (actual time=0.028..37.484 rows=200000.00 loops=1)
+                                 Buffers: shared hit=1865
+ Planning:
+   Buffers: shared hit=239
+ Planning Time: 18.904 ms
+ Execution Time: 271.666 ms
+(24 rows)
+

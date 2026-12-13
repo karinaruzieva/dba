@@ -1,0 +1,11 @@
+{
+  "queryid": -7711743011873830844,
+  "query": "SELECT c.name, COUNT(o.id) AS order_count, SUM(o.total_amount) AS revenue\nFROM   customers c\nLEFT   JOIN orders o ON o.customer_id = c.id\nGROUP  BY c.id, c.name\nORDER  BY revenue DESC NULLS LAST",
+  "calls": 5,
+  "mean_exec_time": 460.59695999999997,
+  "stddev_exec_time": 84.08204532573173,
+  "pages_per_call": 2085.0,
+  "shared_blks_hit": 10425,
+  "shared_blks_read": 0,
+  "variability": 0.18255015257966908
+}

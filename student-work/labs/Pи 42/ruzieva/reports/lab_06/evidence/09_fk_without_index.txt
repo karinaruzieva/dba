@@ -1,0 +1,12 @@
+
+TIME 2026-12-07T18:19:39.518493+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+     tbl     |  fk_column  
+-------------+-------------
+ order_items | product_id
+ order_items | order_id
+ orders      | customer_id
+(3 rows)
+
+
+EXIT 0

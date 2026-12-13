@@ -1,0 +1,20 @@
+
+TIME 2026-12-07T18:19:36.630965+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+       queryid        |                                   query                                   | calls |   mean_exec_time   |  stddev_exec_time  |    pages_per_call     | shared_blks_hit | shared_blks_read |     variability     
+----------------------+---------------------------------------------------------------------------+-------+--------------------+--------------------+-----------------------+-----------------+------------------+---------------------
+ -7711743011873830844 | SELECT c.name, COUNT(o.id) AS order_count, SUM(o.total_amount) AS revenue+|     5 | 451.28926000000007 |  103.8466999544733 | 2008.0000000000000000 |           10040 |                0 | 0.23011117072556364
+                      | FROM   customers c                                                       +|       |                    |                    |                       |                 |                  | 
+                      | LEFT   JOIN orders o ON o.customer_id = c.id                             +|       |                    |                    |                       |                 |                  | 
+                      | GROUP  BY c.id, c.name                                                   +|       |                    |                    |                       |                 |                  | 
+                      | ORDER  BY revenue DESC NULLS LAST                                         |       |                    |                    |                       |                 |                  | 
+ -2407642049303486760 | SELECT p.name, SUM(oi.quantity) AS total_sold                            +|     5 | 267.69735999999995 |   40.5179926281942 | 5046.0000000000000000 |           25230 |                0 | 0.15135746063462938
+                      | FROM   products p                                                        +|       |                    |                    |                       |                 |                  | 
+                      | JOIN   order_items oi ON oi.product_id = p.id                            +|       |                    |                    |                       |                 |                  | 
+                      | GROUP  BY p.id, p.name                                                   +|       |                    |                    |                       |                 |                  | 
+                      | ORDER  BY total_sold DESC                                                 |       |                    |                    |                       |                 |                  | 
+  6504210875899767185 | SELECT * FROM orders WHERE status = $1 ORDER BY created_at                |     5 |          120.88956 | 22.436420173690806 | 1791.0000000000000000 |            8955 |                0 | 0.18559435714457728
+(3 rows)
+
+
+EXIT 0

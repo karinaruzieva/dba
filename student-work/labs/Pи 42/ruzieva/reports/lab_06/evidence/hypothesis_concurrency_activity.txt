@@ -1,0 +1,8 @@
+SELECT clock_timestamp(),count(*) AS competing_active FROM pg_stat_activity WHERE application_name='lab06_concurrency' AND state='active';
+        clock_timestamp        | competing_active 
+-------------------------------+------------------
+ 2026-12-07 22:16:31.195865+03 |                0
+(1 row)
+
+\watch 0.1
+\watch: incorrect interval value "0.1"
