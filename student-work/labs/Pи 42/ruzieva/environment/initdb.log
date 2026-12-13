@@ -1,0 +1,30 @@
+
+TIME 2026-12-07T18:09:44.516061+00:00
+COMMAND D:\PostgreSQL\18\bin\initdb.exe -D C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\pgdata -U postgres --encoding=UTF8 --locale=C --auth=scram-sha-256 --pwfile C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\private\initpw
+The files belonging to this database system will be owned by user "CodexSandboxOffline".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+creating directory C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... windows
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Europe/Moscow
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+Success. You can now start the database server using:
+
+    ^"D^:^\PostgreSQL^\18^\bin^\pg^_ctl^" -D ^"C^:^\Users^\Honor^\Documents^\Codex^\2026^-12^-07^\files^-mentioned^-by^-the^-user^-dba^\work^\pgdata^" -l logfile start
+
+initdb: error: could not create restricted token: error code 87
+initdb: error: could not re-execute with restricted token: error code 3
+
+EXIT 0

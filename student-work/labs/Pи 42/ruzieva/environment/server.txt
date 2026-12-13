@@ -1,0 +1,15 @@
+
+TIME 2026-12-07T18:12:08.901301+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+                                 version                                 | current_user 
+-------------------------------------------------------------------------+--------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | postgres
+(1 row)
+
+ port  
+-------
+ 55432
+(1 row)
+
+
+EXIT 0

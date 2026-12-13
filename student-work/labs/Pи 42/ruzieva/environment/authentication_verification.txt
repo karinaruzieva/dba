@@ -1,0 +1,30 @@
+
+TIME 2026-12-07T18:25:07.605503+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  current_user   
+-----------------
+ analyst_ivanova
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:25:08.413583+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_user 
+--------------
+ app_backend
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:25:09.097610+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  current_user  
+----------------
+ analyst_petrov
+(1 row)
+
+
+EXIT 0
