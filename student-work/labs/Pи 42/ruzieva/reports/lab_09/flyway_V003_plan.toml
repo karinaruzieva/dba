@@ -1,0 +1,14 @@
+[environments.default]
+url = "jdbc:postgresql://127.0.0.1:55432/review_v003_ruzieva_20261209?sslmode=require&ApplicationName=ruzieva_f03_plan&options=-c%20lock_timeout%3D5s%20-c%20statement_timeout%3D60s"
+user = "postgres"
+schemas = ["public"]
+defaultSchema = "public"
+connectRetries = 0
+initSql = "DO $$ BEGIN IF current_setting('lock_timeout') <> '5s' OR current_setting('statement_timeout') <> '1min' THEN RAISE EXCEPTION 'RUZIEVA_F03_LIMITS mismatch: %, %', current_setting('lock_timeout'), current_setting('statement_timeout'); END IF; RAISE LOG 'RUZIEVA_F03_LIMITS db=% lock_timeout=% statement_timeout=%', current_database(), current_setting('lock_timeout'), current_setting('statement_timeout'); END $$;"
+
+[flyway]
+locations = ["filesystem:./reports/lab_09/release_V003"]
+target = "003"
+cleanDisabled = true
+validateOnMigrate = true
+outOfOrder = false

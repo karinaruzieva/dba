@@ -1,0 +1,80 @@
+
+TIME 2026-12-07T18:40:37.131991+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ERROR:  relation "categories" does not exist
+LINE 1: ... p.id,p.name,c.name category FROM products p JOIN categories...
+                                                             ^
+
+EXIT 3
+
+TIME 2026-12-07T18:41:49.136875+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ id |   name   |  category   
+----+----------+-------------
+  1 | Товар 1  | Периферия
+  2 | Товар 2  | Электроника
+  3 | Товар 3  | Периферия
+  4 | Товар 4  | Аксессуары
+  5 | Товар 5  | Электроника
+  6 | Товар 6  | Электроника
+  7 | Товар 7  | Аксессуары
+  8 | Товар 8  | Периферия
+  9 | Товар 9  | Электроника
+ 10 | Товар 10 | Электроника
+(10 rows)
+
+ products_without_category 
+---------------------------
+                         0
+(1 row)
+
+   code    | discount_pct | valid_until | is_active | usable_today 
+-----------+--------------+-------------+-----------+--------------
+ SALE20    |        20.00 | 2024-10-01  | t         | f
+ WELCOME10 |        10.00 | 2025-12-31  | t         | f
+(2 rows)
+
+  column_name  |        data_type         | is_nullable |             column_default              
+---------------+--------------------------+-------------+-----------------------------------------
+ id            | bigint                   | NO          | nextval('orders_id_seq'::regclass)
+ customer_id   | bigint                   | NO          | 
+ status        | text                     | NO          | 'pending'::text
+ total_amount  | numeric                  | NO          | 0
+ created_at    | timestamp with time zone | YES         | now()
+ promo_code_id | integer                  | YES         | 
+ id            | bigint                   | NO          | nextval('products_id_seq'::regclass)
+ name          | text                     | NO          | 
+ description   | text                     | YES         | 
+ price         | numeric                  | NO          | 
+ stock_qty     | integer                  | NO          | 0
+ created_at    | timestamp with time zone | YES         | now()
+ category_id   | integer                  | YES         | 
+ id            | integer                  | NO          | nextval('promo_codes_id_seq'::regclass)
+ code          | text                     | NO          | 
+ discount_pct  | numeric                  | NO          | 
+ valid_until   | date                     | YES         | 
+ is_active     | boolean                  | NO          | true
+(18 rows)
+
+               pg_get_viewdef               
+--------------------------------------------
+  SELECT c.name AS customer_name,          +
+     c.region,                             +
+     o.status,                             +
+     count(*) AS order_count,              +
+     sum(o.total_amount) AS total_revenue  +
+    FROM customers c                       +
+      JOIN orders o ON o.customer_id = c.id+
+   GROUP BY c.name, c.region, o.status;
+(1 row)
+
+ installed_rank | version |      description      |   type   |             script              |  checksum  | installed_by |        installed_on        | execution_time | success 
+----------------+---------+-----------------------+----------+---------------------------------+------------+--------------+----------------------------+----------------+---------
+              1 | 1       | initial_eshop_schema  | BASELINE | initial_eshop_schema            |            | postgres     | 2026-12-07 21:39:15.805639 |              0 | t
+              2 | 002     | add products category | SQL      | V002__add_products_category.sql | -543100116 | postgres     | 2026-12-07 21:41:47.706704 |            194 | t
+              3 | 003     | create promo codes    | SQL      | V003__create_promo_codes.sql    | -971428541 | postgres     | 2026-12-07 21:41:48.049891 |             64 | t
+              4 |         | orders summary view   | SQL      | R__orders_summary_view.sql      |  277305725 | postgres     | 2026-12-07 21:41:48.159663 |             28 | t
+(4 rows)
+
+
+EXIT 0

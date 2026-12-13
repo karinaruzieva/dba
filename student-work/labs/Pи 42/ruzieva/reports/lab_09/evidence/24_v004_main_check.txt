@@ -1,0 +1,10 @@
+
+TIME 2026-12-07T18:43:46.559982+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  column_name   | data_type | is_nullable | column_default 
+----------------+-----------+-------------+----------------
+ loyalty_points | integer   | YES         | 0
+(1 row)
+
+
+EXIT 0

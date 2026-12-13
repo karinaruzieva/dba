@@ -1,0 +1,17 @@
+
+TIME 2026-12-07T18:43:10.955556+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop_v004_error
+ installed_rank | version |      description      |   type   |             script              |  checksum  | installed_by |        installed_on        | execution_time | success 
+----------------+---------+-----------------------+----------+---------------------------------+------------+--------------+----------------------------+----------------+---------
+              1 | 1       | initial_eshop_schema  | BASELINE | initial_eshop_schema            |            | postgres     | 2026-12-07 21:39:15.805639 |              0 | t
+              2 | 002     | add products category | SQL      | V002__add_products_category.sql | -543100116 | postgres     | 2026-12-07 21:41:47.706704 |            194 | t
+              3 | 003     | create promo codes    | SQL      | V003__create_promo_codes.sql    | -971428541 | postgres     | 2026-12-07 21:41:48.049891 |             64 | t
+              4 |         | orders summary view   | SQL      | R__orders_summary_view.sql      |  277305725 | postgres     | 2026-12-07 21:41:48.159663 |             28 | t
+(4 rows)
+
+ column_name 
+-------------
+(0 rows)
+
+
+EXIT 0

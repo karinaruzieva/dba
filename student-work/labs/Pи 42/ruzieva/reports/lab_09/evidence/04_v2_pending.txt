@@ -1,0 +1,21 @@
+
+TIME 2026-12-07T18:39:28.796730+00:00
+COMMAND D:\tools\flyway-dist\flyway-10.22.0\flyway.cmd -configFiles=C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\flyway.toml info
+WARNING: No locations configured and default location 'sql' not found.
+A more recent version of Flyway is available. Find out more about Flyway 13.13.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55432/eshop (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Schema version: 1
+
++----------+---------+----------------------+----------+---------------------+----------+----------+
+| Category | Version | Description          | Type     | Installed On        | State    | Undoable |
++----------+---------+----------------------+----------+---------------------+----------+----------+
+|          | 1       | initial_eshop_schema | BASELINE | 2026-12-07 21:39:15 | Baseline | No       |
++----------+---------+----------------------+----------+---------------------+----------+----------+
+
+
+EXIT 0
