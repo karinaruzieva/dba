@@ -1,0 +1,16 @@
+SELECT current_user,count(*) FROM orders; SELECT ssl,version,cipher FROM pg_stat_ssl WHERE pid=pg_backend_pid();
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ ssl | version |         cipher         
+-----+---------+------------------------
+ t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+ROLLBACK;
+WARNING:  25P01: there is no transaction in progress
+LOCATION:  UserAbortTransactionBlock, xact.c:4296
+ROLLBACK
+\q

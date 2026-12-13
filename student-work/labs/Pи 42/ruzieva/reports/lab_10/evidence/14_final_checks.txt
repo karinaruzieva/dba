@@ -1,0 +1,194 @@
+
+TIME 2026-12-07T18:46:15.315448+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_database | current_user |        clock_timestamp        
+------------------+--------------+-------------------------------
+ eshop            | postgres     | 2026-12-07 21:46:14.908219+03
+(1 row)
+
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+     20000 |     1000 | 200000 |      600000
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:46:15.839743+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        column_name         |          data_type          | is_nullable |              column_default               
+----------------------------+-----------------------------+-------------+-------------------------------------------
+ id                         | bigint                      | NO          | nextval('audit_log_id_seq'::regclass)
+ action                     | text                        | YES         | 
+ created_at                 | timestamp with time zone    | YES         | now()
+ id                         | integer                     | NO          | nextval('categories_id_seq'::regclass)
+ name                       | text                        | NO          | 
+ id                         | bigint                      | NO          | nextval('customers_id_seq'::regclass)
+ email                      | text                        | NO          | 
+ phone                      | text                        | YES         | 
+ region                     | text                        | NO          | 
+ created_at                 | timestamp with time zone    | YES         | now()
+ phone_encrypted            | bytea                       | YES         | 
+ loyalty_points             | integer                     | YES         | 0
+ full_name                  | text                        | NO          | 
+ installed_rank             | integer                     | NO          | 
+ version                    | character varying           | YES         | 
+ description                | character varying           | NO          | 
+ type                       | character varying           | NO          | 
+ script                     | character varying           | NO          | 
+ checksum                   | integer                     | YES         | 
+ installed_by               | character varying           | NO          | 
+ installed_on               | timestamp without time zone | NO          | now()
+ execution_time             | integer                     | NO          | 
+ success                    | boolean                     | NO          | 
+ id                         | bigint                      | NO          | nextval('order_items_id_seq'::regclass)
+ order_id                   | bigint                      | NO          | 
+ product_id                 | bigint                      | NO          | 
+ quantity                   | integer                     | NO          | 
+ unit_price                 | numeric                     | NO          | 
+ id                         | bigint                      | NO          | nextval('orders_id_seq'::regclass)
+ customer_id                | bigint                      | NO          | 
+ status                     | text                        | NO          | 'pending'::text
+ total_amount               | numeric                     | NO          | 0
+ created_at                 | timestamp with time zone    | YES         | now()
+ promo_code_id              | integer                     | YES         | 
+ manager_id                 | integer                     | NO          | 
+ confirmed_at               | timestamp with time zone    | NO          | 
+ customer_name              | text                        | YES         | 
+ region                     | text                        | YES         | 
+ status                     | text                        | YES         | 
+ order_count                | bigint                      | YES         | 
+ total_revenue              | numeric                     | YES         | 
+ userid                     | oid                         | YES         | 
+ dbid                       | oid                         | YES         | 
+ toplevel                   | boolean                     | YES         | 
+ queryid                    | bigint                      | YES         | 
+ query                      | text                        | YES         | 
+ plans                      | bigint                      | YES         | 
+ total_plan_time            | double precision            | YES         | 
+ min_plan_time              | double precision            | YES         | 
+ max_plan_time              | double precision            | YES         | 
+ mean_plan_time             | double precision            | YES         | 
+ stddev_plan_time           | double precision            | YES         | 
+ calls                      | bigint                      | YES         | 
+ total_exec_time            | double precision            | YES         | 
+ min_exec_time              | double precision            | YES         | 
+ max_exec_time              | double precision            | YES         | 
+ mean_exec_time             | double precision            | YES         | 
+ stddev_exec_time           | double precision            | YES         | 
+ rows                       | bigint                      | YES         | 
+ shared_blks_hit            | bigint                      | YES         | 
+ shared_blks_read           | bigint                      | YES         | 
+ shared_blks_dirtied        | bigint                      | YES         | 
+ shared_blks_written        | bigint                      | YES         | 
+ local_blks_hit             | bigint                      | YES         | 
+ local_blks_read            | bigint                      | YES         | 
+ local_blks_dirtied         | bigint                      | YES         | 
+ local_blks_written         | bigint                      | YES         | 
+ temp_blks_read             | bigint                      | YES         | 
+ temp_blks_written          | bigint                      | YES         | 
+ shared_blk_read_time       | double precision            | YES         | 
+ shared_blk_write_time      | double precision            | YES         | 
+ local_blk_read_time        | double precision            | YES         | 
+ local_blk_write_time       | double precision            | YES         | 
+ temp_blk_read_time         | double precision            | YES         | 
+ temp_blk_write_time        | double precision            | YES         | 
+ wal_records                | bigint                      | YES         | 
+ wal_fpi                    | bigint                      | YES         | 
+ wal_bytes                  | numeric                     | YES         | 
+ wal_buffers_full           | bigint                      | YES         | 
+ jit_functions              | bigint                      | YES         | 
+ jit_generation_time        | double precision            | YES         | 
+ jit_inlining_count         | bigint                      | YES         | 
+ jit_inlining_time          | double precision            | YES         | 
+ jit_optimization_count     | bigint                      | YES         | 
+ jit_optimization_time      | double precision            | YES         | 
+ jit_emission_count         | bigint                      | YES         | 
+ jit_emission_time          | double precision            | YES         | 
+ jit_deform_count           | bigint                      | YES         | 
+ jit_deform_time            | double precision            | YES         | 
+ parallel_workers_to_launch | bigint                      | YES         | 
+ parallel_workers_launched  | bigint                      | YES         | 
+ stats_since                | timestamp with time zone    | YES         | 
+ minmax_stats_since         | timestamp with time zone    | YES         | 
+ dealloc                    | bigint                      | YES         | 
+ stats_reset                | timestamp with time zone    | YES         | 
+ id                         | bigint                      | NO          | nextval('price_history_id_seq'::regclass)
+ product_id                 | bigint                      | YES         | 
+ old_price                  | numeric                     | YES         | 
+ changed_at                 | timestamp with time zone    | YES         | now()
+ id                         | bigint                      | NO          | nextval('products_id_seq'::regclass)
+ name                       | text                        | NO          | 
+ description                | text                        | YES         | 
+ price                      | numeric                     | NO          | 
+ stock_qty                  | integer                     | NO          | 0
+ created_at                 | timestamp with time zone    | YES         | now()
+ category_id                | integer                     | YES         | 
+ id                         | integer                     | NO          | nextval('promo_codes_id_seq'::regclass)
+ code                       | text                        | NO          | 
+ discount_pct               | numeric                     | NO          | 
+ valid_until                | date                        | YES         | 
+ is_active                  | boolean                     | NO          | true
+(111 rows)
+
+               pg_get_viewdef                
+---------------------------------------------
+  SELECT c.full_name AS customer_name,      +
+     c.region,                              +
+     o.status,                              +
+     count(*) AS order_count,               +
+     sum(o.total_amount) AS total_revenue   +
+    FROM customers c                        +
+      JOIN orders o ON o.customer_id = c.id +
+   GROUP BY c.full_name, c.region, o.status;
+(1 row)
+
+      extname       | extversion 
+--------------------+------------
+ plpgsql            | 1.0
+ pgaudit            | 18.0
+ pgcrypto           | 1.4
+ pg_stat_statements | 1.12
+(4 rows)
+
+ schemaname | tablename |        policyname        | permissive |      roles       |  cmd   |                             qual                             |                         with_check                          
+------------+-----------+--------------------------+------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ public     | customers | customers_by_region      | PERMISSIVE | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ public     | customers | manager_customers_insert | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | customers | manager_customers_select | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | customers | manager_customers_update | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+ public     | orders    | app_active_orders        | PERMISSIVE | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ public     | orders    | app_insert_orders        | PERMISSIVE | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders        | PERMISSIVE | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | manager_orders_insert    | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | orders    | manager_orders_select    | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | orders    | manager_orders_update    | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+(10 rows)
+
+ installed_rank | version |         description         |   type   |                script                 |  checksum   | installed_by |        installed_on        | execution_time | success 
+----------------+---------+-----------------------------+----------+---------------------------------------+-------------+--------------+----------------------------+----------------+---------
+              1 | 1       | initial_eshop_schema        | BASELINE | initial_eshop_schema                  |             | postgres     | 2026-12-07 21:39:15.805639 |              0 | t
+              2 | 002     | add products category       | SQL      | V002__add_products_category.sql       |  -543100116 | postgres     | 2026-12-07 21:41:47.706704 |            194 | t
+              3 | 003     | create promo codes          | SQL      | V003__create_promo_codes.sql          |  -971428541 | postgres     | 2026-12-07 21:41:48.049891 |             64 | t
+              4 |         | orders summary view         | SQL      | R__orders_summary_view.sql            |   277305725 | postgres     | 2026-12-07 21:41:48.159663 |             28 | t
+              5 | 004     | add customer loyalty points | SQL      | V004__add_customer_loyalty_points.sql |  1623443647 | postgres     | 2026-12-07 21:43:45.941646 |             30 | t
+              6 | 006     | fix manager id              | SQL      | V006__fix_manager_id.sql              |   730505914 | postgres     | 2026-12-07 21:44:34.83462  |          14645 | t
+              7 | 007     | add confirmed at safe       | SQL      | V007__add_confirmed_at_safe.sql       | -1356007102 | postgres     | 2026-12-07 21:45:02.076341 |            192 | t
+              8 | 008     | rename customer name        | SQL      | V008__rename_customer_name.sql        | -2090108486 | postgres     | 2026-12-07 21:45:15.070687 |            804 | t
+              9 |         | orders summary view         | SQL      | R__orders_summary_view.sql            |  2103115815 | postgres     | 2026-12-07 21:45:15.95883  |             13 | t
+(9 rows)
+
+ failed_count 
+--------------
+            0
+(1 row)
+
+     rolname     | rolsuper | rolbypassrls 
+-----------------+----------+--------------
+ eshop_manager   | f        | f
+ analyst_ivanova | f        | f
+ app_backend     | f        | f
+(3 rows)
+
+
+EXIT 0

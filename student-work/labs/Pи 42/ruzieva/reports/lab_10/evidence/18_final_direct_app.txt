@@ -1,0 +1,15 @@
+
+TIME 2026-12-07T18:56:07.070995+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ ssl | version |         cipher         
+-----+---------+------------------------
+ t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+
+EXIT 0
