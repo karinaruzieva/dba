@@ -1,0 +1,1113 @@
+{
+  "columns": [
+    {
+      "table_name": "album",
+      "attnum": 1,
+      "column_name": "album_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "album",
+      "attnum": 2,
+      "column_name": "title",
+      "sql_type": "character varying(160)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "album",
+      "attnum": 3,
+      "column_name": "artist_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "artist",
+      "attnum": 1,
+      "column_name": "artist_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "artist",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "character varying(120)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 1,
+      "column_name": "customer_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 2,
+      "column_name": "first_name",
+      "sql_type": "character varying(40)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 3,
+      "column_name": "last_name",
+      "sql_type": "character varying(20)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 4,
+      "column_name": "company",
+      "sql_type": "character varying(80)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 5,
+      "column_name": "address",
+      "sql_type": "character varying(70)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 6,
+      "column_name": "city",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 7,
+      "column_name": "state",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 8,
+      "column_name": "country",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 9,
+      "column_name": "postal_code",
+      "sql_type": "character varying(10)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 10,
+      "column_name": "phone",
+      "sql_type": "character varying(24)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 11,
+      "column_name": "fax",
+      "sql_type": "character varying(24)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 12,
+      "column_name": "email",
+      "sql_type": "character varying(60)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "customer",
+      "attnum": 13,
+      "column_name": "support_rep_id",
+      "sql_type": "integer",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 1,
+      "column_name": "employee_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 2,
+      "column_name": "last_name",
+      "sql_type": "character varying(20)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 3,
+      "column_name": "first_name",
+      "sql_type": "character varying(20)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 4,
+      "column_name": "title",
+      "sql_type": "character varying(30)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 5,
+      "column_name": "reports_to",
+      "sql_type": "integer",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 6,
+      "column_name": "birth_date",
+      "sql_type": "timestamp without time zone",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 7,
+      "column_name": "hire_date",
+      "sql_type": "timestamp without time zone",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 8,
+      "column_name": "address",
+      "sql_type": "character varying(70)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 9,
+      "column_name": "city",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 10,
+      "column_name": "state",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 11,
+      "column_name": "country",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 12,
+      "column_name": "postal_code",
+      "sql_type": "character varying(10)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 13,
+      "column_name": "phone",
+      "sql_type": "character varying(24)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 14,
+      "column_name": "fax",
+      "sql_type": "character varying(24)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "employee",
+      "attnum": 15,
+      "column_name": "email",
+      "sql_type": "character varying(60)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "genre",
+      "attnum": 1,
+      "column_name": "genre_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "genre",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "character varying(120)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 1,
+      "column_name": "invoice_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 2,
+      "column_name": "customer_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 3,
+      "column_name": "invoice_date",
+      "sql_type": "timestamp without time zone",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 4,
+      "column_name": "billing_address",
+      "sql_type": "character varying(70)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 5,
+      "column_name": "billing_city",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 6,
+      "column_name": "billing_state",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 7,
+      "column_name": "billing_country",
+      "sql_type": "character varying(40)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 8,
+      "column_name": "billing_postal_code",
+      "sql_type": "character varying(10)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice",
+      "attnum": 9,
+      "column_name": "total",
+      "sql_type": "numeric(10,2)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice_line",
+      "attnum": 1,
+      "column_name": "invoice_line_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice_line",
+      "attnum": 2,
+      "column_name": "invoice_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice_line",
+      "attnum": 3,
+      "column_name": "track_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice_line",
+      "attnum": 4,
+      "column_name": "unit_price",
+      "sql_type": "numeric(10,2)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "invoice_line",
+      "attnum": 5,
+      "column_name": "quantity",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "media_type",
+      "attnum": 1,
+      "column_name": "media_type_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "media_type",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "character varying(120)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "playlist",
+      "attnum": 1,
+      "column_name": "playlist_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "playlist",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "character varying(120)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "playlist_track",
+      "attnum": 1,
+      "column_name": "playlist_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "playlist_track",
+      "attnum": 2,
+      "column_name": "track_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 1,
+      "column_name": "track_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 2,
+      "column_name": "name",
+      "sql_type": "character varying(200)",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 3,
+      "column_name": "album_id",
+      "sql_type": "integer",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 4,
+      "column_name": "media_type_id",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 5,
+      "column_name": "genre_id",
+      "sql_type": "integer",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 6,
+      "column_name": "composer",
+      "sql_type": "character varying(220)",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 7,
+      "column_name": "milliseconds",
+      "sql_type": "integer",
+      "not_null": true,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 8,
+      "column_name": "bytes",
+      "sql_type": "integer",
+      "not_null": false,
+      "default_value": null
+    },
+    {
+      "table_name": "track",
+      "attnum": 9,
+      "column_name": "unit_price",
+      "sql_type": "numeric(10,2)",
+      "not_null": true,
+      "default_value": null
+    }
+  ],
+  "constraints": [
+    {
+      "table_name": "album",
+      "conname": "album_album_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL album_id"
+    },
+    {
+      "table_name": "album",
+      "conname": "album_artist_id_fkey",
+      "contype": "f",
+      "conkey": [
+        3
+      ],
+      "parent": "artist",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (artist_id) REFERENCES artist(artist_id)"
+    },
+    {
+      "table_name": "album",
+      "conname": "album_artist_id_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL artist_id"
+    },
+    {
+      "table_name": "album",
+      "conname": "album_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (album_id)"
+    },
+    {
+      "table_name": "album",
+      "conname": "album_title_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL title"
+    },
+    {
+      "table_name": "artist",
+      "conname": "artist_artist_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL artist_id"
+    },
+    {
+      "table_name": "artist",
+      "conname": "artist_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (artist_id)"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_customer_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL customer_id"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_email_not_null",
+      "contype": "n",
+      "conkey": [
+        12
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL email"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_first_name_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL first_name"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_last_name_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL last_name"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (customer_id)"
+    },
+    {
+      "table_name": "customer",
+      "conname": "customer_support_rep_id_fkey",
+      "contype": "f",
+      "conkey": [
+        13
+      ],
+      "parent": "employee",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (support_rep_id) REFERENCES employee(employee_id)"
+    },
+    {
+      "table_name": "employee",
+      "conname": "employee_employee_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL employee_id"
+    },
+    {
+      "table_name": "employee",
+      "conname": "employee_first_name_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL first_name"
+    },
+    {
+      "table_name": "employee",
+      "conname": "employee_last_name_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL last_name"
+    },
+    {
+      "table_name": "employee",
+      "conname": "employee_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (employee_id)"
+    },
+    {
+      "table_name": "employee",
+      "conname": "employee_reports_to_fkey",
+      "contype": "f",
+      "conkey": [
+        5
+      ],
+      "parent": "employee",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (reports_to) REFERENCES employee(employee_id)"
+    },
+    {
+      "table_name": "genre",
+      "conname": "genre_genre_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL genre_id"
+    },
+    {
+      "table_name": "genre",
+      "conname": "genre_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (genre_id)"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_customer_id_fkey",
+      "contype": "f",
+      "conkey": [
+        2
+      ],
+      "parent": "customer",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (customer_id) REFERENCES customer(customer_id)"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_customer_id_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL customer_id"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_invoice_date_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL invoice_date"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_invoice_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL invoice_id"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (invoice_id)"
+    },
+    {
+      "table_name": "invoice",
+      "conname": "invoice_total_not_null",
+      "contype": "n",
+      "conkey": [
+        9
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL total"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_invoice_id_fkey",
+      "contype": "f",
+      "conkey": [
+        2
+      ],
+      "parent": "invoice",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (invoice_id) REFERENCES invoice(invoice_id)"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_invoice_id_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL invoice_id"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_invoice_line_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL invoice_line_id"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (invoice_line_id)"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_quantity_not_null",
+      "contype": "n",
+      "conkey": [
+        5
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL quantity"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_track_id_fkey",
+      "contype": "f",
+      "conkey": [
+        3
+      ],
+      "parent": "track",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (track_id) REFERENCES track(track_id)"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_track_id_not_null",
+      "contype": "n",
+      "conkey": [
+        3
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL track_id"
+    },
+    {
+      "table_name": "invoice_line",
+      "conname": "invoice_line_unit_price_not_null",
+      "contype": "n",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL unit_price"
+    },
+    {
+      "table_name": "media_type",
+      "conname": "media_type_media_type_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL media_type_id"
+    },
+    {
+      "table_name": "media_type",
+      "conname": "media_type_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (media_type_id)"
+    },
+    {
+      "table_name": "playlist",
+      "conname": "playlist_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (playlist_id)"
+    },
+    {
+      "table_name": "playlist",
+      "conname": "playlist_playlist_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL playlist_id"
+    },
+    {
+      "table_name": "playlist_track",
+      "conname": "playlist_track_pkey",
+      "contype": "p",
+      "conkey": [
+        1,
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (playlist_id, track_id)"
+    },
+    {
+      "table_name": "playlist_track",
+      "conname": "playlist_track_playlist_id_fkey",
+      "contype": "f",
+      "conkey": [
+        1
+      ],
+      "parent": "playlist",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (playlist_id) REFERENCES playlist(playlist_id)"
+    },
+    {
+      "table_name": "playlist_track",
+      "conname": "playlist_track_playlist_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL playlist_id"
+    },
+    {
+      "table_name": "playlist_track",
+      "conname": "playlist_track_track_id_fkey",
+      "contype": "f",
+      "conkey": [
+        2
+      ],
+      "parent": "track",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (track_id) REFERENCES track(track_id)"
+    },
+    {
+      "table_name": "playlist_track",
+      "conname": "playlist_track_track_id_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL track_id"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_album_id_fkey",
+      "contype": "f",
+      "conkey": [
+        3
+      ],
+      "parent": "album",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (album_id) REFERENCES album(album_id)"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_genre_id_fkey",
+      "contype": "f",
+      "conkey": [
+        5
+      ],
+      "parent": "genre",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (genre_id) REFERENCES genre(genre_id)"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_media_type_id_fkey",
+      "contype": "f",
+      "conkey": [
+        4
+      ],
+      "parent": "media_type",
+      "confkey": [
+        1
+      ],
+      "definition": "FOREIGN KEY (media_type_id) REFERENCES media_type(media_type_id)"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_media_type_id_not_null",
+      "contype": "n",
+      "conkey": [
+        4
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL media_type_id"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_milliseconds_not_null",
+      "contype": "n",
+      "conkey": [
+        7
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL milliseconds"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_name_not_null",
+      "contype": "n",
+      "conkey": [
+        2
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL name"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_pkey",
+      "contype": "p",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "PRIMARY KEY (track_id)"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_track_id_not_null",
+      "contype": "n",
+      "conkey": [
+        1
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL track_id"
+    },
+    {
+      "table_name": "track",
+      "conname": "track_unit_price_not_null",
+      "contype": "n",
+      "conkey": [
+        9
+      ],
+      "parent": "-",
+      "confkey": null,
+      "definition": "NOT NULL unit_price"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+
+TIME 2026-12-07T18:12:20.876150+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d chinook
+   table_name   
+----------------
+ album
+ artist
+ customer
+ employee
+ genre
+ invoice
+ invoice_line
+ media_type
+ playlist
+ playlist_track
+ track
+(11 rows)
+
+       t        |  n   
+----------------+------
+ album          |  347
+ artist         |  275
+ track          | 3503
+ customer       |   59
+ invoice        |  412
+ invoice_line   | 2240
+ playlist       |   18
+ playlist_track | 8715
+(8 rows)
+
+
+EXIT 0

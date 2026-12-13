@@ -1,0 +1,62 @@
+{
+  "all_11_tables_equal": true,
+  "live_after_GUI_restore": "chinook",
+  "source": "chinook_gui_backup.sql",
+  "tables": [
+    {
+      "table_name": "album",
+      "rows": 347,
+      "content_md5": "d9e60342bd52831799e32c9a16978b9b"
+    },
+    {
+      "table_name": "artist",
+      "rows": 275,
+      "content_md5": "2a14ee992f2a2d5c5ba1460c83594d7a"
+    },
+    {
+      "table_name": "customer",
+      "rows": 59,
+      "content_md5": "99c20eff6df691fa2118f12f2ed82cbd"
+    },
+    {
+      "table_name": "employee",
+      "rows": 8,
+      "content_md5": "f6f43995493e9e94bcf11ebb0efa7a0b"
+    },
+    {
+      "table_name": "genre",
+      "rows": 25,
+      "content_md5": "244180f8899d7af600b5af2d95470244"
+    },
+    {
+      "table_name": "invoice",
+      "rows": 412,
+      "content_md5": "d22733cda58a9fdbedbdb2eef5142ce8"
+    },
+    {
+      "table_name": "invoice_line",
+      "rows": 2240,
+      "content_md5": "608a1c612c9a9cf99c46e9c0b7d6111a"
+    },
+    {
+      "table_name": "media_type",
+      "rows": 5,
+      "content_md5": "911c7e01a4ccb84dfa873f6aafcbbd3d"
+    },
+    {
+      "table_name": "playlist",
+      "rows": 18,
+      "content_md5": "fa43bf706dcdb80cc5a86530ec5add2b"
+    },
+    {
+      "table_name": "playlist_track",
+      "rows": 8715,
+      "content_md5": "a30b69d8f16541c339dbd1da1cb867a0"
+    },
+    {
+      "table_name": "track",
+      "rows": 3503,
+      "content_md5": "1c268a7f10b847953bae7f52a4a501ea"
+    }
+  ]
+}

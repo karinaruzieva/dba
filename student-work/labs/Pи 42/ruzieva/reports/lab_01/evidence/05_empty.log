@@ -1,0 +1,6 @@
+
+TIME 2026-12-07T18:12:19.557508+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0

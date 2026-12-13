@@ -1,0 +1,235 @@
+D:\PostgreSQL\18\bin\pg_dump.exe --verbose --host=localhost --port=55432 --username=postgres --format=p --file C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_01/chinook_gui_backup.sql chinook
+Задача 'Дамп PostgreSQL' запущена в Tue Dec 08 13:30:41 MSK 2026
+pg_dump: ����������� SELECT pg_catalog.set_config('search_path', '', false);
+
+pg_dump: ��������� ��������� OID: 16383
+
+pg_dump: ������ ����������
+
+pg_dump: ��������� ������ ����������
+
+pg_dump: ������ ����
+
+pg_dump: ������ ���������������� ������
+
+pg_dump: ������ ���������������� �������
+
+pg_dump: ������ ���������������� �����
+
+pg_dump: ������ ����������� ������
+
+pg_dump: ������ ���������������� ���������� �������
+
+pg_dump: ������ ���������������� ����������
+
+pg_dump: ������ ���������������� ������� �������
+
+pg_dump: ������ ���������������� ������� ����������
+
+pg_dump: ������ ���������������� �������� ����������
+
+pg_dump: ������ ���������������� ������������ ���������� ������
+
+pg_dump: ������ ���������������� �������� ���������� ������
+
+pg_dump: ������ ���������������� �������� ���������� ������
+
+pg_dump: ������ ���������������� ������������ ���������� ������
+
+pg_dump: ������ ���������������� �������� ��������� ������
+
+pg_dump: ������ ���������������� ��������� ��������
+
+pg_dump: ������ ���� �� ���������
+
+pg_dump: ������ ���������������� ������ ����������
+
+pg_dump: ������ ���������������� ��������������
+
+pg_dump: ������ ���������� �����
+
+pg_dump: ������ ��������������
+
+pg_dump: ������ ���������� � ������������ ������
+
+pg_dump: ������ ���������� ���������
+
+pg_dump: ����� ������ ����������
+
+pg_dump: ����� ������ ������������
+
+pg_dump: ������ ���������� � �������� ������������ ������
+
+pg_dump: ������� ������������� �������� � �����������
+
+pg_dump: ������ ���������� � ���������������
+
+pg_dump: ������ ��������
+
+pg_dump: ������� �������� � ���������������� ��������
+
+pg_dump: ������ ����������� ����������
+
+pg_dump: ������ �����������
+
+pg_dump: ������ ���������
+
+pg_dump: ������ ������ ����������
+
+pg_dump: ������ �������
+
+pg_dump: ������ ������� ������ �� ������ �����
+
+pg_dump: ������ ����������
+
+pg_dump: ������ ���������� � ��������, ���������� � ����������
+
+pg_dump: ������ ���������� � ������, ���������� � ����������
+
+pg_dump: ������ ��������
+
+pg_dump: ������ ���������� � ��������, ���������� � ��������
+
+pg_dump: ������ ������� ��������
+
+pg_dump: ������ ���������� � ������������
+
+pg_dump: ���������� ��������� (UTF8)
+
+pg_dump: ���������� "standard_conforming_strings = on"
+
+pg_dump: ���������� "search_path = "
+
+pg_dump: �������� TABLE "public.album"
+
+pg_dump: �������� TABLE "public.artist"
+
+pg_dump: �������� TABLE "public.customer"
+
+pg_dump: �������� TABLE "public.employee"
+
+pg_dump: �������� TABLE "public.genre"
+
+pg_dump: �������� TABLE "public.invoice"
+
+pg_dump: �������� TABLE "public.invoice_line"
+
+pg_dump: �������� TABLE "public.media_type"
+
+pg_dump: �������� TABLE "public.playlist"
+
+pg_dump: �������� TABLE "public.playlist_track"
+
+pg_dump: �������� TABLE "public.track"
+
+pg_dump: �������������� ������ ������� "public.album"
+
+pg_dump: �������� ����������� ������� "public.album"
+
+pg_dump: �������������� ������ ������� "public.artist"
+
+pg_dump: �������� ����������� ������� "public.artist"
+
+pg_dump: �������������� ������ ������� "public.customer"
+
+pg_dump: �������� ����������� ������� "public.customer"
+
+pg_dump: �������������� ������ ������� "public.employee"
+
+pg_dump: �������� ����������� ������� "public.employee"
+
+pg_dump: �������������� ������ ������� "public.genre"
+
+pg_dump: �������� ����������� ������� "public.genre"
+
+pg_dump: �������������� ������ ������� "public.invoice"
+
+pg_dump: �������� ����������� ������� "public.invoice"
+
+pg_dump: �������������� ������ ������� "public.invoice_line"
+
+pg_dump: �������� ����������� ������� "public.invoice_line"
+
+pg_dump: �������������� ������ ������� "public.media_type"
+
+pg_dump: �������� ����������� ������� "public.media_type"
+
+pg_dump: �������������� ������ ������� "public.playlist"
+
+pg_dump: �������� ����������� ������� "public.playlist"
+
+pg_dump: �������������� ������ ������� "public.playlist_track"
+
+pg_dump: �������� ����������� ������� "public.playlist_track"
+
+pg_dump: �������������� ������ ������� "public.track"
+
+pg_dump: �������� ����������� ������� "public.track"
+
+pg_dump: �������� CONSTRAINT "public.album album_pkey"
+
+pg_dump: �������� CONSTRAINT "public.artist artist_pkey"
+
+pg_dump: �������� CONSTRAINT "public.customer customer_pkey"
+
+pg_dump: �������� CONSTRAINT "public.employee employee_pkey"
+
+pg_dump: �������� CONSTRAINT "public.genre genre_pkey"
+
+pg_dump: �������� CONSTRAINT "public.invoice_line invoice_line_pkey"
+
+pg_dump: �������� CONSTRAINT "public.invoice invoice_pkey"
+
+pg_dump: �������� CONSTRAINT "public.media_type media_type_pkey"
+
+pg_dump: �������� CONSTRAINT "public.playlist playlist_pkey"
+
+pg_dump: �������� CONSTRAINT "public.playlist_track playlist_track_pkey"
+
+pg_dump: �������� CONSTRAINT "public.track track_pkey"
+
+pg_dump: �������� INDEX "public.album_artist_id_idx"
+
+pg_dump: �������� INDEX "public.customer_support_rep_id_idx"
+
+pg_dump: �������� INDEX "public.employee_reports_to_idx"
+
+pg_dump: �������� INDEX "public.invoice_customer_id_idx"
+
+pg_dump: �������� INDEX "public.invoice_line_invoice_id_idx"
+
+pg_dump: �������� INDEX "public.invoice_line_track_id_idx"
+
+pg_dump: �������� INDEX "public.playlist_track_playlist_id_idx"
+
+pg_dump: �������� INDEX "public.playlist_track_track_id_idx"
+
+pg_dump: �������� INDEX "public.track_album_id_idx"
+
+pg_dump: �������� INDEX "public.track_genre_id_idx"
+
+pg_dump: �������� INDEX "public.track_media_type_id_idx"
+
+pg_dump: �������� FK CONSTRAINT "public.album album_artist_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.customer customer_support_rep_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.employee employee_reports_to_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.invoice invoice_customer_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.invoice_line invoice_line_invoice_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.invoice_line invoice_line_track_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.playlist_track playlist_track_playlist_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.playlist_track playlist_track_track_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.track track_album_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.track track_genre_id_fkey"
+
+pg_dump: �������� FK CONSTRAINT "public.track track_media_type_id_fkey"
+
+Задача 'Дамп PostgreSQL' завершена в Tue Dec 08 13:30:43 MSK 2026

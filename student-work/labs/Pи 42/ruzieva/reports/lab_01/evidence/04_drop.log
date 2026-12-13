@@ -1,0 +1,6 @@
+
+TIME 2026-12-07T18:12:18.498231+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+DROP DATABASE
+
+EXIT 0

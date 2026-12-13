@@ -1,0 +1,15 @@
+
+TIME 2026-12-08T10:35:25.984015+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ current_database | inet_server_port 
+------------------+------------------
+ postgres         |            55432
+(1 ������)
+
+ chinook_databases 
+-------------------
+                 0
+(1 ������)
+
+
+EXIT 0
