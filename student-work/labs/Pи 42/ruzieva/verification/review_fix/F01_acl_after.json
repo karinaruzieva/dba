@@ -1,0 +1,56 @@
+[
+  {
+    "table_name": "audit_log",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.audit_log_id_seq",
+    "sequence_usage": true
+  },
+  {
+    "table_name": "customers",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.customers_id_seq",
+    "sequence_usage": true
+  },
+  {
+    "table_name": "order_items",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.order_items_id_seq",
+    "sequence_usage": true
+  },
+  {
+    "table_name": "orders",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.orders_id_seq",
+    "sequence_usage": true
+  },
+  {
+    "table_name": "price_history",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.price_history_id_seq",
+    "sequence_usage": true
+  },
+  {
+    "table_name": "products",
+    "s": true,
+    "i": true,
+    "u": true,
+    "d": false,
+    "sequence_name": "public.products_id_seq",
+    "sequence_usage": true
+  }
+]

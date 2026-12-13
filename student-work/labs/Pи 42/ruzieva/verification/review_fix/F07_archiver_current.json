@@ -1,0 +1,26 @@
+{
+  "time": "2026-12-09 20:46:34.866515+03",
+  "before": {
+    "archived_count": 126,
+    "last_archived_wal": "00000001000000000000007D",
+    "last_archived_time": "2026-12-09T20:46:17.070068+03:00",
+    "failed_count": 39,
+    "last_failed_wal": "000000010000000000000052",
+    "last_failed_time": "2026-12-07T22:48:41.183713+03:00",
+    "stats_reset": "2026-12-07T21:09:21.116265+03:00"
+  },
+  "after": {
+    "archived_count": 127,
+    "last_archived_wal": "00000001000000000000007E",
+    "last_archived_time": "2026-12-09T20:46:34.575264+03:00",
+    "failed_count": 39,
+    "last_failed_wal": "000000010000000000000052",
+    "last_failed_time": "2026-12-07T22:48:41.183713+03:00",
+    "stats_reset": "2026-12-07T21:09:21.116265+03:00"
+  },
+  "new_wal": "00000001000000000000007E",
+  "archive_file": "D:\\dba-work\\Ruzieva_DBA_20261207\\wal_archive\\00000001000000000000007E",
+  "bytes": 16777216,
+  "new_WAL_archived": true,
+  "failure_counter_not_reset": true
+}

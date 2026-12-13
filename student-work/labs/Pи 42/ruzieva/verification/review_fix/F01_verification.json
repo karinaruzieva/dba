@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-09T17:23:38.075963+00:00",
+  "all_six_tables_select_insert_update_verified": true,
+  "all_six_delete_denied_42501": true,
+  "sequence_usage_all_six": true,
+  "price_history_default_serial_insert_verified": true,
+  "all_test_rows_rolled_back": true,
+  "counts_and_two_order_independent_row_checksums_unchanged": true,
+  "sequence_note": "The successful default SERIAL insert consumed one price_history sequence value; nextval is not transactional. No sequence reset was performed. No test row remains.",
+  "manager_superuser": false,
+  "manager_bypassrls": false
+}

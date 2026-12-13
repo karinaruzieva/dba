@@ -1,0 +1,458 @@
+{
+  "parser": "bundled marked",
+  "method": "lexer and HTML parser; no browser rendering claim",
+  "files": [
+    {
+      "file": "BACKUPS_MANIFEST.md",
+      "tokens": 19,
+      "html_bytes": 9386,
+      "tables": [
+        {
+          "columns": 4,
+          "rows": 17
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "defense_answers.md",
+      "tokens": 120,
+      "html_bytes": 15337,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "discrepancies.md",
+      "tokens": 6,
+      "html_bytes": 14755,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 24
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "eshop_project_report.md",
+      "tokens": 109,
+      "html_bytes": 37388,
+      "tables": [
+        {
+          "columns": 2,
+          "rows": 8
+        },
+        {
+          "columns": 3,
+          "rows": 4
+        },
+        {
+          "columns": 5,
+          "rows": 3
+        },
+        {
+          "columns": 2,
+          "rows": 9
+        },
+        {
+          "columns": 3,
+          "rows": 6
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "GUI_STEPS.md",
+      "tokens": 12,
+      "html_bytes": 3200,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "migration_plan_V003.md",
+      "tokens": 55,
+      "html_bytes": 15141,
+      "tables": [
+        {
+          "columns": 2,
+          "rows": 8
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "README.md",
+      "tokens": 49,
+      "html_bytes": 17077,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 10
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_01/erd.md",
+      "tokens": 4,
+      "html_bytes": 5344,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_01/lab_01_ruzieva.md",
+      "tokens": 31,
+      "html_bytes": 7108,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_02/access_matrix.md",
+      "tokens": 11,
+      "html_bytes": 10528,
+      "tables": [
+        {
+          "columns": 6,
+          "rows": 72
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_02/erd.md",
+      "tokens": 4,
+      "html_bytes": 2370,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_02/lab_02_ruzieva.md",
+      "tokens": 35,
+      "html_bytes": 8932,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_03/backup_policy.md",
+      "tokens": 19,
+      "html_bytes": 5713,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 4
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_03/lab_03_ruzieva.md",
+      "tokens": 23,
+      "html_bytes": 6202,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_04/failover_runbook.md",
+      "tokens": 30,
+      "html_bytes": 9879,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": 4
+        },
+        {
+          "columns": 3,
+          "rows": 4
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_04/lab_04_ruzieva.md",
+      "tokens": 23,
+      "html_bytes": 6605,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_05/db_health_report.md",
+      "tokens": 32,
+      "html_bytes": 11141,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 4
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_05/lab_05_ruzieva.md",
+      "tokens": 20,
+      "html_bytes": 5617,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_06/hypotheses_and_nodes.md",
+      "tokens": 17,
+      "html_bytes": 6237,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": 6
+        },
+        {
+          "columns": 3,
+          "rows": 2
+        },
+        {
+          "columns": 2,
+          "rows": 2
+        },
+        {
+          "columns": 5,
+          "rows": 3
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_06/lab06_report.md",
+      "tokens": 86,
+      "html_bytes": 40814,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": 4
+        },
+        {
+          "columns": 4,
+          "rows": 1
+        },
+        {
+          "columns": 3,
+          "rows": 6
+        },
+        {
+          "columns": 3,
+          "rows": 2
+        },
+        {
+          "columns": 2,
+          "rows": 2
+        },
+        {
+          "columns": 5,
+          "rows": 3
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_06/lab_06_ruzieva.md",
+      "tokens": 14,
+      "html_bytes": 4753,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_07/index_comparison.md",
+      "tokens": 13,
+      "html_bytes": 5706,
+      "tables": [
+        {
+          "columns": 4,
+          "rows": 11
+        },
+        {
+          "columns": 3,
+          "rows": 6
+        },
+        {
+          "columns": 5,
+          "rows": 3
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_07/lab_07_ruzieva.md",
+      "tokens": 24,
+      "html_bytes": 11054,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_07/pgbouncer_justification.md",
+      "tokens": 42,
+      "html_bytes": 17328,
+      "tables": [
+        {
+          "columns": 7,
+          "rows": 3
+        },
+        {
+          "columns": 4,
+          "rows": 3
+        },
+        {
+          "columns": 4,
+          "rows": 11
+        },
+        {
+          "columns": 3,
+          "rows": 6
+        },
+        {
+          "columns": 5,
+          "rows": 3
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_08/ib_checklist.md",
+      "tokens": 12,
+      "html_bytes": 7005,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": 21
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_08/lab_08_ruzieva.md",
+      "tokens": 27,
+      "html_bytes": 7630,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_09/deploy_runbook.md",
+      "tokens": 10,
+      "html_bytes": 4144,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_09/lab_09_ruzieva.md",
+      "tokens": 29,
+      "html_bytes": 7849,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_09/migration_plan_V004.md",
+      "tokens": 10,
+      "html_bytes": 2539,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_10/erd.md",
+      "tokens": 4,
+      "html_bytes": 3282,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "reports/lab_10/lab_10_ruzieva.md",
+      "tokens": 29,
+      "html_bytes": 7917,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "requirements_matrix.md",
+      "tokens": 6,
+      "html_bytes": 154606,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 304
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "RESTORE_ELSEWHERE.md",
+      "tokens": 68,
+      "html_bytes": 16349,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "source_registry.md",
+      "tokens": 4,
+      "html_bytes": 87081,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 157
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "verification/FINAL_CHECKS.md",
+      "tokens": 13,
+      "html_bytes": 10237,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": 16
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "verification/GUI_COMPLETION.md",
+      "tokens": 20,
+      "html_bytes": 8422,
+      "tables": [],
+      "parsed": true
+    },
+    {
+      "file": "verification/review_fix/ALL_LABS_REVIEW.md",
+      "tokens": 16,
+      "html_bytes": 15370,
+      "tables": [
+        {
+          "columns": 4,
+          "rows": 10
+        },
+        {
+          "columns": 4,
+          "rows": 9
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "verification/review_fix/CORRECTIONS.md",
+      "tokens": 12,
+      "html_bytes": 11440,
+      "tables": [
+        {
+          "columns": 5,
+          "rows": 7
+        },
+        {
+          "columns": 3,
+          "rows": 6
+        }
+      ],
+      "parsed": true
+    },
+    {
+      "file": "verification/storage_incident.md",
+      "tokens": 20,
+      "html_bytes": 6265,
+      "tables": [],
+      "parsed": true
+    }
+  ]
+}

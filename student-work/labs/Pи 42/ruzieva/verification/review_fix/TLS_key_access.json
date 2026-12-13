@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "path": "D:/dba-work/Ruzieva_DBA_20261207/review_20261209/pgdata/server.key",
+  "inherited_access_removed": true,
+  "explicit_read_only": [
+    "Honor",
+    "CodexSandboxOffline (server account)",
+    "SYSTEM",
+    "Administrators"
+  ],
+  "private_key_outside_package": true
+}

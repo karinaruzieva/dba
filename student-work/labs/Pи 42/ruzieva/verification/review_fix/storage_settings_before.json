@@ -1,0 +1,2 @@
+{"settings" : [{"name":"max_wal_size","setting":"1024","unit":"MB","source":"configuration file","sourcefile":"C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata/postgresql.conf","reset_val":"1024"}, 
+ {"name":"min_wal_size","setting":"80","unit":"MB","source":"configuration file","sourcefile":"C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata/postgresql.conf","reset_val":"80"}], "auto_override" : null}

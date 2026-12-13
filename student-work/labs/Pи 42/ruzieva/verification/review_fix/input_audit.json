@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-12-08T12:15:34.308855+00:00",
+  "inputs": [
+    {
+      "path": "C:\\Users\\Honor\\Downloads\\dba-main.zip",
+      "bytes": 3223393,
+      "sha256": "1998e3a7e2d5a10101082b3c1b8c42c513568ec901b07195d451676b4d02b0cb"
+    },
+    {
+      "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\outputs\\DBA_Ruzieva_PI4-2.zip",
+      "bytes": 5429270,
+      "sha256": "7c1601be44a3406a659342a262315b88a32e5abe4d2e532ed4d61963d0eb11be"
+    },
+    {
+      "path": "C:\\Users\\Honor\\Downloads\\DBA_REVIEW_RUZIEVA.md",
+      "bytes": 33649,
+      "sha256": "23189f0f0dac710724604e9f537de0ea940fa5fea5b07a11cba1c7111a2ea7a8"
+    },
+    {
+      "path": "C:\\Users\\Honor\\.codex\\attachments\\1457f316-e06d-45b2-9716-79e71c48436e\\Вставленный текст.txt",
+      "bytes": 26040,
+      "sha256": "670e98497d0fe6ccf4fa448bdadba73df8fe49b4b00b22e685d92e46de909ce2"
+    }
+  ],
+  "teacher_files": 157,
+  "student_archive_files": 544,
+  "working_roots": [
+    {
+      "root": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\outputs\\Ruzieva_DBA",
+      "files": 544,
+      "differences_from_student_archive": []
+    },
+    {
+      "root": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\outputs\\DBA_Ruzieva_PI4-2\\Ruzieva_DBA",
+      "files": 544,
+      "differences_from_student_archive": []
+    }
+  ],
+  "chosen_working_root": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\outputs\\Ruzieva_DBA",
+  "author_backup": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\review_fix_20261208\\author_files_before.zip",
+  "author_backup_sha256": "789a5eefb8a7e3d22cc1e9819dcd7fadb4255f99eff616960350d43621f06e54",
+  "input_archives_preserved": true,
+  "public_root_not_replaced_from_old_zip": true
+}

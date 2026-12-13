@@ -1,0 +1,26 @@
+{
+  "historical_parser": "Mermaid 11.12.2, original four graphs previously parsed",
+  "current_check": "3 graphs byte-identical; 1 has only safe quoted-label replacement, manually checked",
+  "offline_parser_reinstallation": "not available: cached dependency metadata missing, pnpm supply-chain check did not pass; no policy bypass",
+  "PNG": "original DBeaver exports unchanged and readable; no new SVG render claimed",
+  "diagrams": [
+    {
+      "file": "reports/lab_01/erd.mermaid",
+      "unchanged_from_original_parsed_diagram": true
+    },
+    {
+      "file": "reports/lab_02/erd.mermaid",
+      "unchanged_from_original_parsed_diagram": true
+    },
+    {
+      "file": "reports/lab_10/erd.mermaid",
+      "unchanged_from_original_parsed_diagram": true
+    },
+    {
+      "file": "reports/lab_02/roles.mermaid",
+      "method": "manual syntax verification of a single quoted ASCII label; entire graph grammar unchanged from previously Mermaid-parsed original",
+      "new_label_line": "    manager[\"eshop_manager: NOLOGIN, S/I/U all 6 lab-2 tables incl. price_history; sequence USAGE; no DELETE (2026-12-09)\"]",
+      "new_official_parser_run": false
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+
+TIME 2026-12-09T17:23:30.390760+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.customers WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table customers
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3
+
+TIME 2026-12-09T17:23:30.632970+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.products WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table products
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3
+
+TIME 2026-12-09T17:23:30.971246+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.orders WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table orders
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3
+
+TIME 2026-12-09T17:23:31.253016+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.order_items WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table order_items
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3
+
+TIME 2026-12-09T17:23:31.538118+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.audit_log WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table audit_log
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3
+
+TIME 2026-12-09T17:23:31.732288+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+\set VERBOSITY verbose
+BEGIN; SET LOCAL ROLE eshop_manager; SELECT current_user; DELETE FROM public.price_history WHERE false; ROLLBACK;
+BEGIN
+SET
+ current_user  
+---------------
+ eshop_manager
+(1 row)
+
+ERROR:  42501: permission denied for table price_history
+LOCATION:  aclcheck_error, aclchk.c:2795
+
+EXIT 3

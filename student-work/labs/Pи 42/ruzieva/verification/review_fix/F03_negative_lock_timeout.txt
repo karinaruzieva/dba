@@ -1,0 +1,19 @@
+TIME 2026-12-09T17:41:02.727048+00:00
+COMMAND D:\tools\flyway-dist\flyway-10.22.0\flyway.cmd -configFiles=D:\dba-work\Ruzieva_DBA_20261207\review_20261209\lock_timeout_test.toml -ignoreMigrationPatterns=*:pending validate
+A more recent version of Flyway is available. Find out more about Flyway 13.13.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+ERROR: Script  failed
+--------------
+SQL State  : 55P03
+Error Code : 0
+Message    : ERROR: canceling statement due to lock timeout
+Location   :  ()
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to lock timeout
+
+EXIT 1

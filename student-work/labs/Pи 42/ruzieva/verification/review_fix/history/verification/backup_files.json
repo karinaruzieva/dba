@@ -1,0 +1,77 @@
+[
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\basebackup",
+    "bytes": 77811135,
+    "directory": true
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_100extra.dump",
+    "bytes": 22178,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_20261207.dump",
+    "bytes": 21796,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_20261207_2156.dump",
+    "bytes": 12653462,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_data.sql",
+    "bytes": 3289,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_dir",
+    "bytes": 21540,
+    "directory": true
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_final.dump",
+    "bytes": 12653462,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_plain.sql",
+    "bytes": 16052,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\eshop_schema.sql",
+    "bytes": 13433,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\lab04_independent_full.dump",
+    "bytes": 22261,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\orders_only.sql",
+    "bytes": 4148,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_baseline.dump",
+    "bytes": 12346530,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_lab08.dump",
+    "bytes": 10538117,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_v003.dump",
+    "bytes": 12348601,
+    "directory": false
+  },
+  {
+    "path": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\backups\\pre_v004.dump",
+    "bytes": 12374125,
+    "directory": false
+  }
+]

@@ -1,0 +1,2804 @@
+[
+  {
+    "id": "L01-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0016",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0037",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0059",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0066",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0073",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0103",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: Local Client и полный DBeaver backup/DROP/CREATE/psql restore подтверждены 08.12.2026",
+    "additional_evidence": [
+      "verification/GUI_COMPLETION.md",
+      "reports/lab_01/evidence/gui_02_local_client.png",
+      "reports/lab_01/evidence/gui_04_dump_log.txt",
+      "reports/lab_01/evidence/gui_09_database_absent.txt",
+      "reports/lab_01/evidence/gui_12_restore_log.txt",
+      "reports/lab_01/evidence/gui_13_restored_fingerprints.json"
+    ]
+  },
+  {
+    "id": "L01-0114",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0122",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0139",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0160",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0168",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0184",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0213",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0222",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0244",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0246-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0247-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0248-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0249-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0250-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0251-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0252-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: GUI backup/DROP/CREATE/psql restore, SELECT version, 11 сверок и ERD DBeaver подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L01-0256",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено технически: DDL/ACL/RLS и ERD DBeaver подтверждены; F01 исправлен и проверен на шести таблицах 09.12.2026",
+    "additional_evidence": [
+      "reports/lab_02/erd_dbeaver_initial.png",
+      "reports/lab_02/evidence/gui_01_initial_schema.png",
+      "verification/review_fix/F01_verification.json"
+    ]
+  },
+  {
+    "id": "L02-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0019",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0028",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0056",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0107",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: ERD DBeaver исходного этапа и финальной схемы экспортированы 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0111",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0140",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0167",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0183",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0205",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0219",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0223",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0236",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0250",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0261",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0271",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0287",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0329",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0331-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0332-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0333-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0334-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0335-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: ERD DBeaver исходного этапа и финальной схемы экспортированы 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0339",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: самостоятельные роли/права; S/I/U и запрет DELETE на всех шести таблицах проверены после F01",
+    "additional_evidence": [
+      "reports/lab_02/access_matrix.md",
+      "verification/review_fix/F01_verification.json"
+    ]
+  },
+  {
+    "id": "L02-0341-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено после F01: manager S/I/U + sequence USAGE на всех шести таблицах; DELETE запрещён; ROLLBACK",
+    "additional_evidence": [
+      "verification/review_fix/F01_positive_six_tables.txt",
+      "verification/review_fix/F01_negative_delete_six_tables.txt",
+      "verification/review_fix/final_manager_sequences.txt"
+    ]
+  },
+  {
+    "id": "L02-0342-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0343-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L02-0347",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0018",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0026",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0045",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0054",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0065",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0077",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0090",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0100",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0116",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0120",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0138",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0148",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0159",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0175",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0190",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0205",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0207-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0208-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0209-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0210-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0211-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Исторически выполнено: failed_count=0 на раннем этапе №3; новый замер 09.12: 39 накопленных ошибок, новый WAL архивирован без прироста/сброса",
+    "additional_evidence": [
+      "reports/lab_03/evidence/09_wal.txt",
+      "verification/review_fix/F07_archiver_current.json"
+    ]
+  },
+  {
+    "id": "L03-0212-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0216",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0218-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0248-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L03-0252",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Техническая часть подтверждена; обязательный блок контактов F02 открыт",
+    "additional_evidence": [
+      "reports/lab_04/failover_runbook.md"
+    ]
+  },
+  {
+    "id": "L04-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0017",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0035",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0049",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0063",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0081",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0097",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0121",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0125",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0134",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0144",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0165",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Описано по заданию; настоящий PITR не запускался",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0193",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0218",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Частично: технический runbook подготовлен, F02 — контакты не предоставлены, исключение преподавателя отсутствует",
+    "additional_evidence": [
+      "reports/lab_04/failover_runbook.md"
+    ]
+  },
+  {
+    "id": "L04-0222",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Частично: runbook создан; контактный блок F02 открыт по отсутствию сведений/исключения",
+    "additional_evidence": [
+      "reports/lab_04/failover_runbook.md"
+    ]
+  },
+  {
+    "id": "L04-0281",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0292",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0305",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0307-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0308-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0309-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0310-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Открыто F02: контактная таблица не заполнена; остальные разделы runbook есть",
+    "additional_evidence": [
+      "reports/lab_04/failover_runbook.md"
+    ]
+  },
+  {
+    "id": "L04-0311-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0312-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0316",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0318-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0324-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0325-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0326-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L04-0330",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0010",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0019",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0038",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0060",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0089",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0119",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0162",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0179",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0223",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0258",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0272",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0290",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0300",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0353",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0375",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: исторический отчёт дополнен отдельным замером 09.12 — 25 slow SQL ≥500 ms; idle max неприменим при 0, idx_scan=0 у 7 индексов",
+    "additional_evidence": [
+      "reports/lab_05/db_health_report.md",
+      "verification/review_fix/F04_slow_count.json",
+      "verification/review_fix/F04_historical_zero_indexes.json"
+    ]
+  },
+  {
+    "id": "L05-0426",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0428-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0429-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0430-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0431-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0432-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0433-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0437",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0439-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0440-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0443-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0444-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L05-0449",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0007",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0014",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0021",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0043",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0160",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0234",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0268",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0328",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0348",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0375",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0391",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0429",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0454",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Опционально; не выполнялось",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0476",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Опционально; не выполнялось",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0489",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Опционально; не выполнялось",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0517",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Опционально; не выполнялось",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0542",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Опционально; не выполнялось",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0562",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0600",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0621",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0623-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0624-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0625-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0626-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0627-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0628-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0629-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0630",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0632-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0633-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0641-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0642-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L06-0663",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0010",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0016",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0028",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0054",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0096",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0138",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0145",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0162",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0217",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0279",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0340",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0395",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0448",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0477",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0490",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0526",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0565",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0583",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0591",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0631",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0677",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0735",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0764",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено: DBeaver localhost:6432, app_backend, 9833 заказа и backend TLSv1.3 подтверждены 08.12.2026",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0800",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: таблица TPS/latency/backend с точными моментами и источниками; 60 общих = 50 прямых + 10 sv_idle",
+    "additional_evidence": [
+      "reports/lab_07/pgbouncer_justification.md",
+      "verification/review_fix/F05_calculations.json"
+    ]
+  },
+  {
+    "id": "L07-0842",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0900",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0935",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0937-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0938-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: планы и размеры 1433600/90112 байт, полный/частичный = 15,91",
+    "additional_evidence": [
+      "reports/lab_07/index_comparison.md",
+      "reports/lab_07/evidence/06_index_sizes.txt"
+    ]
+  },
+  {
+    "id": "L07-0939-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0940-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0941-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0942-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: три строки autovacuum 0/1 → 1000/1 → 0/2; новый порог 2050",
+    "additional_evidence": [
+      "reports/lab_07/index_comparison.md",
+      "verification/review_fix/F05_calculations.json"
+    ]
+  },
+  {
+    "id": "L07-0943-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0944-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0945-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: таблица наблюдений заполнена; transaction=10, direct=50+10 idle, повторный session=13/37 waiting",
+    "additional_evidence": [
+      "reports/lab_07/pgbouncer_justification.md",
+      "verification/review_fix/F05_calculations.json"
+    ]
+  },
+  {
+    "id": "L07-0946-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: обоснование включает измерения, backend/очередь, расчёты и источники",
+    "additional_evidence": [
+      "reports/lab_07/pgbouncer_justification.md"
+    ]
+  },
+  {
+    "id": "L07-0950",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0952-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0956-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: session-опыт сохранён; повторный прогон 13 backend/37 ожидающих, конфигурационный максимум 15 не подменяет замер",
+    "additional_evidence": [
+      "reports/lab_07/pgbouncer_justification.md",
+      "reports/lab_07/evidence/recheck_session_pools.txt"
+    ]
+  },
+  {
+    "id": "L07-0959-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L07-0964",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0018",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0027",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0072",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0085",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0114",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0143",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0153",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0199",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0222",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0240",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0246",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0268",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0277",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0298",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0340",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0342-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0343-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0344-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0345-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0346-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0350",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0352-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0353-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0354-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L08-0358",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Технические миграции подтверждены; будущий план конкретизирован, F03 — окно/ответственный остаются открытыми",
+    "additional_evidence": [
+      "migration_plan_V003.md",
+      "verification/review_fix/F03_verified.json"
+    ]
+  },
+  {
+    "id": "L09-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0017",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0025",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0043",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0049",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0055",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0066",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0081",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0092",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0104",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0150",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0175",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0194",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0221",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0243",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0300",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0331",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0379",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0394",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0407",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Частично F03: конкретная цель/копия/выпуск/лимиты JDBC проверены, окно и ответственный не предоставлены",
+    "additional_evidence": [
+      "migration_plan_V003.md",
+      "verification/review_fix/F03_JDBC_actual_limits.txt",
+      "verification/review_fix/F03_verified.json"
+    ]
+  },
+  {
+    "id": "L09-0533",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Частично F03: runbook согласован с конкретным техническим планом; будущие окно/ответственный отсутствуют",
+    "additional_evidence": [
+      "reports/lab_09/deploy_runbook.md",
+      "migration_plan_V003.md"
+    ]
+  },
+  {
+    "id": "L09-0565",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0567-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0568-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0569-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0570-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0571-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0572-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Частично F03: технические поля и команды заполнены; организационные обязательные поля открыты",
+    "additional_evidence": [
+      "migration_plan_V003.md",
+      "reports/lab_09/deploy_runbook.md"
+    ]
+  },
+  {
+    "id": "L09-0576",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0578-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0579-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0580-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0582",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L09-0617",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0002",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Отчёт/ответы подготовлены; устная защита не пройдена",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0009",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0017",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0032",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0052",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0088",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0107",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0111",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0137",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0176",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0198",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0229",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0239",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0247",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": true,
+    "status": "Выполнено: актуальный schema-only снимок включает исправленные F01 ACL; новая custom-копия полностью восстановлена и сверена",
+    "additional_evidence": [
+      "reports/lab_10/eshop_final_schema.sql",
+      "verification/review_fix/final_restore_verified.json"
+    ]
+  },
+  {
+    "id": "L10-0259",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Выполнено/разобрано; фактические результаты в отчёте и логах",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0309",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Отчёт/ответы подготовлены; устная защита не пройдена",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0326",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0328-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0329-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0330-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0331-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0332-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Фактические отметки приведены в основном отчёте; зачёт преподавателя не подтверждён",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0333-item",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Не выполнено: требуется личная устная защита",
+    "additional_evidence": []
+  },
+  {
+    "id": "L10-0337",
+    "source_range_exact": true,
+    "output_exists": true,
+    "evidence_directory_exists": true,
+    "status_changed": false,
+    "status": "Контекст/описание; отражено в отчёте, не отдельный запуск",
+    "additional_evidence": []
+  }
+]

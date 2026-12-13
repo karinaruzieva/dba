@@ -1,0 +1,106 @@
+
+TIME 2026-12-09T17:15:46.558589+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  table_name   |   column_name   |        data_type         | is_nullable |              column_default               
+---------------+-----------------+--------------------------+-------------+-------------------------------------------
+ audit_log     | id              | bigint                   | NO          | nextval('audit_log_id_seq'::regclass)
+ audit_log     | action          | text                     | YES         | 
+ audit_log     | created_at      | timestamp with time zone | YES         | now()
+ customers     | id              | bigint                   | NO          | nextval('customers_id_seq'::regclass)
+ customers     | email           | text                     | NO          | 
+ customers     | phone           | text                     | YES         | 
+ customers     | region          | text                     | NO          | 
+ customers     | created_at      | timestamp with time zone | YES         | now()
+ customers     | phone_encrypted | bytea                    | YES         | 
+ customers     | loyalty_points  | integer                  | YES         | 0
+ customers     | full_name       | text                     | NO          | 
+ order_items   | id              | bigint                   | NO          | nextval('order_items_id_seq'::regclass)
+ order_items   | order_id        | bigint                   | NO          | 
+ order_items   | product_id      | bigint                   | NO          | 
+ order_items   | quantity        | integer                  | NO          | 
+ order_items   | unit_price      | numeric                  | NO          | 
+ orders        | id              | bigint                   | NO          | nextval('orders_id_seq'::regclass)
+ orders        | customer_id     | bigint                   | NO          | 
+ orders        | status          | text                     | NO          | 'pending'::text
+ orders        | total_amount    | numeric                  | NO          | 0
+ orders        | created_at      | timestamp with time zone | YES         | now()
+ orders        | promo_code_id   | integer                  | YES         | 
+ orders        | manager_id      | integer                  | NO          | 
+ orders        | confirmed_at    | timestamp with time zone | NO          | 
+ price_history | id              | bigint                   | NO          | nextval('price_history_id_seq'::regclass)
+ price_history | product_id      | bigint                   | YES         | 
+ price_history | old_price       | numeric                  | YES         | 
+ price_history | changed_at      | timestamp with time zone | YES         | now()
+ products      | id              | bigint                   | NO          | nextval('products_id_seq'::regclass)
+ products      | name            | text                     | NO          | 
+ products      | description     | text                     | YES         | 
+ products      | price           | numeric                  | NO          | 
+ products      | stock_qty       | integer                  | NO          | 0
+ products      | created_at      | timestamp with time zone | YES         | now()
+ products      | category_id     | integer                  | YES         | 
+(35 rows)
+
+       conrelid        |                    conname                    |                                                    pg_get_constraintdef                                                    
+-----------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------
+ audit_log             | audit_log_id_not_null                         | NOT NULL id
+ audit_log             | audit_log_pkey                                | PRIMARY KEY (id)
+ customers             | customers_email_key                           | UNIQUE (email)
+ customers             | customers_email_not_null                      | NOT NULL email
+ customers             | customers_full_name_not_null                  | NOT NULL full_name
+ customers             | customers_id_not_null                         | NOT NULL id
+ customers             | customers_pkey                                | PRIMARY KEY (id)
+ customers             | customers_region_not_null                     | NOT NULL region
+ order_items           | order_items_id_not_null                       | NOT NULL id
+ order_items           | order_items_order_id_fkey                     | FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+ order_items           | order_items_order_id_not_null                 | NOT NULL order_id
+ order_items           | order_items_pkey                              | PRIMARY KEY (id)
+ order_items           | order_items_product_id_fkey                   | FOREIGN KEY (product_id) REFERENCES products(id)
+ order_items           | order_items_product_id_not_null               | NOT NULL product_id
+ order_items           | order_items_quantity_check                    | CHECK ((quantity > 0))
+ order_items           | order_items_quantity_not_null                 | NOT NULL quantity
+ order_items           | order_items_unit_price_check                  | CHECK ((unit_price > (0)::numeric))
+ order_items           | order_items_unit_price_not_null               | NOT NULL unit_price
+ orders                | orders_confirmed_at_not_null                  | NOT NULL confirmed_at
+ orders                | orders_customer_id_fkey                       | FOREIGN KEY (customer_id) REFERENCES customers(id)
+ orders                | orders_customer_id_not_null                   | NOT NULL customer_id
+ orders                | orders_id_not_null                            | NOT NULL id
+ orders                | orders_manager_id_not_null                    | NOT NULL manager_id
+ orders                | orders_pkey                                   | PRIMARY KEY (id)
+ orders                | orders_promo_code_id_fkey                     | FOREIGN KEY (promo_code_id) REFERENCES promo_codes(id)
+ orders                | orders_status_check                           | CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text, 'shipped'::text, 'delivered'::text, 'cancelled'::text])))
+ orders                | orders_status_not_null                        | NOT NULL status
+ orders                | orders_total_amount_not_null                  | NOT NULL total_amount
+ price_history         | price_history_id_not_null                     | NOT NULL id
+ price_history         | price_history_pkey                            | PRIMARY KEY (id)
+ products              | products_category_id_fkey                     | FOREIGN KEY (category_id) REFERENCES categories(id)
+ products              | products_id_not_null                          | NOT NULL id
+ products              | products_name_not_null                        | NOT NULL name
+ products              | products_pkey                                 | PRIMARY KEY (id)
+ products              | products_price_check                          | CHECK ((price > (0)::numeric))
+ products              | products_price_not_null                       | NOT NULL price
+ products              | products_stock_qty_check                      | CHECK ((stock_qty >= 0))
+ products              | products_stock_qty_not_null                   | NOT NULL stock_qty
+ flyway_schema_history | flyway_schema_history_description_not_null    | NOT NULL description
+ flyway_schema_history | flyway_schema_history_execution_time_not_null | NOT NULL execution_time
+ flyway_schema_history | flyway_schema_history_installed_by_not_null   | NOT NULL installed_by
+ flyway_schema_history | flyway_schema_history_installed_on_not_null   | NOT NULL installed_on
+ flyway_schema_history | flyway_schema_history_installed_rank_not_null | NOT NULL installed_rank
+ flyway_schema_history | flyway_schema_history_pk                      | PRIMARY KEY (installed_rank)
+ flyway_schema_history | flyway_schema_history_script_not_null         | NOT NULL script
+ flyway_schema_history | flyway_schema_history_success_not_null        | NOT NULL success
+ flyway_schema_history | flyway_schema_history_type_not_null           | NOT NULL type
+ categories            | categories_id_not_null                        | NOT NULL id
+ categories            | categories_name_key                           | UNIQUE (name)
+ categories            | categories_name_not_null                      | NOT NULL name
+ categories            | categories_pkey                               | PRIMARY KEY (id)
+ promo_codes           | promo_codes_code_key                          | UNIQUE (code)
+ promo_codes           | promo_codes_code_not_null                     | NOT NULL code
+ promo_codes           | promo_codes_discount_pct_check                | CHECK (((discount_pct >= (1)::numeric) AND (discount_pct <= (99)::numeric)))
+ promo_codes           | promo_codes_discount_pct_not_null             | NOT NULL discount_pct
+ promo_codes           | promo_codes_id_not_null                       | NOT NULL id
+ promo_codes           | promo_codes_is_active_not_null                | NOT NULL is_active
+ promo_codes           | promo_codes_pkey                              | PRIMARY KEY (id)
+(58 rows)
+
+
+EXIT 0

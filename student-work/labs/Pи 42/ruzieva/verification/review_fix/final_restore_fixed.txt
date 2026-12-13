@@ -1,0 +1,5 @@
+
+TIME 2026-12-09T17:45:16.939842+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -w --exit-on-error --no-tablespaces -d review_final_ruzieva_20261209 D:\dba-work\Ruzieva_DBA_20261207\review_20261209\eshop_final_FIXED_20261209.dump
+
+EXIT 0

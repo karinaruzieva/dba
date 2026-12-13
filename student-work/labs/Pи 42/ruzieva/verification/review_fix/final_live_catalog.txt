@@ -1,0 +1,213 @@
+
+TIME 2026-12-09T17:45:04.053120+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+SELECT clock_timestamp(),version(),current_database(),current_user,inet_server_port(); SHOW data_directory; SHOW max_wal_size;
+        clock_timestamp        |                                 version                                 | current_database | current_user | inet_server_port 
+-------------------------------+-------------------------------------------------------------------------+------------------+--------------+------------------
+ 2026-12-09 20:45:03.953768+03 | PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | eshop            | postgres     |            55432
+(1 row)
+
+                                    data_directory                                     
+---------------------------------------------------------------------------------------
+ C:/Users/Honor/Documents/Codex/2026-12-07/files-mentioned-by-the-user-dba/work/pgdata
+(1 row)
+
+ max_wal_size 
+--------------
+ 1GB
+(1 row)
+
+SELECT column_name,data_type,is_nullable,column_default FROM information_schema.columns WHERE table_schema='public' AND table_name IN ('customers','orders','products') ORDER BY table_name,ordinal_position;
+   column_name   |        data_type         | is_nullable |            column_default             
+-----------------+--------------------------+-------------+---------------------------------------
+ id              | bigint                   | NO          | nextval('customers_id_seq'::regclass)
+ email           | text                     | NO          | 
+ phone           | text                     | YES         | 
+ region          | text                     | NO          | 
+ created_at      | timestamp with time zone | YES         | now()
+ phone_encrypted | bytea                    | YES         | 
+ loyalty_points  | integer                  | YES         | 0
+ full_name       | text                     | NO          | 
+ id              | bigint                   | NO          | nextval('orders_id_seq'::regclass)
+ customer_id     | bigint                   | NO          | 
+ status          | text                     | NO          | 'pending'::text
+ total_amount    | numeric                  | NO          | 0
+ created_at      | timestamp with time zone | YES         | now()
+ promo_code_id   | integer                  | YES         | 
+ manager_id      | integer                  | NO          | 
+ confirmed_at    | timestamp with time zone | NO          | 
+ id              | bigint                   | NO          | nextval('products_id_seq'::regclass)
+ name            | text                     | NO          | 
+ description     | text                     | YES         | 
+ price           | numeric                  | NO          | 
+ stock_qty       | integer                  | NO          | 0
+ created_at      | timestamp with time zone | YES         | now()
+ category_id     | integer                  | YES         | 
+(23 rows)
+
+SELECT conrelid::regclass,conname,convalidated,pg_get_constraintdef(oid) FROM pg_constraint WHERE connamespace='public'::regnamespace ORDER BY 1,2;
+       conrelid        |                    conname                    | convalidated |                                                    pg_get_constraintdef                                                    
+-----------------------+-----------------------------------------------+--------------+----------------------------------------------------------------------------------------------------------------------------
+ audit_log             | audit_log_id_not_null                         | t            | NOT NULL id
+ audit_log             | audit_log_pkey                                | t            | PRIMARY KEY (id)
+ customers             | customers_email_key                           | t            | UNIQUE (email)
+ customers             | customers_email_not_null                      | t            | NOT NULL email
+ customers             | customers_full_name_not_null                  | t            | NOT NULL full_name
+ customers             | customers_id_not_null                         | t            | NOT NULL id
+ customers             | customers_pkey                                | t            | PRIMARY KEY (id)
+ customers             | customers_region_not_null                     | t            | NOT NULL region
+ order_items           | order_items_id_not_null                       | t            | NOT NULL id
+ order_items           | order_items_order_id_fkey                     | t            | FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+ order_items           | order_items_order_id_not_null                 | t            | NOT NULL order_id
+ order_items           | order_items_pkey                              | t            | PRIMARY KEY (id)
+ order_items           | order_items_product_id_fkey                   | t            | FOREIGN KEY (product_id) REFERENCES products(id)
+ order_items           | order_items_product_id_not_null               | t            | NOT NULL product_id
+ order_items           | order_items_quantity_check                    | t            | CHECK ((quantity > 0))
+ order_items           | order_items_quantity_not_null                 | t            | NOT NULL quantity
+ order_items           | order_items_unit_price_check                  | t            | CHECK ((unit_price > (0)::numeric))
+ order_items           | order_items_unit_price_not_null               | t            | NOT NULL unit_price
+ orders                | orders_confirmed_at_not_null                  | t            | NOT NULL confirmed_at
+ orders                | orders_customer_id_fkey                       | t            | FOREIGN KEY (customer_id) REFERENCES customers(id)
+ orders                | orders_customer_id_not_null                   | t            | NOT NULL customer_id
+ orders                | orders_id_not_null                            | t            | NOT NULL id
+ orders                | orders_manager_id_not_null                    | t            | NOT NULL manager_id
+ orders                | orders_pkey                                   | t            | PRIMARY KEY (id)
+ orders                | orders_promo_code_id_fkey                     | t            | FOREIGN KEY (promo_code_id) REFERENCES promo_codes(id)
+ orders                | orders_status_check                           | t            | CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text, 'shipped'::text, 'delivered'::text, 'cancelled'::text])))
+ orders                | orders_status_not_null                        | t            | NOT NULL status
+ orders                | orders_total_amount_not_null                  | t            | NOT NULL total_amount
+ price_history         | price_history_id_not_null                     | t            | NOT NULL id
+ price_history         | price_history_pkey                            | t            | PRIMARY KEY (id)
+ products              | products_category_id_fkey                     | t            | FOREIGN KEY (category_id) REFERENCES categories(id)
+ products              | products_id_not_null                          | t            | NOT NULL id
+ products              | products_name_not_null                        | t            | NOT NULL name
+ products              | products_pkey                                 | t            | PRIMARY KEY (id)
+ products              | products_price_check                          | t            | CHECK ((price > (0)::numeric))
+ products              | products_price_not_null                       | t            | NOT NULL price
+ products              | products_stock_qty_check                      | t            | CHECK ((stock_qty >= 0))
+ products              | products_stock_qty_not_null                   | t            | NOT NULL stock_qty
+ flyway_schema_history | flyway_schema_history_description_not_null    | t            | NOT NULL description
+ flyway_schema_history | flyway_schema_history_execution_time_not_null | t            | NOT NULL execution_time
+ flyway_schema_history | flyway_schema_history_installed_by_not_null   | t            | NOT NULL installed_by
+ flyway_schema_history | flyway_schema_history_installed_on_not_null   | t            | NOT NULL installed_on
+ flyway_schema_history | flyway_schema_history_installed_rank_not_null | t            | NOT NULL installed_rank
+ flyway_schema_history | flyway_schema_history_pk                      | t            | PRIMARY KEY (installed_rank)
+ flyway_schema_history | flyway_schema_history_script_not_null         | t            | NOT NULL script
+ flyway_schema_history | flyway_schema_history_success_not_null        | t            | NOT NULL success
+ flyway_schema_history | flyway_schema_history_type_not_null           | t            | NOT NULL type
+ categories            | categories_id_not_null                        | t            | NOT NULL id
+ categories            | categories_name_key                           | t            | UNIQUE (name)
+ categories            | categories_name_not_null                      | t            | NOT NULL name
+ categories            | categories_pkey                               | t            | PRIMARY KEY (id)
+ promo_codes           | promo_codes_code_key                          | t            | UNIQUE (code)
+ promo_codes           | promo_codes_code_not_null                     | t            | NOT NULL code
+ promo_codes           | promo_codes_discount_pct_check                | t            | CHECK (((discount_pct >= (1)::numeric) AND (discount_pct <= (99)::numeric)))
+ promo_codes           | promo_codes_discount_pct_not_null             | t            | NOT NULL discount_pct
+ promo_codes           | promo_codes_id_not_null                       | t            | NOT NULL id
+ promo_codes           | promo_codes_is_active_not_null                | t            | NOT NULL is_active
+ promo_codes           | promo_codes_pkey                              | t            | PRIMARY KEY (id)
+(58 rows)
+
+SELECT indexrelid::regclass,indisvalid,indisready,pg_get_indexdef(indexrelid) FROM pg_index WHERE indrelid IN('customers'::regclass,'products'::regclass,'orders'::regclass,'order_items'::regclass) ORDER BY 1;
+        indexrelid         | indisvalid | indisready |                                                            pg_get_indexdef                                                             
+---------------------------+------------+------------+----------------------------------------------------------------------------------------------------------------------------------------
+ order_items_pkey          | t          | t          | CREATE UNIQUE INDEX order_items_pkey ON public.order_items USING btree (id)
+ idx_order_items_order     | t          | t          | CREATE INDEX idx_order_items_order ON public.order_items USING btree (order_id)
+ idx_order_items_product   | t          | t          | CREATE INDEX idx_order_items_product ON public.order_items USING btree (product_id)
+ orders_pkey               | t          | t          | CREATE UNIQUE INDEX orders_pkey ON public.orders USING btree (id)
+ idx_orders_created_at     | t          | t          | CREATE INDEX idx_orders_created_at ON public.orders USING btree (created_at)
+ idx_orders_customer_id    | t          | t          | CREATE INDEX idx_orders_customer_id ON public.orders USING btree (customer_id)
+ idx_orders_active         | t          | t          | CREATE INDEX idx_orders_active ON public.orders USING btree (status) WHERE (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ idx_orders_status_created | t          | t          | CREATE INDEX idx_orders_status_created ON public.orders USING btree (status, created_at)
+ idx_orders_total_amount   | t          | t          | CREATE INDEX idx_orders_total_amount ON public.orders USING btree (total_amount DESC)
+ products_pkey             | t          | t          | CREATE UNIQUE INDEX products_pkey ON public.products USING btree (id)
+ idx_products_name_lower   | t          | t          | CREATE INDEX idx_products_name_lower ON public.products USING btree (lower(name))
+ customers_email_key       | t          | t          | CREATE UNIQUE INDEX customers_email_key ON public.customers USING btree (email)
+ customers_pkey            | t          | t          | CREATE UNIQUE INDEX customers_pkey ON public.customers USING btree (id)
+ idx_customers_region      | t          | t          | CREATE INDEX idx_customers_region ON public.customers USING btree (region)
+ idx_customers_email_lower | t          | t          | CREATE INDEX idx_customers_email_lower ON public.customers USING btree (lower(email))
+(15 rows)
+
+SELECT pg_get_viewdef('orders_summary'::regclass,true);
+               pg_get_viewdef                
+---------------------------------------------
+  SELECT c.full_name AS customer_name,      +
+     c.region,                              +
+     o.status,                              +
+     count(*) AS order_count,               +
+     sum(o.total_amount) AS total_revenue   +
+    FROM customers c                        +
+      JOIN orders o ON o.customer_id = c.id +
+   GROUP BY c.full_name, c.region, o.status;
+(1 row)
+
+SELECT * FROM pg_policies ORDER BY tablename,policyname;
+ schemaname | tablename |        policyname        | permissive |      roles       |  cmd   |                             qual                             |                         with_check                          
+------------+-----------+--------------------------+------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ public     | customers | customers_by_region      | PERMISSIVE | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ public     | customers | manager_customers_insert | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | customers | manager_customers_select | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | customers | manager_customers_update | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+ public     | orders    | app_active_orders        | PERMISSIVE | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ public     | orders    | app_insert_orders        | PERMISSIVE | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders        | PERMISSIVE | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | manager_orders_insert    | PERMISSIVE | {eshop_manager}  | INSERT |                                                              | true
+ public     | orders    | manager_orders_select    | PERMISSIVE | {eshop_manager}  | SELECT | true                                                         | 
+ public     | orders    | manager_orders_update    | PERMISSIVE | {eshop_manager}  | UPDATE | true                                                         | true
+(10 rows)
+
+SELECT rolname,rolsuper,rolbypassrls FROM pg_roles WHERE rolname IN('app_backend','eshop_manager');
+    rolname    | rolsuper | rolbypassrls 
+---------------+----------+--------------
+ eshop_manager | f        | f
+ app_backend   | f        | f
+(2 rows)
+
+SELECT extname,extversion FROM pg_extension ORDER BY extname;
+      extname       | extversion 
+--------------------+------------
+ pg_stat_statements | 1.12
+ pgaudit            | 18.0
+ pgcrypto           | 1.4
+ plpgsql            | 1.0
+(4 rows)
+
+SELECT name,setting,pending_restart FROM pg_settings WHERE name IN('ssl','shared_preload_libraries','log_min_duration_statement','archive_mode','archive_command','work_mem');
+            name            |                            setting                             | pending_restart 
+----------------------------+----------------------------------------------------------------+-----------------
+ archive_command            | copy /Y "%p" "D:/dba-work/Ruzieva_DBA_20261207/wal_archive/%f" | f
+ archive_mode               | on                                                             | f
+ log_min_duration_statement | 500                                                            | f
+ shared_preload_libraries   | pg_stat_statements, pgaudit                                    | f
+ ssl                        | on                                                             | f
+ work_mem                   | 4096                                                           | f
+(6 rows)
+
+SELECT * FROM pg_file_settings WHERE error IS NOT NULL;
+ sourcefile | sourceline | seqno | name | setting | applied | error 
+------------+------------+-------+------+---------+---------+-------
+(0 rows)
+
+SELECT relname,reloptions FROM pg_class WHERE relname IN('orders','products');
+ relname  |                                 reloptions                                  
+----------+-----------------------------------------------------------------------------
+ orders   | {autovacuum_vacuum_scale_factor=0.01,autovacuum_analyze_scale_factor=0.005}
+ products | 
+(2 rows)
+
+SELECT version,script,success FROM flyway_schema_history ORDER BY installed_rank;
+ version |                script                 | success 
+---------+---------------------------------------+---------
+ 1       | initial_eshop_schema                  | t
+ 002     | V002__add_products_category.sql       | t
+ 003     | V003__create_promo_codes.sql          | t
+         | R__orders_summary_view.sql            | t
+ 004     | V004__add_customer_loyalty_points.sql | t
+ 006     | V006__fix_manager_id.sql              | t
+ 007     | V007__add_confirmed_at_safe.sql       | t
+ 008     | V008__rename_customer_name.sql        | t
+         | R__orders_summary_view.sql            | t
+(9 rows)
+
+
+EXIT 0

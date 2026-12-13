@@ -1,0 +1,11 @@
+{
+  "host": "127.0.0.1",
+  "port": 55432,
+  "database": "review_v003_ruzieva_20261209",
+  "schema": "public",
+  "tablespace": "ruzieva_review_20261209",
+  "physical_data_path": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\tablespace",
+  "source_backup": "D:\\dba-work\\Ruzieva_DBA_20261207\\backups\\pre_v003.dump",
+  "source_backup_sha256": "8e696a1ef3c5aaf1c23106f6cdc512b6ad5c8cf37f68b9fa826858f05f6d6443",
+  "timestamp_utc": "2026-12-09T17:27:21.577987+00:00"
+}

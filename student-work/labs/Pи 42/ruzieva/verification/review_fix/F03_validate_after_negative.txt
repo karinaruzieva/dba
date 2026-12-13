@@ -1,0 +1,12 @@
+TIME 2026-12-09T17:41:12.884904+00:00
+COMMAND D:\tools\flyway-dist\flyway-10.22.0\flyway.cmd -configFiles=C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\outputs\Ruzieva_DBA\reports\lab_09\flyway_V003_plan.toml -ignoreMigrationPatterns=*:pending validate
+A more recent version of Flyway is available. Find out more about Flyway 13.13.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55432/review_v003_ruzieva_20261209?sslmode=require&ApplicationName=ruzieva_f03_plan&options=-c%20lock_timeout%3D5s%20-c%20statement_timeout%3D60s (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Successfully validated 3 migrations (execution time 00:00.062s)
+
+EXIT 0

@@ -1,0 +1,18 @@
+
+TIME 2026-12-09T17:38:57.457852+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+ALTER SYSTEM RESET max_wal_size;
+ALTER SYSTEM
+
+EXIT 0
+
+TIME 2026-12-09T17:38:57.759719+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+SELECT pg_reload_conf();
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+
+EXIT 0

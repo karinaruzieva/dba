@@ -1,0 +1,115 @@
+
+TIME 2026-12-09T17:23:30.142279+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+-- Execute with psql. All test rows and updates are rolled back.
+BEGIN;
+BEGIN
+SET LOCAL ROLE eshop_manager;
+SET
+SELECT session_user,current_user,clock_timestamp();
+ session_user | current_user  |        clock_timestamp        
+--------------+---------------+-------------------------------
+ postgres     | eshop_manager | 2026-12-09 20:23:29.665492+03
+(1 row)
+
+SELECT current_user,'customers' AS table_name,count(*) AS visible_rows FROM public.customers;
+ current_user  | table_name | visible_rows 
+---------------+------------+--------------
+ eshop_manager | customers  |        20000
+(1 row)
+
+SELECT current_user,'products' AS table_name,count(*) AS visible_rows FROM public.products;
+ current_user  | table_name | visible_rows 
+---------------+------------+--------------
+ eshop_manager | products   |         1000
+(1 row)
+
+SELECT current_user,'orders' AS table_name,count(*) AS visible_rows FROM public.orders;
+ current_user  | table_name | visible_rows 
+---------------+------------+--------------
+ eshop_manager | orders     |       200000
+(1 row)
+
+SELECT current_user,'order_items' AS table_name,count(*) AS visible_rows FROM public.order_items;
+ current_user  | table_name  | visible_rows 
+---------------+-------------+--------------
+ eshop_manager | order_items |       600000
+(1 row)
+
+SELECT current_user,'audit_log' AS table_name,count(*) AS visible_rows FROM public.audit_log;
+ current_user  | table_name | visible_rows 
+---------------+------------+--------------
+ eshop_manager | audit_log  |            0
+(1 row)
+
+SELECT current_user,'price_history' AS table_name,count(*) AS visible_rows FROM public.price_history;
+ current_user  |  table_name   | visible_rows 
+---------------+---------------+--------------
+ eshop_manager | price_history |            0
+(1 row)
+
+INSERT INTO public.customers(id,full_name,email,phone,region) VALUES(-209122026,'Проверка manager F01','review_f01_ruzieva@example.invalid','***','MSK');
+INSERT 0 1
+UPDATE public.customers SET full_name='Проверка UPDATE F01' WHERE id=-209122026;
+UPDATE 1
+SELECT id,full_name FROM public.customers WHERE id=-209122026;
+     id     |      full_name      
+------------+---------------------
+ -209122026 | Проверка UPDATE F01
+(1 row)
+
+INSERT INTO public.products(id,name,price,stock_qty,category_id) VALUES(-209122026,'F01 product',12.34,1,1);
+INSERT 0 1
+UPDATE public.products SET stock_qty=2 WHERE id=-209122026;
+UPDATE 1
+SELECT id,stock_qty FROM public.products WHERE id=-209122026;
+     id     | stock_qty 
+------------+-----------
+ -209122026 |         2
+(1 row)
+
+INSERT INTO public.orders(id,customer_id,status,total_amount,manager_id,confirmed_at) VALUES(-209122026,-209122026,'pending',12.34,0,now());
+INSERT 0 1
+UPDATE public.orders SET total_amount=24.68 WHERE id=-209122026;
+UPDATE 1
+SELECT id,total_amount FROM public.orders WHERE id=-209122026;
+     id     | total_amount 
+------------+--------------
+ -209122026 |        24.68
+(1 row)
+
+INSERT INTO public.order_items(id,order_id,product_id,quantity,unit_price) VALUES(-209122026,-209122026,-209122026,1,12.34);
+INSERT 0 1
+UPDATE public.order_items SET quantity=2 WHERE id=-209122026;
+UPDATE 1
+SELECT id,quantity FROM public.order_items WHERE id=-209122026;
+     id     | quantity 
+------------+----------
+ -209122026 |        2
+(1 row)
+
+INSERT INTO public.audit_log(id,action) VALUES(-209122026,'F01 insert');
+INSERT 0 1
+UPDATE public.audit_log SET action='F01 update' WHERE id=-209122026;
+UPDATE 1
+SELECT id,action FROM public.audit_log WHERE id=-209122026;
+     id     |   action   
+------------+------------
+ -209122026 | F01 update
+(1 row)
+
+-- Default SERIAL id exercises the sequence USAGE that was missing.
+INSERT INTO public.price_history(product_id,old_price) VALUES(-209122026,12.34);
+INSERT 0 1
+UPDATE public.price_history SET old_price=24.68 WHERE product_id=-209122026;
+UPDATE 1
+SELECT id,product_id,old_price FROM public.price_history WHERE product_id=-209122026;
+ id | product_id | old_price 
+----+------------+-----------
+  1 | -209122026 |     24.68
+(1 row)
+
+ROLLBACK;
+ROLLBACK
+
+EXIT 0

@@ -1,0 +1,14 @@
+{
+  "source": "reports/lab_05/db_health_report.md",
+  "source_time": "2026-12-07 21:18:26.945488+03",
+  "rows_idx_scan_zero": 7,
+  "rows": [
+    " order_items   | order_items_pkey    |        0 | 16 kB",
+    " customers     | customers_email_key |        0 | 16 kB",
+    " customers     | customers_pkey      |        0 | 16 kB",
+    " orders        | orders_pkey         |        0 | 16 kB",
+    " products      | products_pkey       |        0 | 16 kB",
+    " audit_log     | audit_log_pkey      |        0 | 8192 bytes",
+    " price_history | price_history_pkey  |        0 | 8192 bytes"
+  ]
+}

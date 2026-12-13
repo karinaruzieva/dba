@@ -1,0 +1,5 @@
+
+TIME 2026-12-09T17:41:39.013369+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL D:\dba-work\Ruzieva_DBA_20261207\review_20261209\pre_target_V003_FIXED.dump
+
+EXIT 0

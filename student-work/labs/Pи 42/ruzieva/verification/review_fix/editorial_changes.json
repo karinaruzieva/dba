@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "authored_prose_files_changed": [
+    "defense_answers.md",
+    "discrepancies.md",
+    "GUI_STEPS.md",
+    "README.md",
+    "source_registry.md",
+    "verification/FINAL_CHECKS.md",
+    "verification/storage_incident.md",
+    "reports/lab_01/lab_01_ruzieva.md",
+    "reports/lab_03/lab_03_ruzieva.md",
+    "reports/lab_06/hypotheses_and_nodes.md",
+    "reports/lab_06/lab06_report.md",
+    "reports/lab_07/lab_07_ruzieva.md",
+    "reports/lab_07/pgbouncer_justification.md",
+    "reports/lab_10/lab_10_ruzieva.md"
+  ],
+  "source_logs_and_requirement_quotes_untouched": true
+}

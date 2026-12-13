@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-09",
+  "full_TZ_compliance": false,
+  "corrections": [
+    {
+      "id": "F01",
+      "status": "CLOSED",
+      "evidence": "F01_verification.json"
+    },
+    {
+      "id": "F02",
+      "status": "OPEN",
+      "evidence": "../../reports/lab_04/failover_runbook.md"
+    },
+    {
+      "id": "F03",
+      "status": "TECHNICAL_COMPLETE_ORGANIZATIONAL_OPEN",
+      "evidence": "F03_verified.json"
+    },
+    {
+      "id": "F04",
+      "status": "CLOSED_WITH_LOG_COVERAGE_LIMIT",
+      "evidence": "F04_slow_count.json"
+    },
+    {
+      "id": "F05",
+      "status": "CLOSED",
+      "evidence": "F05_calculations.json"
+    },
+    {
+      "id": "F06",
+      "status": "CLOSED",
+      "evidence": "matrix_changes.json"
+    },
+    {
+      "id": "F07",
+      "status": "CLOSED",
+      "evidence": "F07_archiver_current.json"
+    }
+  ],
+  "details": "CORRECTIONS.md"
+}

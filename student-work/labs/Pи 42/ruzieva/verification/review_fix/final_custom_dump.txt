@@ -1,0 +1,5 @@
+
+TIME 2026-12-09T17:45:09.094923+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_dump.exe -w -Fc -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\review_20261209\eshop_final_FIXED_20261209.dump
+
+EXIT 0

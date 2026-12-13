@@ -1,0 +1,50 @@
+
+TIME 2026-12-09T17:56:39.825855+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_100extra.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:39.888269+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:40.262091+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207_2156.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:40.371414+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_dir
+
+EXIT 0
+
+TIME 2026-12-09T17:56:40.758439+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_final.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:40.839079+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\lab04_independent_full.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:41.106684+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\pre_baseline.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:41.343942+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\pre_lab08.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:41.596430+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\pre_v003.dump
+
+EXIT 0
+
+TIME 2026-12-09T17:56:41.853335+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -f NUL C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\pre_v004.dump
+
+EXIT 0

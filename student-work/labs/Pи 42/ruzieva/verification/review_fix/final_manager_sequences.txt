@@ -1,0 +1,15 @@
+
+TIME 2026-12-09T17:45:05.669093+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |  table_name   |        sequence_name        | usage 
+-------------------------------+---------------+-----------------------------+-------
+ 2026-12-09 20:45:05.664064+03 | audit_log     | public.audit_log_id_seq     | t
+ 2026-12-09 20:45:05.664223+03 | customers     | public.customers_id_seq     | t
+ 2026-12-09 20:45:05.664252+03 | order_items   | public.order_items_id_seq   | t
+ 2026-12-09 20:45:05.664276+03 | orders        | public.orders_id_seq        | t
+ 2026-12-09 20:45:05.664306+03 | price_history | public.price_history_id_seq | t
+ 2026-12-09 20:45:05.664327+03 | products      | public.products_id_seq      | t
+(6 rows)
+
+
+EXIT 0

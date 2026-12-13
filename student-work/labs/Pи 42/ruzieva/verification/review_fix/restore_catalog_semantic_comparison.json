@@ -1,0 +1,5 @@
+{
+  "semantic_columns_constraints_equal": true,
+  "raw_catalog_equal": false,
+  "reason": "pg_dump omits dropped attributes; attnum/conkey ordinal values are remapped on restore. Compared names, types, nullability, defaults, constraint definitions and referenced column names."
+}

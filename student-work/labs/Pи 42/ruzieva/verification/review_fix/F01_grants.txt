@@ -1,0 +1,10 @@
+
+TIME 2026-12-09T17:23:24.949871+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -a -d eshop
+-- Minimal correction of the confirmed lab-2 ACL gap on eshop:55432.
+GRANT SELECT, INSERT, UPDATE ON public.price_history TO eshop_manager;
+GRANT
+GRANT USAGE ON SEQUENCE public.price_history_id_seq TO eshop_manager;
+GRANT
+
+EXIT 0

@@ -1,0 +1,83 @@
+{
+  "C_free": 21774336,
+  "pgdata_bytes_by_folder": {
+    "current_logfiles": 38,
+    "pg_hba.conf": 5807,
+    "pg_ident.conf": 2753,
+    "PG_VERSION": 3,
+    "postgresql.auto.conf": 635,
+    "postgresql.conf": 33955,
+    "postmaster.opts": 127,
+    "postmaster.pid": 130,
+    "server.crt": 1151,
+    "server.key": 1704,
+    "global": 478146,
+    "log": 15947173,
+    "pg_logical": 8,
+    "pg_stat_tmp": 210641,
+    "pg_subtrans": 16384,
+    "pg_wal": 402653522,
+    "pg_xact": 8192,
+    "pg_multixact": 16384,
+    "base": 461648643
+  },
+  "large_pg_files": [],
+  "current_logfile": "log/postgresql-2026-12-08.log",
+  "manager_before": [
+    {
+      "table_name": "audit_log",
+      "s": true,
+      "i": true,
+      "u": true,
+      "d": false,
+      "sequence_name": "public.audit_log_id_seq",
+      "sequence_usage": true
+    },
+    {
+      "table_name": "customers",
+      "s": true,
+      "i": true,
+      "u": true,
+      "d": false,
+      "sequence_name": "public.customers_id_seq",
+      "sequence_usage": true
+    },
+    {
+      "table_name": "order_items",
+      "s": true,
+      "i": true,
+      "u": true,
+      "d": false,
+      "sequence_name": "public.order_items_id_seq",
+      "sequence_usage": true
+    },
+    {
+      "table_name": "orders",
+      "s": true,
+      "i": true,
+      "u": true,
+      "d": false,
+      "sequence_name": "public.orders_id_seq",
+      "sequence_usage": true
+    },
+    {
+      "table_name": "price_history",
+      "s": false,
+      "i": false,
+      "u": false,
+      "d": false,
+      "sequence_name": "public.price_history_id_seq",
+      "sequence_usage": false
+    },
+    {
+      "table_name": "products",
+      "s": true,
+      "i": true,
+      "u": true,
+      "d": false,
+      "sequence_name": "public.products_id_seq",
+      "sequence_usage": true
+    }
+  ],
+  "preV3_backup_exists": true
+}

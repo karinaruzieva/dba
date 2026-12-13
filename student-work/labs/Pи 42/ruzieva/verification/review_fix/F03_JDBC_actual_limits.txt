@@ -1,0 +1,5 @@
+SOURCE C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\pgdata\log\postgresql-2026-12-09.log
+2026-12-09 20:43:25 MSK [21232]: [1-1] user=postgres,db=review_v003_ruzieva_20261209,app=ruzieva_f03_plan,client=127.0.0.1 LOG:  RUZIEVA_F03_LIMITS db=review_v003_ruzieva_20261209 lock_timeout=5s statement_timeout=1min
+2026-12-09 20:43:25 MSK [23904]: [1-1] user=postgres,db=review_v003_ruzieva_20261209,app=ruzieva_f03_plan,client=127.0.0.1 LOG:  RUZIEVA_F03_LIMITS db=review_v003_ruzieva_20261209 lock_timeout=5s statement_timeout=1min
+2026-12-09 20:43:34 MSK [27700]: [1-1] user=postgres,db=review_v003_ruzieva_20261209,app=ruzieva_f03_plan,client=127.0.0.1 LOG:  RUZIEVA_F03_LIMITS db=review_v003_ruzieva_20261209 lock_timeout=5s statement_timeout=1min
+2026-12-09 20:43:34 MSK [25252]: [1-1] user=postgres,db=review_v003_ruzieva_20261209,app=ruzieva_f03_plan,client=127.0.0.1 LOG:  RUZIEVA_F03_LIMITS db=review_v003_ruzieva_20261209 lock_timeout=5s statement_timeout=1min

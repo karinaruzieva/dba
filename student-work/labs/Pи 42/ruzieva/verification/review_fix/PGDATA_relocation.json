@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-09T17:38:07.876Z",
+  "source_logical": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\pgdata",
+  "target_physical": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\pgdata",
+  "clean_shutdown_verified": true,
+  "entries_compared": 4348,
+  "bytes_compared": 647622836,
+  "all_file_SHA256_and_junction_targets_equal_before_source_removal": true,
+  "old_path_now_junction": true,
+  "private_receipt": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\pgdata_relocation_receipt.json",
+  "temporary_max_wal_size_restored_to": "1GB",
+  "logging_gap": "20:38:35–20:42:55 MSK 2026-12-09; resolved by clean Python-launched restart"
+}

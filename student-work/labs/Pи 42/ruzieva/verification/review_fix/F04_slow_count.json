@@ -1,0 +1,23 @@
+{
+  "counted_at": "2026-12-09 20:48:06.427544+03",
+  "source_logical": "C:\\Users\\Honor\\Documents\\Codex\\2026-12-07\\files-mentioned-by-the-user-dba\\work\\pgdata\\log\\postgresql-2026-12-09.log",
+  "source_physical": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\pgdata\\log\\postgresql-2026-12-09.log",
+  "private_frozen_snapshot": "D:\\dba-work\\Ruzieva_DBA_20261207\\review_20261209\\slow_queries_20261209_snapshot.log",
+  "byte_start_inclusive": 0,
+  "byte_end_exclusive": 168060,
+  "sha256": "ec605d6f6de443ac8a23c188ffde6a39dd0648a8e28d51dbaabd7fdab362f33c",
+  "first_log_timestamp": "2026-12-09 20:21:55 MSK",
+  "last_complete_line_number": 784,
+  "last_log_timestamp": "2026-12-09 20:46:33 MSK",
+  "threshold_ms": 500,
+  "slow_logged_SQL_executions": 25,
+  "by_database": {
+    "eshop": 10,
+    "postgres": 2,
+    "review_v003_ruzieva_20261209": 7,
+    "review_final_ruzieva_20261209": 6
+  },
+  "independent_classification_matches": true,
+  "excluded": "AUDIT, parse/bind protocol timing, checkpoint/background/vacuum messages, CONTEXT/STATEMENT continuations",
+  "coverage_limitation": "Count of actual execution-duration records in the complete captured log, not all executed SQL. A logging gap for backend messages occurred 2026-12-09 20:38:35–20:42:55 MSK after Node detached launch; Python restart restored logging (probe is saved). Earlier logging gap is not reconstructed."
+}

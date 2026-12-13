@@ -1,0 +1,42 @@
+{
+  "time": "2026-12-09 20:45:03.83239+03",
+  "matches_before_F01": true,
+  "tables": [
+    {
+      "table_name": "audit_log",
+      "rows": 0,
+      "hash_sum_0": null,
+      "hash_sum_1": null
+    },
+    {
+      "table_name": "customers",
+      "rows": 20000,
+      "hash_sum_0": "-248049670662413827272",
+      "hash_sum_1": "1261564334147826442373"
+    },
+    {
+      "table_name": "order_items",
+      "rows": 600000,
+      "hash_sum_0": "-2624786973450603075972",
+      "hash_sum_1": "-5505337666920872117297"
+    },
+    {
+      "table_name": "orders",
+      "rows": 200000,
+      "hash_sum_0": "1662339156859007865133",
+      "hash_sum_1": "2065231479343982341102"
+    },
+    {
+      "table_name": "price_history",
+      "rows": 0,
+      "hash_sum_0": null,
+      "hash_sum_1": null
+    },
+    {
+      "table_name": "products",
+      "rows": 1000,
+      "hash_sum_0": "234613640011592079860",
+      "hash_sum_1": "-266175822349516517469"
+    }
+  ]
+}

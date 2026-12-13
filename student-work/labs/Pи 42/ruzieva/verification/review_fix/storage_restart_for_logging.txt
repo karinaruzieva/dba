@@ -1,0 +1,7 @@
+
+TIME 2026-12-09T17:42:54.920775+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_ctl.exe -D C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\pgdata -m fast -w stop
+waiting for server to shut down.... done
+server stopped
+
+EXIT 0
