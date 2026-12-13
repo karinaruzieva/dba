@@ -1,0 +1,25 @@
+
+TIME 2026-12-07T18:18:19.928908+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pid  | state  | wait_event_type 
+------+--------+-----------------
+ 6284 | active | Timeout
+(1 row)
+
+ pg_cancel_backend 
+-------------------
+ t
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:20.842370+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pid  |             state             
+------+-------------------------------
+ 6284 | idle in transaction (aborted)
+(1 row)
+
+
+EXIT 0

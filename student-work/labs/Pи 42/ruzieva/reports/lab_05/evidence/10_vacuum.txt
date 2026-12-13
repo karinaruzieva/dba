@@ -1,0 +1,95 @@
+
+TIME 2026-12-07T18:18:21.284994+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+
+EXIT 0
+
+TIME 2026-12-07T18:18:21.770567+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes | last_vacuum | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------+-----------------
+ 2026-12-07 21:18:21.734569+03 | audit_log     |          0 |          0 |          |     0 |             | 
+ 2026-12-07 21:18:21.736688+03 | customers     |          3 |          0 |     0.00 |  8192 |             | 
+ 2026-12-07 21:18:21.741903+03 | order_items   |          4 |          0 |     0.00 |  8192 |             | 
+ 2026-12-07 21:18:21.74544+03  | orders        |          3 |          3 |    50.00 |  8192 |             | 
+ 2026-12-07 21:18:21.74889+03  | price_history |          0 |          0 |          |     0 |             | 
+ 2026-12-07 21:18:21.749525+03 | products      |          3 |          0 |     0.00 |  8192 |             | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:22.225697+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+DO
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:23.783630+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes | last_vacuum | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------+-----------------
+ 2026-12-07 21:18:23.762552+03 | audit_log     |          0 |          0 |          |     0 |             | 
+ 2026-12-07 21:18:23.763409+03 | customers     |          3 |          0 |     0.00 |  8192 |             | 
+ 2026-12-07 21:18:23.765685+03 | order_items   |          4 |          0 |     0.00 |  8192 |             | 
+ 2026-12-07 21:18:23.767939+03 | orders        |          3 |          3 |    50.00 |  8192 |             | 
+ 2026-12-07 21:18:23.771038+03 | price_history |          0 |          0 |          |     0 |             | 
+ 2026-12-07 21:18:23.771716+03 | products      |          3 |         60 |    95.24 |  8192 |             | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:24.074894+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+VACUUM
+
+EXIT 0
+
+TIME 2026-12-07T18:18:24.422963+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes |          last_vacuum          | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------------------------+-----------------
+ 2026-12-07 21:18:24.388181+03 | audit_log     |          0 |          0 |          |     0 |                               | 
+ 2026-12-07 21:18:24.389755+03 | customers     |          3 |          0 |     0.00 |  8192 |                               | 
+ 2026-12-07 21:18:24.393955+03 | order_items   |          4 |          0 |     0.00 |  8192 |                               | 
+ 2026-12-07 21:18:24.39746+03  | orders        |          3 |          3 |    50.00 |  8192 |                               | 
+ 2026-12-07 21:18:24.401444+03 | price_history |          0 |          0 |          |     0 |                               | 
+ 2026-12-07 21:18:24.402254+03 | products      |          3 |          0 |     0.00 |  8192 | 2026-12-07 21:18:24.046596+03 | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:24.964093+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+VACUUM
+
+EXIT 0
+
+TIME 2026-12-07T18:18:25.444721+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes |          last_vacuum          | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------------------------+-----------------
+ 2026-12-07 21:18:25.408696+03 | audit_log     |          0 |          0 |          |     0 |                               | 
+ 2026-12-07 21:18:25.410212+03 | customers     |          3 |          0 |     0.00 |  8192 |                               | 
+ 2026-12-07 21:18:25.414054+03 | order_items   |          4 |          0 |     0.00 |  8192 |                               | 
+ 2026-12-07 21:18:25.417947+03 | orders        |          3 |          3 |    50.00 |  8192 |                               | 
+ 2026-12-07 21:18:25.422528+03 | price_history |          0 |          0 |          |     0 |                               | 
+ 2026-12-07 21:18:25.42349+03  | products      |          3 |          0 |     0.00 |  8192 | 2026-12-07 21:18:24.046596+03 | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:25.828094+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+
+EXIT 0

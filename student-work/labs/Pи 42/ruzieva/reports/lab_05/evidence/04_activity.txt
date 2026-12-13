@@ -1,0 +1,41 @@
+
+TIME 2026-12-07T18:18:14.345776+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  pid  | usename  | application_name |        state        | wait_event_type |  wait_event   |   tx_duration   | query_duration  |                   query_preview                   
+-------+----------+------------------+---------------------+-----------------+---------------+-----------------+-----------------+---------------------------------------------------
+  1768 | postgres | lab05_blocker    | idle in transaction | Client          | ClientRead    | 00:00:03.215067 | 00:00:03.212667 | UPDATE orders SET status='processing' WHERE id=1;
+ 16340 | postgres | lab05_waiter     | active              | Lock            | transactionid | 00:00:02.46247  | 00:00:02.460959 | UPDATE orders SET status='shipped' WHERE id=1;
+(2 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:14.960458+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  pid  | usename  | application_name |        state        | wait_event_type |     wait_event      |   tx_duration   | query_duration  |                   query_preview                   
+-------+----------+------------------+---------------------+-----------------+---------------------+-----------------+-----------------+---------------------------------------------------
+  1768 | postgres | lab05_blocker    | idle in transaction | Client          | ClientRead          | 00:00:03.827251 | 00:00:03.824851 | UPDATE orders SET status='processing' WHERE id=1;
+ 16340 | postgres | lab05_waiter     | active              | Lock            | transactionid       | 00:00:03.074654 | 00:00:03.073143 | UPDATE orders SET status='shipped' WHERE id=1;
+ 21984 |          |                  |                     | Activity        | AutovacuumMain      |                 |                 | 
+  8800 | postgres |                  |                     | Activity        | LogicalLauncherMain |                 |                 | 
+   952 |          |                  |                     | Activity        | IoWorkerMain        |                 |                 | 
+ 17180 |          |                  |                     | Activity        | IoWorkerMain        |                 |                 | 
+ 10836 |          |                  |                     | Activity        | IoWorkerMain        |                 |                 | 
+ 22028 |          |                  |                     | Activity        | CheckpointerMain    |                 |                 | 
+  2420 |          |                  |                     | Activity        | BgwriterHibernate   |                 |                 | 
+ 24356 |          |                  |                     | Activity        | WalWriterMain       |                 |                 | 
+ 11920 |          |                  |                     | Activity        | ArchiverMain        |                 |                 | 
+(11 rows)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:18:15.261713+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ pid  | usename  |        state        |   tx_duration   |                    last_query                     
+------+----------+---------------------+-----------------+---------------------------------------------------
+ 1768 | postgres | idle in transaction | 00:00:04.164982 | UPDATE orders SET status='processing' WHERE id=1;
+(1 row)
+
+
+EXIT 0

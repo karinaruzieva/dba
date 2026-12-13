@@ -1,0 +1,10 @@
+
+TIME 2026-12-07T18:18:15.712866+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ blocked_pid | blocked_user | wait_event_type | blocker_pid | blocker_user |    blocker_state    |                 blocked_query                  |                blocker_last_query                 
+-------------+--------------+-----------------+-------------+--------------+---------------------+------------------------------------------------+---------------------------------------------------
+       16340 | postgres     | Lock            |        1768 | postgres     | idle in transaction | UPDATE orders SET status='shipped' WHERE id=1; | UPDATE orders SET status='processing' WHERE id=1;
+(1 row)
+
+
+EXIT 0

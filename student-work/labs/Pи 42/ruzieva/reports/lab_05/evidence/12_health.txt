@@ -1,0 +1,24 @@
+
+TIME 2026-12-07T18:18:29.178623+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+    relname    | n_dead_tup | dead_pct 
+---------------+------------+----------
+ orders        |          3 |    50.00
+ products      |          0 |     0.00
+ order_items   |          0 |     0.00
+ customers     |          0 |     0.00
+ price_history |          0 |         
+(5 rows)
+
+ pg_sleep | count 
+----------+-------
+          |     3
+(1 row)
+
+        clock_timestamp        | client_connections | active | idle_tx | max_connections 
+-------------------------------+--------------------+--------+---------+-----------------
+ 2026-12-07 21:18:29.155447+03 |                  1 |      1 |       0 | 210
+(1 row)
+
+
+EXIT 0
