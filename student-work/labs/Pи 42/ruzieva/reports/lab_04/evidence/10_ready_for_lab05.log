@@ -1,0 +1,75 @@
+
+TIME 2026-12-07T18:17:47.574399+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+DROP DATABASE
+
+EXIT 0
+
+TIME 2026-12-07T18:17:48.354539+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-07T18:17:49.076287+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -w -d eshop C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207.dump
+
+EXIT 0
+
+TIME 2026-12-07T18:17:49.478303+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_database | current_user |       clock_timestamp        
+------------------+--------------+------------------------------
+ eshop            | postgres     | 2026-12-07 21:17:49.43381+03
+(1 row)
+
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+         3 |        3 |      3 |           4
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-07T18:17:49.726035+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+   conrelid    |             conname             |                                                    pg_get_constraintdef                                                    
+---------------+---------------------------------+----------------------------------------------------------------------------------------------------------------------------
+ audit_log     | audit_log_id_not_null           | NOT NULL id
+ audit_log     | audit_log_pkey                  | PRIMARY KEY (id)
+ customers     | customers_email_key             | UNIQUE (email)
+ customers     | customers_email_not_null        | NOT NULL email
+ customers     | customers_id_not_null           | NOT NULL id
+ customers     | customers_name_not_null         | NOT NULL name
+ customers     | customers_pkey                  | PRIMARY KEY (id)
+ customers     | customers_region_not_null       | NOT NULL region
+ order_items   | order_items_id_not_null         | NOT NULL id
+ order_items   | order_items_order_id_fkey       | FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+ order_items   | order_items_order_id_not_null   | NOT NULL order_id
+ order_items   | order_items_pkey                | PRIMARY KEY (id)
+ order_items   | order_items_product_id_fkey     | FOREIGN KEY (product_id) REFERENCES products(id)
+ order_items   | order_items_product_id_not_null | NOT NULL product_id
+ order_items   | order_items_quantity_check      | CHECK ((quantity > 0))
+ order_items   | order_items_quantity_not_null   | NOT NULL quantity
+ order_items   | order_items_unit_price_check    | CHECK ((unit_price > (0)::numeric))
+ order_items   | order_items_unit_price_not_null | NOT NULL unit_price
+ orders        | orders_customer_id_fkey         | FOREIGN KEY (customer_id) REFERENCES customers(id)
+ orders        | orders_customer_id_not_null     | NOT NULL customer_id
+ orders        | orders_id_not_null              | NOT NULL id
+ orders        | orders_pkey                     | PRIMARY KEY (id)
+ orders        | orders_status_check             | CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text, 'shipped'::text, 'delivered'::text, 'cancelled'::text])))
+ orders        | orders_status_not_null          | NOT NULL status
+ orders        | orders_total_amount_not_null    | NOT NULL total_amount
+ price_history | price_history_id_not_null       | NOT NULL id
+ price_history | price_history_pkey              | PRIMARY KEY (id)
+ products      | products_id_not_null            | NOT NULL id
+ products      | products_name_not_null          | NOT NULL name
+ products      | products_pkey                   | PRIMARY KEY (id)
+ products      | products_price_check            | CHECK ((price > (0)::numeric))
+ products      | products_price_not_null         | NOT NULL price
+ products      | products_stock_qty_check        | CHECK ((stock_qty >= 0))
+ products      | products_stock_qty_not_null     | NOT NULL stock_qty
+(34 rows)
+
+
+EXIT 0

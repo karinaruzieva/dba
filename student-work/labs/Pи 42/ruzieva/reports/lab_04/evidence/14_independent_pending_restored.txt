@@ -1,0 +1,8 @@
+
+TIME 2026-12-07T18:43:05.761038+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop_lab04_independent
+INSERT 0 101
+INSERT 0 1
+DROP TABLE
+
+EXIT 0

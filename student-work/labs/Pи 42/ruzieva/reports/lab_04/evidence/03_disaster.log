@@ -1,0 +1,17 @@
+
+TIME 2026-12-07T18:17:39.450003+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+          safe_point           
+-------------------------------
+ 2026-12-07 21:17:39.421079+03
+(1 row)
+
+DELETE 4
+DELETE 3
+         disaster_time         
+-------------------------------
+ 2026-12-07 21:17:39.439358+03
+(1 row)
+
+
+EXIT 0

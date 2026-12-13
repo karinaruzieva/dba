@@ -1,0 +1,32 @@
+
+TIME 2026-12-07T18:17:41.207648+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+DROP DATABASE
+
+EXIT 0
+
+TIME 2026-12-07T18:17:41.861030+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-07T18:17:42.392656+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -w -d eshop C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207.dump
+
+EXIT 0
+
+TIME 2026-12-07T18:17:42.618549+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_database | current_user |        clock_timestamp        
+------------------+--------------+-------------------------------
+ eshop            | postgres     | 2026-12-07 21:17:42.591076+03
+(1 row)
+
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+         3 |        3 |      3 |           4
+(1 row)
+
+
+EXIT 0

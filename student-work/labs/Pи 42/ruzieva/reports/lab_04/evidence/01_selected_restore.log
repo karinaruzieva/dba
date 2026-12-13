@@ -1,0 +1,32 @@
+
+TIME 2026-12-07T18:17:36.351011+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+DROP TABLE
+
+EXIT 0
+
+TIME 2026-12-07T18:17:36.712628+00:00
+COMMAND D:\PostgreSQL\18\bin\pg_restore.exe -w -d eshop -t order_items C:\Users\Honor\Documents\Codex\2026-12-07\files-mentioned-by-the-user-dba\work\backups\eshop_20261207.dump
+
+EXIT 0
+
+TIME 2026-12-07T18:17:36.995814+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ count 
+-------
+     4
+(1 row)
+
+             conname             |        pg_get_constraintdef         
+---------------------------------+-------------------------------------
+ order_items_id_not_null         | NOT NULL id
+ order_items_order_id_not_null   | NOT NULL order_id
+ order_items_product_id_not_null | NOT NULL product_id
+ order_items_quantity_check      | CHECK ((quantity > 0))
+ order_items_quantity_not_null   | NOT NULL quantity
+ order_items_unit_price_check    | CHECK ((unit_price > (0)::numeric))
+ order_items_unit_price_not_null | NOT NULL unit_price
+(7 rows)
+
+
+EXIT 0

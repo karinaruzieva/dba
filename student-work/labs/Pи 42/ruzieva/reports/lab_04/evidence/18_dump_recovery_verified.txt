@@ -1,0 +1,11 @@
+Restored pending orders and dependent items from pg_restore staging. Both ordered MD5 fingerprints equal the dump. Preserved orders not overwritten.
+  n  |           content_md5            
+-----+----------------------------------
+ 103 | 233cf1823fa31b64a62281eb6652b2b1
+(1 row)
+
+ n |           content_md5            
+---+----------------------------------
+ 4 | 0f358a5d89b3ec6d156995c3ca973adb
+(1 row)
+

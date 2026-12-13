@@ -1,0 +1,17 @@
+
+TIME 2026-12-07T18:43:05.259346+00:00
+COMMAND D:\PostgreSQL\18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop_lab04_independent
+DELETE 101
+   status   | count 
+------------+-------
+ processing |     1
+ delivered  |     1
+(2 rows)
+
+ order_items 
+-------------
+           3
+(1 row)
+
+
+EXIT 0
